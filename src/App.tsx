@@ -13,7 +13,7 @@ import RepoRow from "./components/RepoRow";
 import LanguageFilter from "./components/LanguageFilter";
 
 // 项目仓库地址（仓库创建后按实际地址修改）
-const REPO_URL = "https://github.com/tombcato/githubtrending";
+const REPO_URL = "https://github.com/tombcato/GithubTrending";
 
 const PERIODS: { key: Period; label: string }[] = [
   { key: "daily", label: "今日" },
