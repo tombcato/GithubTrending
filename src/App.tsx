@@ -1,0 +1,195 @@
+import { useEffect, useMemo, useState } from "react";
+import type { Period, RepoMeta, Snapshot, SnapshotItem } from "./lib/types";
+import { fetchJSON } from "./lib/fetchData";
+import RepoRow from "./components/RepoRow";
+import LanguageFilter from "./components/LanguageFilter";
+
+// 项目仓库地址（仓库创建后按实际地址修改）
+const REPO_URL = "https://github.com/tombcato/githubtrending";
+
+const PERIODS: { key: Period; label: string }[] = [
+  { key: "daily", label: "今日" },
+  { key: "weekly", label: "本周" },
+  { key: "monthly", label: "本月" },
+];
+
+type SortKey = "default" | "total" | "period";
+
+const SORTS: { key: SortKey; label: string }[] = [
+  { key: "default", label: "默认排序" },
+  { key: "total", label: "总 Star" },
+  { key: "period", label: "新增 Star" },
+];
+
+// 各周期「新增星数」的展示文案
+const STAR_LABEL: Record<Period, string> = {
+  daily: "今日",
+  weekly: "本周",
+  monthly: "本月",
+};
+
+type Theme = "light" | "dark";
+
+const THEME_KEY = "gt-theme";
+
+function getInitialTheme(): Theme {
+  const saved = localStorage.getItem(THEME_KEY);
+  if (saved === "light" || saved === "dark") return saved;
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
+export default function App() {
+  const [repos, setRepos] = useState<Record<string, RepoMeta>>({});
+  const [snapshot, setSnapshot] = useState<Snapshot | null>(null);
+  const [capturedAt, setCapturedAt] = useState("");
+  const [period, setPeriod] = useState<Period>("daily");
+  const [language, setLanguage] = useState("all");
+  const [sort, setSort] = useState<SortKey>("default");
+  const [theme, setTheme] = useState<Theme>(getInitialTheme);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    const root = document.documentElement;
+    root.classList.toggle("dark", theme === "dark");
+    localStorage.setItem(THEME_KEY, theme);
+  }, [theme]);
+
+  useEffect(() => {
+    (async () => {
+      try {
+        const index = await fetchJSON<{ latest: string }>("./data/index.json");
+        const snap = await fetchJSON<Snapshot>(`./data/snapshots/${index.latest}.json`);
+        const meta = await fetchJSON<Record<string, RepoMeta>>("./data/repos.json");
+        setSnapshot(snap);
+        setCapturedAt(snap.captured_at);
+        setRepos(meta);
+      } catch (e) {
+        setError("数据加载失败，请先运行 pnpm collect 采集数据：" + (e as Error).message);
+      }
+    })();
+  }, []);
+
+  const languages = useMemo(() => {
+    if (!snapshot) return ["all"];
+    const keys = Object.keys(snapshot.lists[period] ?? {});
+    return keys.length ? keys : ["all"];
+  }, [snapshot, period]);
+
+  const effectiveLanguage = languages.includes(language) ? language : "all";
+
+  const items: SnapshotItem[] = useMemo(() => {
+    const base = snapshot?.lists?.[period]?.[effectiveLanguage] ?? [];
+    if (sort === "default") return base;
+    const arr = [...base];
+    if (sort === "total") arr.sort((a, b) => b.totalStars - a.totalStars);
+    else arr.sort((a, b) => b.starsToday - a.starsToday);
+    // 排序后按当前顺序重新编号，排名与展示一致
+    return arr.map((it, i) => ({ ...it, rank: i + 1 }));
+  }, [snapshot, period, effectiveLanguage, sort]);
+
+  const btnActive = "rounded-md bg-gray-900 px-3 py-1.5 text-sm font-medium text-white dark:bg-white dark:text-gray-900";
+  const btnIdle =
+    "rounded-md bg-gray-100 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700";
+  const iconBtn =
+    "inline-flex items-center justify-center rounded-md border border-gray-200 p-1.5 text-gray-600 hover:bg-gray-100 dark:border-gray-800 dark:text-gray-300 dark:hover:bg-gray-800";
+
+  return (
+    <div className="min-h-screen bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100">
+      <div className="mx-auto max-w-3xl px-4 py-8">
+        <header className="mb-6 flex items-start justify-between gap-4">
+          <div>
+            <h1 className="text-2xl font-bold">GitHub Trending</h1>
+            <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
+              {capturedAt
+                ? `采集于 ${new Date(capturedAt).toLocaleString("zh-CN")}`
+                : "加载中…"}
+            </p>
+          </div>
+
+          <div className="flex shrink-0 items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+              aria-label={theme === "dark" ? "切换到浅色主题" : "切换到深色主题"}
+              title={theme === "dark" ? "切换到浅色主题" : "切换到深色主题"}
+              className={iconBtn}
+            >
+              {theme === "dark" ? (
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                </svg>
+              ) : (
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+              )}
+            </button>
+
+            <a
+              href={REPO_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="访问项目 GitHub 仓库"
+              title="访问项目 GitHub 仓库"
+              className={iconBtn}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+              </svg>
+            </a>
+          </div>
+        </header>
+
+        {error && <div className="mb-4 text-red-500 dark:text-red-400">{error}</div>}
+
+        <div className="mb-2 flex flex-wrap gap-2">
+          {PERIODS.map((p) => (
+            <button
+              key={p.key}
+              onClick={() => setPeriod(p.key)}
+              className={period === p.key ? btnActive : btnIdle}
+            >
+              {p.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="mb-2 flex flex-wrap gap-2">
+          {SORTS.map((s) => (
+            <button
+              key={s.key}
+              onClick={() => setSort(s.key)}
+              className={sort === s.key ? btnActive : btnIdle}
+            >
+              {s.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="mb-4">
+          <LanguageFilter
+            languages={languages}
+            value={effectiveLanguage}
+            onChange={setLanguage}
+          />
+        </div>
+
+        {items.length > 0 ? (
+          <ol className="divide-y divide-gray-200 rounded-lg border border-gray-200 dark:divide-gray-800 dark:border-gray-800">
+            {items.map((item) => (
+              <RepoRow
+                key={item.repo}
+                item={item}
+                meta={repos[item.repo]}
+                starLabel={STAR_LABEL[period]}
+              />
+            ))}
+          </ol>
+        ) : (
+          !error && <p className="text-gray-500 dark:text-gray-400">暂无数据</p>
+        )}
+      </div>
+    </div>
+  );
+}

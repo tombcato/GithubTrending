@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 深色模式下同步页面底色，避免滚动越界区域露白 */
+html {
+  background-color: #ffffff;
+}
+
+html.dark {
+  background-color: #030712;
+}
