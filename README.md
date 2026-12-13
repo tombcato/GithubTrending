@@ -1,0 +1,74 @@
+# GitHub Trending 中文站
+
+一个追踪 GitHub Trending 的中文站点：每日抓取官方趋势榜，用机器翻译生成中文简介，并把每一次采集都存成可回溯的历史数据。
+
+## 功能
+
+- **今日 / 本周 / 本月榜**：对应 GitHub Trending 的三个周期
+- **语言筛选**：全部 / Python / TypeScript / JavaScript / Rust / Go / Java / C++，按钮与条目均使用 GitHub Linguist 官方配色
+- **排序**：默认（榜单原名次）/ 总 Star / 新增 Star（文案随周期变化）
+- **中文简介**：正文为中文译文，简介前的「译」角标可点击就地查看原文
+- **历史归档**：顶部日期选择器可回看任意一天的历史榜单
+- **上榜统计**：每条显示累计上榜天数、连续上榜天数、历史最高排名
+- **星标趋势**：条目右端迷你曲线，缺采样日用虚线连接
+- **深浅主题**：跟随系统，可手动切换并记忆偏好
+
+## 技术栈
+
+| 层 | 选型 |
+|---|---|
+| 前端 | Vite + React + TypeScript + Tailwind CSS（纯静态 SPA） |
+| 抓取 | `fetch` + cheerio 解析 `github.com/trending` |
+| 翻译 | Index-Translate（bilibili 免费 API，OpenAI 兼容），批量请求 + 逐条兜底 |
+| 存储 | 仓库内 JSON 文件（`public/data/`），git 历史即归档 |
+| 调度 | GitHub Actions cron，每 3 小时采集 + 构建 + 部署 |
+| 托管 | GitHub Pages |
+
+## 本地开发
+
+需要 Node 20+ 与 pnpm。
+
+```bash
+pnpm install
+pnpm collect   # 抓取榜单并翻译（首次约 1~2 分钟）
+pnpm dev       # 启动开发服务器，默认 http://localhost:5173
+```
+
+其他命令：
+
+```bash
+pnpm build     # 构建静态产物到 dist/
+pnpm preview   # 预览构建结果
+```
+
+## 数据文件
+
+```
+public/data/
+├── repos.json             # 仓库元数据 + 中文译文（兼作翻译缓存）
+├── index.json             # 快照日期索引（历史归档入口）
+├── stats.json             # 上榜天数 / 连续天数 / 最高排名（每次采集重算）
+├── stars.json             # 星标时序读数（趋势曲线用）
+└── snapshots/
+    └── YYYY-MM-DD.json    # 每日榜单快照
+```
+
+同一仓库的简介只翻译一次：描述未变化则复用缓存，原文本身是中文时直接跳过翻译。
+
+## 部署
+
+仓库已内置 `.github/workflows/collect.yml`，推送到 `main` 后：
+
+1. Settings → Pages → Source 选择 **GitHub Actions**
+2. 可选：在 Settings → Secrets 配置 `TRANSLATE_BASE_URL`、`TRANSLATE_API_KEY`、`TRANSLATE_MODEL` 覆盖默认翻译服务
+3. 每 3 小时自动采集、提交数据、构建并部署；也可在 Actions 页面手动触发
+
+## 数据来源与声明
+
+- 榜单数据抓取自 GitHub Trending 公开页面，仓库信息版权归各原作者所有。
+- 中文简介由机器翻译（Index-Translate）生成，仅作阅读辅助，可能存在误差，请以仓库原文为准。
+- 本项目仅做数据聚合与展示，与 GitHub 官方及任何上榜项目无隶属关系。
+
+## 许可证
+
+[MIT](LICENSE)
