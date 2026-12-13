@@ -1,5 +1,5 @@
 import { load } from "cheerio";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { translateBatch } from "./translate";
@@ -114,6 +114,60 @@ function writeJSON(path: string, data: unknown): void {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+interface RepoStat {
+  days: number; // 累计上榜天数
+  streak: number; // 截至最新快照的连续上榜天数
+  bestRank: number; // 历史最高排名（数值最小）
+  lastDate: string; // 最近一次上榜日期
+}
+
+function shiftDate(date: string, delta: number): string {
+  const d = new Date(`${date}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + delta);
+  return d.toISOString().slice(0, 10);
+}
+
+// 扫描全部快照，统计「上榜天数 / 连续天数 / 最高排名」（以每日全语言榜为准）
+function computeStats(): Record<string, RepoStat> {
+  if (!existsSync(SNAPSHOT_DIR)) return {};
+
+  const dates = readdirSync(SNAPSHOT_DIR)
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => f.replace(/\.json$/, ""))
+    .sort();
+
+  const byRepo = new Map<string, { dates: Set<string>; bestRank: number }>();
+  for (const date of dates) {
+    const snap = readJSON<Snapshot | null>(join(SNAPSHOT_DIR, `${date}.json`), null);
+    for (const item of snap?.lists?.daily?.all ?? []) {
+      const cur = byRepo.get(item.repo) ?? { dates: new Set<string>(), bestRank: Infinity };
+      cur.dates.add(date);
+      cur.bestRank = Math.min(cur.bestRank, item.rank);
+      byRepo.set(item.repo, cur);
+    }
+  }
+
+  const latest = dates[dates.length - 1] ?? "";
+  const stats: Record<string, RepoStat> = {};
+
+  for (const [repo, v] of byRepo) {
+    let streak = 0;
+    let cursor = latest;
+    while (v.dates.has(cursor)) {
+      streak++;
+      cursor = shiftDate(cursor, -1);
+    }
+    stats[repo] = {
+      days: v.dates.size,
+      streak,
+      bestRank: v.bestRank,
+      lastDate: Array.from(v.dates).sort().slice(-1)[0],
+    };
+  }
+
+  return stats;
+}
+
 async function main(): Promise<void> {
   const now = new Date();
   const today = now.toISOString().slice(0, 10);
@@ -213,6 +267,9 @@ async function main(): Promise<void> {
 
   writeJSON(reposPath, repos);
   writeJSON(starsPath, stars);
+
+  // 6) 基于全部快照重算「上榜天数 / 连续天数 / 最高排名」
+  writeJSON(join(DATA_DIR, "stats.json"), computeStats());
 
   console.log(
     `采集完成: ${today}，累计仓库数 ${Object.keys(repos).length}，本次翻译 ${toTranslate.length} 条`

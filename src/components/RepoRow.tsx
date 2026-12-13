@@ -1,14 +1,17 @@
 import { useState } from "react";
-import type { RepoMeta, SnapshotItem } from "../lib/types";
+import type { RepoMeta, RepoStat, SnapshotItem, StarReading } from "../lib/types";
 import { languageColor } from "../lib/langColors";
+import Sparkline from "./Sparkline";
 
 interface Props {
   item: SnapshotItem;
   meta?: RepoMeta;
+  stat?: RepoStat;
+  readings?: StarReading[];
   starLabel: string;
 }
 
-export default function RepoRow({ item, meta, starLabel }: Props) {
+export default function RepoRow({ item, meta, stat, readings, starLabel }: Props) {
   const [showOriginal, setShowOriginal] = useState(false);
 
   const original = meta?.description ?? "";
@@ -61,7 +64,7 @@ export default function RepoRow({ item, meta, starLabel }: Props) {
           </p>
         )}
 
-        <div className="mt-2 flex items-center gap-3 text-xs text-gray-500 dark:text-gray-400">
+        <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-500 dark:text-gray-400">
           {meta?.language && (
             <span className="inline-flex items-center gap-1">
               <span
@@ -75,6 +78,39 @@ export default function RepoRow({ item, meta, starLabel }: Props) {
           <span className="font-medium text-green-600 dark:text-green-400">
             +{item.starsToday.toLocaleString()} {starLabel}
           </span>
+
+          {stat && stat.days > 0 && (
+            <span
+              className="rounded bg-gray-100 px-1.5 py-0.5 text-[11px] text-gray-600 dark:bg-gray-800 dark:text-gray-300"
+              title="累计上榜天数（以每日全语言榜计）"
+            >
+              上榜 {stat.days} 天
+            </span>
+          )}
+
+          {stat && stat.streak >= 2 && (
+            <span
+              className="rounded bg-emerald-50 px-1.5 py-0.5 text-[11px] text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"
+              title="连续上榜天数"
+            >
+              连续 {stat.streak} 天
+            </span>
+          )}
+
+          {stat && stat.days >= 2 && (
+            <span
+              className="rounded bg-gray-100 px-1.5 py-0.5 text-[11px] text-gray-600 dark:bg-gray-800 dark:text-gray-300"
+              title="历史最高排名"
+            >
+              最高 #{stat.bestRank}
+            </span>
+          )}
+
+          {readings && readings.length >= 2 && (
+            <span className="ml-auto inline-flex items-center" title="近 30 次上榜的星标趋势">
+              <Sparkline readings={readings} />
+            </span>
+          )}
         </div>
       </div>
     </li>

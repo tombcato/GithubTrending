@@ -1,5 +1,13 @@
 import { useEffect, useMemo, useState } from "react";
-import type { Period, RepoMeta, Snapshot, SnapshotItem } from "./lib/types";
+import type {
+  IndexFile,
+  Period,
+  RepoMeta,
+  RepoStat,
+  Snapshot,
+  SnapshotItem,
+  StarReading,
+} from "./lib/types";
 import { fetchJSON } from "./lib/fetchData";
 import RepoRow from "./components/RepoRow";
 import LanguageFilter from "./components/LanguageFilter";
@@ -40,6 +48,10 @@ function getInitialTheme(): Theme {
 
 export default function App() {
   const [repos, setRepos] = useState<Record<string, RepoMeta>>({});
+  const [stars, setStars] = useState<Record<string, StarReading[]>>({});
+  const [stats, setStats] = useState<Record<string, RepoStat>>({});
+  const [dates, setDates] = useState<string[]>([]);
+  const [date, setDate] = useState("");
   const [snapshot, setSnapshot] = useState<Snapshot | null>(null);
   const [capturedAt, setCapturedAt] = useState("");
   const [period, setPeriod] = useState<Period>("daily");
@@ -54,20 +66,47 @@ export default function App() {
     localStorage.setItem(THEME_KEY, theme);
   }, [theme]);
 
+  // 首屏：日期索引 + 仓库元数据 + 星标时序 + 历史统计
   useEffect(() => {
     (async () => {
       try {
-        const index = await fetchJSON<{ latest: string }>("./data/index.json");
-        const snap = await fetchJSON<Snapshot>(`./data/snapshots/${index.latest}.json`);
-        const meta = await fetchJSON<Record<string, RepoMeta>>("./data/repos.json");
-        setSnapshot(snap);
-        setCapturedAt(snap.captured_at);
+        const [index, meta, starData, statData] = await Promise.all([
+          fetchJSON<IndexFile>("./data/index.json"),
+          fetchJSON<Record<string, RepoMeta>>("./data/repos.json"),
+          // 以下两个文件允许缺失（早期数据尚未生成）
+          fetchJSON<Record<string, StarReading[]>>("./data/stars.json").catch(() => ({})),
+          fetchJSON<Record<string, RepoStat>>("./data/stats.json").catch(() => ({})),
+        ]);
+        setDates(index.dates);
+        setDate(index.latest);
         setRepos(meta);
+        setStars(starData);
+        setStats(statData);
       } catch (e) {
         setError("数据加载失败，请先运行 pnpm collect 采集数据：" + (e as Error).message);
       }
     })();
   }, []);
+
+  // 切换日期时加载对应快照（历史归档）
+  useEffect(() => {
+    if (!date) return;
+    let cancelled = false;
+    (async () => {
+      try {
+        const snap = await fetchJSON<Snapshot>(`./data/snapshots/${date}.json`);
+        if (cancelled) return;
+        setSnapshot(snap);
+        setCapturedAt(snap.captured_at);
+        setError("");
+      } catch (e) {
+        if (!cancelled) setError(`加载 ${date} 的快照失败：` + (e as Error).message);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [date]);
 
   const languages = useMemo(() => {
     if (!snapshot) return ["all"];
@@ -87,7 +126,8 @@ export default function App() {
     return arr.map((it, i) => ({ ...it, rank: i + 1 }));
   }, [snapshot, period, effectiveLanguage, sort]);
 
-  const btnActive = "rounded-md bg-gray-900 px-3 py-1.5 text-sm font-medium text-white dark:bg-white dark:text-gray-900";
+  const btnActive =
+    "rounded-md bg-gray-900 px-3 py-1.5 text-sm font-medium text-white dark:bg-white dark:text-gray-900";
   const btnIdle =
     "rounded-md bg-gray-100 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700";
   const iconBtn =
@@ -97,13 +137,29 @@ export default function App() {
     <div className="min-h-screen bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100">
       <div className="mx-auto max-w-3xl px-4 py-8">
         <header className="mb-6 flex items-start justify-between gap-4">
-          <div>
+          <div className="min-w-0">
             <h1 className="text-2xl font-bold">GitHub Trending</h1>
-            <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
-              {capturedAt
-                ? `采集于 ${new Date(capturedAt).toLocaleString("zh-CN")}`
-                : "加载中…"}
-            </p>
+            <div className="mt-1 flex flex-wrap items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+              {dates.length > 0 && (
+                <select
+                  value={date}
+                  onChange={(e) => setDate(e.target.value)}
+                  aria-label="选择榜单日期"
+                  className="rounded border border-gray-300 bg-white px-1.5 py-0.5 text-sm text-gray-700 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200"
+                >
+                  {[...dates].reverse().map((d) => (
+                    <option key={d} value={d}>
+                      {d}
+                    </option>
+                  ))}
+                </select>
+              )}
+              <span>
+                {capturedAt
+                  ? `采集于 ${new Date(capturedAt).toLocaleString("zh-CN")}`
+                  : "加载中…"}
+              </span>
+            </div>
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
@@ -115,12 +171,29 @@ export default function App() {
               className={iconBtn}
             >
               {theme === "dark" ? (
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                >
                   <circle cx="12" cy="12" r="4" />
                   <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
                 </svg>
               ) : (
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
                   <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
                 </svg>
               )}
@@ -182,6 +255,8 @@ export default function App() {
                 key={item.repo}
                 item={item}
                 meta={repos[item.repo]}
+                stat={stats[item.repo]}
+                readings={stars[item.repo]}
                 starLabel={STAR_LABEL[period]}
               />
             ))}
