@@ -79,7 +79,7 @@ export default function RepoRow({ item, meta, stat, readings, starLabel }: Props
             +{item.starsToday.toLocaleString()} {starLabel}
           </span>
 
-          {stat && stat.days > 0 && (
+          {stat && stat.days >= 2 && (
             <span
               className="rounded bg-gray-100 px-1.5 py-0.5 text-[11px] text-gray-600 dark:bg-gray-800 dark:text-gray-300"
               title="累计上榜天数（以每日全语言榜计）"
