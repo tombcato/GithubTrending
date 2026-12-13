@@ -71,7 +71,8 @@ githubtrending/
 │
 ├── scripts/
 │   ├── collect.ts               # 采集核心逻辑（Actions 调用；也可本地 pnpm collect）
-│   └── translate.ts             # Index-Translate 批量翻译（含逐条兜底）
+│   ├── translate.ts             # Index-Translate 批量翻译（含逐条兜底）
+│   └── feed.ts                  # 生成 RSS（日榜一条，保留最近 30 天）
 │
 ├── src/                         # Vite + React 前端源码
 │   ├── main.tsx
@@ -95,6 +96,7 @@ githubtrending/
 │   └── stars.json               # 星标时序（曲线用）
 │
 ├── index.html                   # 入口（含主题预置脚本，防深色闪白）
+├── public/feed.xml              # RSS 产物（每次采集后重新生成）
 ├── vite.config.ts               # base: "./" 以兼容 Pages 子路径
 ├── tailwind.config.js           # darkMode: "class"
 ├── postcss.config.js
@@ -238,7 +240,7 @@ cron 触发（每 3 小时）
 |---|---|---|
 | **MVP** | ✅ 已完成（待上线） | 采集器（Actions）+ git/JSON 存储 + 今日/周/月榜 + 语言筛选（含语言配色）+ 排序（总 Star / 新增 Star）+ Index-Translate 中文描述 + 缓存 + 「译」角标 + 深浅主题 + GitHub 跳转 |
 | **上线** | ⏳ 待执行 | 见第 9 节 |
-| **第二阶段** | ✅ 已完成（待数据积累） | 历史归档页（日期选择器）+ 星标趋势曲线 + 「连续上榜天数」+ 历史最高排名 |
+| **第二阶段** | ✅ 已完成（待数据积累） | 历史归档页（日期选择器）+ 星标趋势曲线 + 「连续上榜天数」+ 历史最高排名 + RSS 订阅（日榜一条） |
 | **第三阶段（可选）** | 待定 | 项目对比、增速榜、topic 榜、仓库详情页、中文「今日研判」点评 |
 
 > 第二阶段功能已全部实现，但「上榜天数 / 连续天数 / 曲线」的说服力取决于数据天数——上线后每天自动增长。

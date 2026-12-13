@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>GitHub Trending 中文榜</title>
+    <link>https://tombcato.github.io/GithubTrending/</link>
+    <description>每日 GitHub Trending 榜单，附机器翻译的中文简介</description>
+    <language>zh-CN</language>
+    <ttl>180</ttl>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://tombcato.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-13 · GitHub Trending 中文榜</title>
+      <link>https://tombcato.github.io/GithubTrending/</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>1. mksglu/context-mode — 一款免费的本机插件，可将工具输出从编码智能体的上下文窗口中隔离。支持沙箱与 SQLite FTS5 搜索，减少 99% …
+2. DietrichGebert/ponytail — 让您的 AI 智能体像团队中最懒的资深开发者那样思考。最好的代码，是您从未写过的代码。
+3. cloudflare/security-audit-skill — 专为多阶段安全审计设计的编码智能体技能，可提供经独立验证、机器可读的审计结果。
+4. twobirdsfly/Hentai-Park — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护…
+5. koala73/worldmonitor — 开源实时全球情报仪表盘、REST API 与 MCP 服务器——涵盖地缘政治、冲突、航运咽喉要道、市场与国家风险等实时信…
+6. KeygraphHQ/shannon — Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实…
+7. AlexsJones/llmfit — 数百个模型与提供商。一条命令即可找出适合您硬件的模型。
+8. NousResearch/hermes-agent — 随您一同成长的智能体
+9. shiyu-coder/Kronos — Kronos：金融市场语言的基础模型
+10. MervinPraison/PraisonAI — 专为高度监管团队打造的私有 AI 智能体，也适用于希望在自己的电脑上使用 AI 的任何用户。开源 Python 智能体框…</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a> · JavaScript · ★ 38,875 · +1,067 今日<br/>一款免费的本机插件，可将工具输出从编码智能体的上下文窗口中隔离。支持沙箱与 SQLite FTS5 搜索，减少 99% 的上下文字节数。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 4 款以上智能体。零遥测。</p>
+<p><strong>#2</strong> · <a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a> · JavaScript · ★ 211,759 · +1,323 今日<br/>让您的 AI 智能体像团队中最懒的资深开发者那样思考。最好的代码，是您从未写过的代码。</p>
+<p><strong>#3</strong> · <a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a> · JavaScript · ★ 86,913 · +835 今日<br/>专为多阶段安全审计设计的编码智能体技能，可提供经独立验证、机器可读的审计结果。</p>
+<p><strong>#4</strong> · <a href="https://github.com/twobirdsfly/Hentai-Park">twobirdsfly/Hentai-Park</a> · TypeScript · ★ 11,495 · +1,651 今日<br/>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>
+<p><strong>#5</strong> · <a href="https://github.com/koala73/worldmonitor">koala73/worldmonitor</a> · TypeScript · ★ 94,065 · +606 今日<br/>开源实时全球情报仪表盘、REST API 与 MCP 服务器——涵盖地缘政治、冲突、航运咽喉要道、市场与国家风险等实时信息。</p>
+<p><strong>#6</strong> · <a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a> · TypeScript · ★ 53,317 · +78 今日<br/>Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境前证明其存在。</p>
+<p><strong>#7</strong> · <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> · Rust · ★ 40,127 · +193 今日<br/>数百个模型与提供商。一条命令即可找出适合您硬件的模型。</p>
+<p><strong>#8</strong> · <a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a> · Python · ★ 271,575 · +579 今日<br/>随您一同成长的智能体</p>
+<p><strong>#9</strong> · <a href="https://github.com/shiyu-coder/Kronos">shiyu-coder/Kronos</a> · Python · ★ 49,024 · +65 今日<br/>Kronos：金融市场语言的基础模型</p>
+<p><strong>#10</strong> · <a href="https://github.com/MervinPraison/PraisonAI">MervinPraison/PraisonAI</a> · Python · ★ 10,246 · +27 今日<br/>专为高度监管团队打造的私有 AI 智能体，也适用于希望在自己的电脑上使用 AI 的任何用户。开源 Python 智能体框架，可完全离线运行。</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

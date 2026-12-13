@@ -9,7 +9,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "collect": "tsx scripts/collect.ts"
+    "collect": "tsx scripts/collect.ts",
+    "feed": "tsx scripts/feed.ts"
   },
   "dependencies": {
     "cheerio": "^1.0.0",
