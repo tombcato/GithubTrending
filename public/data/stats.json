@@ -1,74 +1,74 @@
 {
   "mksglu/context-mode": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 1,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "DietrichGebert/ponytail": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 2,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "cloudflare/security-audit-skill": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 3,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "twobirdsfly/Hentai-Park": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 4,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "koala73/worldmonitor": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 5,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "KeygraphHQ/shannon": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 6,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "AlexsJones/llmfit": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 7,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "NousResearch/hermes-agent": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 8,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "shiyu-coder/Kronos": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 9,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "MervinPraison/PraisonAI": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 10,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "antoniaci/blackbird": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 11,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   },
   "abhinavxd/libredesk": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 12,
-    "lastDate": "2026-12-13"
+    "lastDate": "2026-12-14"
   }
 }
