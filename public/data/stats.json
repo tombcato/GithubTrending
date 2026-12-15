@@ -1,74 +1,116 @@
 {
   "mksglu/context-mode": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 1,
-    "lastDate": "2026-12-14"
+    "lastDate": "2026-12-15"
   },
   "DietrichGebert/ponytail": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 2,
     "lastDate": "2026-12-14"
   },
   "cloudflare/security-audit-skill": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 3,
     "lastDate": "2026-12-14"
   },
   "twobirdsfly/Hentai-Park": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 4,
-    "lastDate": "2026-12-14"
+    "lastDate": "2026-12-15"
   },
   "koala73/worldmonitor": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 5,
     "lastDate": "2026-12-14"
   },
   "KeygraphHQ/shannon": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 6,
-    "lastDate": "2026-12-14"
+    "lastDate": "2026-12-15"
   },
   "AlexsJones/llmfit": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 7,
-    "lastDate": "2026-12-14"
+    "lastDate": "2026-12-15"
   },
   "NousResearch/hermes-agent": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 8,
-    "lastDate": "2026-12-14"
+    "lastDate": "2026-12-15"
   },
   "shiyu-coder/Kronos": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 9,
     "lastDate": "2026-12-14"
   },
   "MervinPraison/PraisonAI": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 10,
     "lastDate": "2026-12-14"
   },
   "antoniaci/blackbird": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 11,
     "lastDate": "2026-12-14"
   },
   "abhinavxd/libredesk": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
+    "bestRank": 3,
+    "lastDate": "2026-12-15"
+  },
+  "heygen-com/hyperframes": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 1,
+    "lastDate": "2026-12-15"
+  },
+  "horizon-rust/horizon": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 4,
+    "lastDate": "2026-12-15"
+  },
+  "openai/skills": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 5,
+    "lastDate": "2026-12-15"
+  },
+  "Alishahryar1/free-claude-code": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 6,
+    "lastDate": "2026-12-15"
+  },
+  "qbittorrent/qBittorrent": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 11,
+    "lastDate": "2026-12-15"
+  },
+  "openai/openai-cookbook": {
+    "days": 1,
+    "streak": 1,
     "bestRank": 12,
-    "lastDate": "2026-12-14"
+    "lastDate": "2026-12-15"
+  },
+  "Genymobile/scrcpy": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 13,
+    "lastDate": "2026-12-15"
   }
 }
