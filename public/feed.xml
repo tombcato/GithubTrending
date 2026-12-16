@@ -6,8 +6,34 @@
     <description>每日 GitHub Trending 榜单，附机器翻译的中文简介</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-16 · GitHub Trending 中文榜</title>
+      <link>https://tombcato.github.io/GithubTrending/</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>1. BitterSecurity/Decepticon — 红队自主黑客智能体
+2. heygen-com/hyperframes — 开源 AI 视频编辑器：编辑自己的素材，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重…
+3. NousResearch/hermes-agent — 随您一同成长的智能体
+4. horizon-rust/horizon — 用 Rust 重写的 Minecraft 26.3。
+5. twobirdsfly/Hentai-Park — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护…
+6. obra/superpowers — 一个真正可用的智能体技能框架与软件开发方法论。
+7. mksglu/context-mode — 一款免费的本机插件，可将工具输出从编码智能体的上下文窗口中隔离。支持沙箱与 SQLite FTS5 搜索，减少 99% …
+8. shiyu-coder/Kronos — Kronos：金融市场语言的基础模型
+9. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
+10. danieldaeschle/rusty-teams — 一款快速、原生的 Microsoft Teams 聊天客户端。</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 16,574 · +1,685 今日<br/>红队自主黑客智能体</p>
+<p><strong>#2</strong> · <a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a> · TypeScript · ★ 107,193 · +3,193 今日<br/>开源 AI 视频编辑器：编辑自己的素材，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 打造。</p>
+<p><strong>#3</strong> · <a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a> · Python · ★ 273,156 · +672 今日<br/>随您一同成长的智能体</p>
+<p><strong>#4</strong> · <a href="https://github.com/horizon-rust/horizon">horizon-rust/horizon</a> · Rust · ★ 14,193 · +1,216 今日<br/>用 Rust 重写的 Minecraft 26.3。</p>
+<p><strong>#5</strong> · <a href="https://github.com/twobirdsfly/Hentai-Park">twobirdsfly/Hentai-Park</a> · TypeScript · ★ 17,722 · +2,654 今日<br/>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>
+<p><strong>#6</strong> · <a href="https://github.com/obra/superpowers">obra/superpowers</a> · Shell · ★ 338,693 · +588 今日<br/>一个真正可用的智能体技能框架与软件开发方法论。</p>
+<p><strong>#7</strong> · <a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a> · JavaScript · ★ 41,357 · +968 今日<br/>一款免费的本机插件，可将工具输出从编码智能体的上下文窗口中隔离。支持沙箱与 SQLite FTS5 搜索，减少 99% 的上下文字节数。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 4 款以上智能体。零遥测。</p>
+<p><strong>#8</strong> · <a href="https://github.com/shiyu-coder/Kronos">shiyu-coder/Kronos</a> · Python · ★ 49,535 · +76 今日<br/>Kronos：金融市场语言的基础模型</p>
+<p><strong>#9</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 348,575 · +953 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#10</strong> · <a href="https://github.com/danieldaeschle/rusty-teams">danieldaeschle/rusty-teams</a> · Rust · ★ 2,020 · +621 今日<br/>一款快速、原生的 Microsoft Teams 聊天客户端。</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-15 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>

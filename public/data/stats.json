@@ -1,9 +1,9 @@
 {
   "mksglu/context-mode": {
-    "days": 3,
-    "streak": 3,
+    "days": 4,
+    "streak": 4,
     "bestRank": 1,
-    "lastDate": "2026-12-15"
+    "lastDate": "2026-12-16"
   },
   "DietrichGebert/ponytail": {
     "days": 2,
@@ -18,10 +18,10 @@
     "lastDate": "2026-12-14"
   },
   "twobirdsfly/Hentai-Park": {
-    "days": 3,
-    "streak": 3,
+    "days": 4,
+    "streak": 4,
     "bestRank": 4,
-    "lastDate": "2026-12-15"
+    "lastDate": "2026-12-16"
   },
   "koala73/worldmonitor": {
     "days": 2,
@@ -31,27 +31,27 @@
   },
   "KeygraphHQ/shannon": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 6,
     "lastDate": "2026-12-15"
   },
   "AlexsJones/llmfit": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 7,
     "lastDate": "2026-12-15"
   },
   "NousResearch/hermes-agent": {
-    "days": 3,
-    "streak": 3,
-    "bestRank": 8,
-    "lastDate": "2026-12-15"
+    "days": 4,
+    "streak": 4,
+    "bestRank": 3,
+    "lastDate": "2026-12-16"
   },
   "shiyu-coder/Kronos": {
-    "days": 2,
-    "streak": 0,
-    "bestRank": 9,
-    "lastDate": "2026-12-14"
+    "days": 3,
+    "streak": 1,
+    "bestRank": 8,
+    "lastDate": "2026-12-16"
   },
   "MervinPraison/PraisonAI": {
     "days": 2,
@@ -67,50 +67,80 @@
   },
   "abhinavxd/libredesk": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 3,
     "lastDate": "2026-12-15"
   },
   "heygen-com/hyperframes": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 1,
-    "lastDate": "2026-12-15"
+    "lastDate": "2026-12-16"
   },
   "horizon-rust/horizon": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 4,
-    "lastDate": "2026-12-15"
+    "lastDate": "2026-12-16"
   },
   "openai/skills": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 5,
     "lastDate": "2026-12-15"
   },
   "Alishahryar1/free-claude-code": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 6,
     "lastDate": "2026-12-15"
   },
   "qbittorrent/qBittorrent": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 11,
     "lastDate": "2026-12-15"
   },
   "openai/openai-cookbook": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 12,
     "lastDate": "2026-12-15"
   },
   "Genymobile/scrcpy": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 13,
     "lastDate": "2026-12-15"
+  },
+  "BitterSecurity/Decepticon": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 1,
+    "lastDate": "2026-12-16"
+  },
+  "obra/superpowers": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 6,
+    "lastDate": "2026-12-16"
+  },
+  "mattpocock/skills": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 9,
+    "lastDate": "2026-12-16"
+  },
+  "danieldaeschle/rusty-teams": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 10,
+    "lastDate": "2026-12-16"
+  },
+  "openai/plugins": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 11,
+    "lastDate": "2026-12-16"
   }
 }
