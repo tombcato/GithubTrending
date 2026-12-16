@@ -1,9 +1,9 @@
 {
   "mksglu/context-mode": {
-    "days": 4,
-    "streak": 4,
+    "days": 3,
+    "streak": 0,
     "bestRank": 1,
-    "lastDate": "2026-12-16"
+    "lastDate": "2026-12-15"
   },
   "DietrichGebert/ponytail": {
     "days": 2,
@@ -18,10 +18,10 @@
     "lastDate": "2026-12-14"
   },
   "twobirdsfly/Hentai-Park": {
-    "days": 4,
-    "streak": 4,
+    "days": 3,
+    "streak": 0,
     "bestRank": 4,
-    "lastDate": "2026-12-16"
+    "lastDate": "2026-12-15"
   },
   "koala73/worldmonitor": {
     "days": 2,
@@ -42,16 +42,16 @@
     "lastDate": "2026-12-15"
   },
   "NousResearch/hermes-agent": {
-    "days": 4,
-    "streak": 4,
-    "bestRank": 3,
-    "lastDate": "2026-12-16"
+    "days": 3,
+    "streak": 0,
+    "bestRank": 8,
+    "lastDate": "2026-12-15"
   },
   "shiyu-coder/Kronos": {
-    "days": 3,
-    "streak": 1,
-    "bestRank": 8,
-    "lastDate": "2026-12-16"
+    "days": 2,
+    "streak": 0,
+    "bestRank": 9,
+    "lastDate": "2026-12-14"
   },
   "MervinPraison/PraisonAI": {
     "days": 2,
@@ -113,34 +113,64 @@
     "bestRank": 13,
     "lastDate": "2026-12-15"
   },
-  "BitterSecurity/Decepticon": {
+  "openai/plugins": {
     "days": 1,
     "streak": 1,
     "bestRank": 1,
     "lastDate": "2026-12-16"
   },
-  "obra/superpowers": {
+  "danieldaeschle/rusty-teams": {
     "days": 1,
     "streak": 1,
-    "bestRank": 6,
+    "bestRank": 2,
+    "lastDate": "2026-12-16"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 4,
     "lastDate": "2026-12-16"
   },
   "mattpocock/skills": {
     "days": 1,
     "streak": 1,
+    "bestRank": 5,
+    "lastDate": "2026-12-16"
+  },
+  "BitterSecurity/Decepticon": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 6,
+    "lastDate": "2026-12-16"
+  },
+  "Zaneris/passenger": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 7,
+    "lastDate": "2026-12-16"
+  },
+  "jamwithai/production-agentic-rag-course": {
+    "days": 1,
+    "streak": 1,
     "bestRank": 9,
     "lastDate": "2026-12-16"
   },
-  "danieldaeschle/rusty-teams": {
+  "vllm-project/vllm-ascend": {
     "days": 1,
     "streak": 1,
     "bestRank": 10,
     "lastDate": "2026-12-16"
   },
-  "openai/plugins": {
+  "aquasecurity/trivy": {
     "days": 1,
     "streak": 1,
     "bestRank": 11,
+    "lastDate": "2026-12-16"
+  },
+  "gofiber/fiber": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 12,
     "lastDate": "2026-12-16"
   }
 }

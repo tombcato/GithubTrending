@@ -4,63 +4,63 @@
     "description_zh": "一款免费的本机插件，可将工具输出从编码智能体的上下文窗口中隔离。支持沙箱与 SQLite FTS5 搜索，减少 99% 的上下文字节数。兼容 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等 4 款以上智能体。零遥测。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 41357
+    "stars": 41678
   },
   "DietrichGebert/ponytail": {
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "description_zh": "让您的 AI 智能体像团队中最懒的资深开发者那样思考。最好的代码，是您从未写过的代码。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 214094
+    "stars": 214502
   },
   "cloudflare/security-audit-skill": {
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "description_zh": "专为多阶段安全审计设计的编码智能体技能，可提供经独立验证、机器可读的审计结果。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 88071
+    "stars": 88225
   },
   "twobirdsfly/Hentai-Park": {
     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "description_zh": null,
     "language": "TypeScript",
     "homepage": null,
-    "stars": 17723
+    "stars": 18501
   },
   "koala73/worldmonitor": {
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "description_zh": "开源实时全球情报仪表盘、REST API 与 MCP 服务器——涵盖地缘政治、冲突、航运咽喉要道、市场与国家风险等实时信息。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 95060
+    "stars": 95165
   },
   "KeygraphHQ/shannon": {
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "description_zh": "Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境前证明其存在。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 54482
+    "stars": 54594
   },
   "AlexsJones/llmfit": {
     "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "description_zh": "数百个模型与提供商。一条命令即可找出适合您硬件的模型。",
     "language": "Rust",
     "homepage": null,
-    "stars": 41187
+    "stars": 41287
   },
   "NousResearch/hermes-agent": {
     "description": "The agent that grows with you",
     "description_zh": "随您一同成长的智能体",
     "language": "Python",
     "homepage": null,
-    "stars": 273156
+    "stars": 273453
   },
   "shiyu-coder/Kronos": {
     "description": "Kronos: A Foundation Model for the Language of Financial Markets",
     "description_zh": "Kronos：金融市场语言的基础模型",
     "language": "Python",
     "homepage": null,
-    "stars": 49535
+    "stars": 49677
   },
   "MervinPraison/PraisonAI": {
     "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
@@ -81,35 +81,35 @@
     "description_zh": "开源、可自托管的单二进制文件客户支持工作台。Intercom、Zendesk、Chatwoot 的轻量级替代方案。",
     "language": "Go",
     "homepage": null,
-    "stars": 5325
+    "stars": 5360
   },
   "langbot-app/LangBot": {
     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "description_zh": null,
     "language": "Python",
     "homepage": null,
-    "stars": 25119
+    "stars": 25248
   },
   "hindsightai/hindsight": {
     "description": "Hindsight: Agent Memory That Learns",
     "description_zh": "Hindsight：具备学习能力的智能体记忆",
     "language": "Python",
     "homepage": null,
-    "stars": 73784
+    "stars": 73968
   },
   "google-research/timesfm": {
     "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
     "description_zh": "TimesFM（时间序列基础模型）是由 Google Research 开发、用于时间序列预测的预训练时间序列基础模型。",
     "language": "Python",
     "homepage": null,
-    "stars": 36331
+    "stars": 36447
   },
   "Shubhamsaboo/awesome-llm-apps": {
     "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
     "description_zh": "100 多款 AI 智能体、智能体技能与 RAG 应用——免费且开源。",
     "language": "Python",
     "homepage": null,
-    "stars": 148207
+    "stars": 148264
   },
   "kaifcodec/user-scanner": {
     "description": "🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting.",
@@ -123,7 +123,7 @@
     "description_zh": "Wan：开放且先进的大规模视频生成模型",
     "language": "Python",
     "homepage": null,
-    "stars": 19967
+    "stars": 20066
   },
   "huggingface/trl": {
     "description": "Train transformer language models with reinforcement learning.",
@@ -144,7 +144,7 @@
     "description_zh": "Codex 技能目录",
     "language": "Python",
     "homepage": null,
-    "stars": 30286
+    "stars": 30356
   },
   "VectifyAI/PageIndex": {
     "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
@@ -172,7 +172,7 @@
     "description_zh": "开源 AI 视频编辑器：编辑自己的素材，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 打造。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 107194
+    "stars": 108181
   },
   "elie222/inbox-zero": {
     "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
@@ -193,14 +193,14 @@
     "description_zh": "真正能办事的 AI。支持任意操作系统和平台。龙虾之道。🦞",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 396270
+    "stars": 396307
   },
   "bookorbit/bookorbit": {
     "description": "BookOrbit: Your Reading Space",
     "description_zh": "BookOrbit：您的阅读空间",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 8092
+    "stars": 8135
   },
   "CNCKitchen/ScanRuler": {
     "description": "",
@@ -228,7 +228,7 @@
     "description_zh": "每月 101 亿个令牌。87 家免费 LLM 提供商。1313 个免费模型端点。全部通过统一的 /v1 端点提供，并支持任意自定义的 OpenAI 兼容端点。智能路由、自动故障转移、加密密钥。仅限个人实验。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 65933
+    "stars": 66120
   },
   "Crosstalk-Solutions/project-nomad": {
     "description": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.",
@@ -249,7 +249,7 @@
     "description_zh": "MiniMax Code：在成本与注意力约束下交付智能",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 3643
+    "stars": 3666
   },
   "AgnesAI-Labs/agnes-harness": {
     "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
@@ -263,21 +263,21 @@
     "description_zh": "OpenAI 插件",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 9338
+    "stars": 9773
   },
   "tt-a1i/archify": {
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
     "description_zh": "将任何想法、计划或代码库转换为交互式图表或单页答案：支持 10 种图表类型、架构诊断、故事视频和 PR 讲解。适用于 Claude Code、Codex、Cursor 等的智能体技能。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 111092
+    "stars": 111369
   },
   "is-a-dev/register": {
     "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
     "description_zh": "获取一个专属于您的、外观精美的 “.is-a.dev” 子域名。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 12155
+    "stars": 12162
   },
   "expressjs/express": {
     "description": "Fast, unopinionated, minimalist web framework for node.",
@@ -305,14 +305,14 @@
     "description_zh": "适用于 Rust 的 GPU 加速开源 UI 框架，结合即时模式与保留模式。🚀",
     "language": "Rust",
     "homepage": null,
-    "stars": 7092
+    "stars": 7211
   },
   "GeorgeXie2333/usque-app": {
     "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
     "description_zh": "适用于 Windows、macOS、Linux 和 Android 的非官方 Cloudflare WARP MASQUE 客户端：通过 MASQUE 提供系统级 VPN、SOCKS5 和 HTTP 代理，支持链式代理与路由规则。",
     "language": "Rust",
     "homepage": null,
-    "stars": 1735
+    "stars": 1778
   },
   "openai/codex": {
     "description": "Coding agent that runs in your terminal",
@@ -333,21 +333,21 @@
     "description_zh": null,
     "language": "Rust",
     "homepage": null,
-    "stars": 21821
+    "stars": 22728
   },
   "horizon-rust/horizon": {
     "description": "Minecraft 26.3 rewritten in Rust.",
     "description_zh": "用 Rust 重写的 Minecraft 26.3。",
     "language": "Rust",
     "homepage": null,
-    "stars": 14193
+    "stars": 14642
   },
   "ruvnet/RuView": {
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
     "description_zh": "π RuView 将普通 WiFi 信号转化为实时空间智能、生命体征监测与存在检测——全程无需任何视频像素。",
     "language": "Rust",
     "homepage": null,
-    "stars": 107348
+    "stars": 107554
   },
   "verus-lang/verus": {
     "description": "Verified Rust for low-level systems code",
@@ -361,42 +361,42 @@
     "description_zh": "面向智能体系统的模型路由器。可在 <50ms 内将每个提示路由至合适的模型。仅需更改端点，即可将成本降低 40%-70%。",
     "language": "Go",
     "homepage": null,
-    "stars": 6486
+    "stars": 6498
   },
   "BaaRai/ARTEX": {
     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "description_zh": "ARTEX：AI 自主渗透测试系统。支持自托管、与模型无关，并提供证据支持的测试结果。由社区延续维护 Autumn-27/ARTEX，采用 AGPL-3.0 许可证。",
     "language": "Go",
     "homepage": null,
-    "stars": 43137
+    "stars": 43715
   },
   "pocket-id/pocket-id": {
     "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
     "description_zh": "最符合用户习惯的 OpenID Connect Certified™ 与 OAuth 2.0 提供商，支持用户使用密码密钥登录您的应用程序。",
     "language": "Go",
     "homepage": null,
-    "stars": 10972
+    "stars": 10988
   },
   "Wei-Shaw/sub2api": {
     "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
     "description_zh": null,
     "language": "Go",
     "homepage": null,
-    "stars": 47551
+    "stars": 47599
   },
   "charmbracelet/crush": {
     "description": "Glamourous agentic coding for all 💘",
     "description_zh": "面向所有人的酷炫智能体编码 💘",
     "language": "Go",
     "homepage": null,
-    "stars": 29725
+    "stars": 29734
   },
   "vshulcz/deja-vu": {
     "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
     "description_zh": "为 53 个编码智能体提供零云端本地内存。在磁盘上索引会话日志，采用 590 个 token 的 MCP 模式，支持亚毫秒级搜索。",
     "language": "Go",
     "homepage": null,
-    "stars": 1922
+    "stars": 1927
   },
   "moonD4rk/HackBrowserData": {
     "description": "Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.",
@@ -417,7 +417,7 @@
     "description_zh": null,
     "language": "Go",
     "homepage": null,
-    "stars": 2216
+    "stars": 2219
   },
   "router-for-me/CLIProxyAPI": {
     "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
@@ -431,14 +431,14 @@
     "description_zh": "D2 是一种现代图表脚本语言，可将文本转换为图表。",
     "language": "Go",
     "homepage": null,
-    "stars": 26213
+    "stars": 26228
   },
   "HelixDB/helix-foundry": {
     "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
     "description_zh": "连接贵公司的数据，让智能体基于这些数据起草本体论，然后将其加载到 HelixDB 中，形成一个可供您探索与提问的图。可托管于 foundry.helix-db.com，或在您的本地机器上运行。",
     "language": "Go",
     "homepage": null,
-    "stars": 2672
+    "stars": 2693
   },
   "hatchet-dev/hatchet": {
     "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
@@ -459,7 +459,7 @@
     "description_zh": "适用于任何本地 AI 服务器的可靠模型切换方案。已获数千用户选择。开箱即用。如果我们不支持某项功能，您可能根本不需要它。",
     "language": "Go",
     "homepage": null,
-    "stars": 6508
+    "stars": 6514
   },
   "meshery/meshery": {
     "description": "Meshery, the cloud native manager",
@@ -494,7 +494,7 @@
     "description_zh": "Termux - 一款适用于 Android OS 的终端仿真应用，可通过多种软件包进行扩展。",
     "language": "Java",
     "homepage": null,
-    "stars": 67154
+    "stars": 67195
   },
   "apache/cassandra": {
     "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
@@ -529,7 +529,7 @@
     "description_zh": "适用于 Android 的 GameStream 客户端",
     "language": "Java",
     "homepage": null,
-    "stars": 7821
+    "stars": 7826
   },
   "jean-voila/FeurStagram": {
     "description": "Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.",
@@ -564,7 +564,7 @@
     "description_zh": "Telegram X 的主仓库——适用于 Android 的官方 Telegram 客户端替代方案。",
     "language": "Java",
     "homepage": null,
-    "stars": 6349
+    "stars": 6350
   },
   "crimera/piko": {
     "description": "morphe patches for twitter and instagram",
@@ -578,7 +578,7 @@
     "description_zh": "Play Services 的自由实现",
     "language": "Java",
     "homepage": null,
-    "stars": 15769
+    "stars": 15771
   },
   "Anuken/Mindustry": {
     "description": "The automation tower defense RTS",
@@ -592,21 +592,21 @@
     "description_zh": "最广泛使用的高性能 Minecraft 服务器，旨在修复游戏玩法和机制中的不一致问题",
     "language": "Java",
     "homepage": null,
-    "stars": 12900
+    "stars": 12901
   },
   "TeamNewPipe/NewPipe": {
     "description": "A libre lightweight streaming front-end for Android.",
     "description_zh": "适用于 Android 的自由轻量级流媒体前端。",
     "language": "Java",
     "homepage": null,
-    "stars": 41425
+    "stars": 41460
   },
   "StarRocks/starrocks": {
     "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
     "description_zh": "全球最快的开源查询引擎，可在数据湖仓内外实现亚秒级分析。StarRocks 具备支持几乎所有场景的灵活性，为多维分析、实时分析和 ad-hoc 查询提供同类最佳的性能。该项目由 Linux 基金会管理。",
     "language": "Java",
     "homepage": null,
-    "stars": 12350
+    "stars": 12351
   },
   "xwtk/hmg_nemesis": {
     "description": "Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with Gen5W head units.",
@@ -620,7 +620,7 @@
     "description_zh": "一款适用于 Android、Windows、Mac、Linux 和 iOS 的 PSP 模拟器，采用 C++ 编写。想要贡献代码？欢迎通过 https://discord.gg/5NJB6dD 加入我们的 Discord 社区，或直接提交 pull request / issue。",
     "language": "C++",
     "homepage": null,
-    "stars": 15298
+    "stars": 15303
   },
   "AlexandreRouma/SDRPlusPlus": {
     "description": "Cross-Platform SDR Software",
@@ -641,7 +641,7 @@
     "description_zh": "llama.cpp 分支版本，包含更多 SOTA 量化模型并提升了性能",
     "language": "C++",
     "homepage": null,
-    "stars": 3598
+    "stars": 3601
   },
   "dashdogy/MFG-Unlocker": {
     "description": "DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs",
@@ -655,7 +655,7 @@
     "description_zh": "私密、快速、诚实的网页浏览器",
     "language": "C++",
     "homepage": null,
-    "stars": 23869
+    "stars": 23893
   },
   "orailnoor/cross-platform-llm-client": {
     "description": "A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored language models.",
@@ -669,7 +669,7 @@
     "description_zh": "在小于 RAM 容量的情况下运行 MoE 模型。在手机、笔记本电脑或边缘设备上运行 Frontier 级 MoE 模型。基于原版 llama.cpp 实现无损运行。自适应流式优化器。适用于任何硬件、任何操作系统、任何模型、任何量化方案，并通过本地 OpenAI 兼容服务器提供服务。",
     "language": "C++",
     "homepage": null,
-    "stars": 1656
+    "stars": 1659
   },
   "google-ai-edge/mediapipe": {
     "description": "Cross-platform, customizable ML solutions for live and streaming media.",
@@ -725,63 +725,63 @@
     "description_zh": "开源推理引擎，可将模型分布到您的 GPU、RAM 和 SSD 上，从而在普通 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU 环境。",
     "language": "Rust",
     "homepage": null,
-    "stars": 20683
+    "stars": 21013
   },
   "RinDig/icm-architect": {
     "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
     "description_zh": "智能体技能：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构表示智能体架构），或将现有文件夹重构为 ICM 工作区。",
     "language": "Python",
     "homepage": null,
-    "stars": 12815
+    "stars": 12935
   },
   "jesdga95/basalt": {
     "description": "Local inference engine optimized for NVIDIA Blackwell",
     "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
     "language": "C++",
     "homepage": null,
-    "stars": 7469
+    "stars": 7635
   },
   "BitterSecurity/Decepticon": {
     "description": "Autonomous Hacking Agent for Red Team",
     "description_zh": "红队自主黑客智能体",
     "language": "Python",
     "homepage": null,
-    "stars": 16574
+    "stars": 17483
   },
   "thesysdev/openui": {
     "description": "The Open Standard for Generative UI",
     "description_zh": "生成式 UI 开放标准",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 23997
+    "stars": 24168
   },
   "Niko1221/Strata": {
     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "description_zh": "在任意消费级硬件上运行大型 AI 模型：一键安装，支持 Windows / Linux / Mac。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。",
     "language": "C++",
     "homepage": null,
-    "stars": 64397
+    "stars": 64747
   },
   "stablyai/orca": {
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "description_zh": "Orca 让你可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一整套机器人。支持桌面端、移动端和远程运行时。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 186745
+    "stars": 188310
   },
   "andrewyng/openworker": {
     "description": "",
     "description_zh": null,
     "language": "Rust",
     "homepage": null,
-    "stars": 23651
+    "stars": 23677
   },
   "PurpleDoubleD/locally-uncensored": {
     "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "description_zh": "适用于你桌面的本地 AI 一体化工作室：集聊天、图像和视频生成以及编码代理于一身，是一款免费的开源应用。支持 Windows 和 Linux。无需 Docker、无需终端、无需云端。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 9423
+    "stars": 9569
   },
   "Infisical/infisical": {
     "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
@@ -791,53 +791,53 @@
     "stars": 34185
   },
   "unslothai/unsloth": {
-    "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "description_zh": "用于快速运行和训练 LLM 及扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "description_zh": "在本地运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
     "language": "Python",
     "homepage": null,
-    "stars": 84263
+    "stars": 84346
   },
   "jackwener/OpenCLI": {
     "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
     "description_zh": "将任意网站变为你的 CLI，并为你登录后的 Chrome 自动化操作，供 AI 代理（Claude Code、Cursor、MCP）使用。内置 170 多个网站适配器及通用浏览器基础功能。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 33513
+    "stars": 33541
   },
   "VoltAgent/awesome-design-md": {
     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
     "description_zh": "对知名品牌设计系统的 DESIGN.md 文件进行分析的合集。只需将一个文件放入你的项目，即可让编码代理生成相匹配的 UI。",
     "language": null,
     "homepage": null,
-    "stars": 141118
+    "stars": 141389
   },
   "jundot/omlx": {
     "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "description_zh": "专为 Apple Silicon 打造的 LLM 推理服务器，支持连续批处理与 SSD 缓存 — 可通过 macOS 菜单栏进行管理。",
     "language": "Python",
     "homepage": null,
-    "stars": 25816
+    "stars": 25852
   },
   "ethanplusai/sellbird": {
     "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
     "description_zh": "Sellbird（前身为 Harvey）：可在你的 Claude 或 ChatGPT 套餐上运行的开源外联平台。它能查找公司和决策者、验证电子邮件、撰写个性化冷邮件、发送邮件并处理回复。",
     "language": "Python",
     "homepage": null,
-    "stars": 11539
+    "stars": 11601
   },
   "forcedotcom/sf-skills": {
     "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
     "description_zh": "Salesforce 精心整理的用于构建应用的代理技能集。针对 Agentforce Vibes 进行了优化，兼容所有 AI 工具。",
     "language": "Python",
     "homepage": null,
-    "stars": 1680
+    "stars": 1704
   },
   "microsoft/agent-framework": {
     "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
     "description_zh": "一个用于构建、编排和部署 AI 代理及多代理工作流的框架，支持 Python 和 .NET。",
     "language": "Python",
     "homepage": null,
-    "stars": 366
+    "stars": 380
   },
   "MaryCache/imozuru": {
     "description": "知らない分野を、原文にたどりつくまで芋づる式に掘る Claude Code のスキル",
@@ -851,7 +851,7 @@
     "description_zh": "打破束缚你的枷锁",
     "language": "Python",
     "homepage": null,
-    "stars": 10662
+    "stars": 10676
   },
   "ayghri/i-have-adhd": {
     "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
@@ -872,14 +872,14 @@
     "description_zh": null,
     "language": "Python",
     "homepage": null,
-    "stars": 23899
+    "stars": 23947
   },
   "karpathy/autoresearch": {
     "description": "AI agents running research on single-GPU nanochat training automatically",
     "description_zh": "在单 GPU 上自动运行 nanochat 训练的 AI 代理正在开展研究。",
     "language": "Python",
     "homepage": null,
-    "stars": 102394
+    "stars": 102433
   },
   "ruvnet/ruflo": {
     "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
@@ -893,28 +893,28 @@
     "description_zh": "可视化任意 GitHub 代码库：免费生成交互式架构图和一分钟讲解视频。将任意 GitHub URL 中的 'hub' 替换为 'diagram' 即可。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 20138
+    "stars": 20178
   },
   "genspark-ai/genoffice": {
     "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
     "description_zh": "免费开源的 AI 办公套件：包含文档、表格、幻灯片、PDF、Markdown 和 HTML 编辑器，并内置 AI 代理，此外还提供 `genoffice` CLI 和代理技能，让 Claude Code、Codex 和 Cursor 能够在本机创建和编辑真实的 .docx/.xlsx/.pptx 文件。自备密钥即可使用。支持 macOS、Windows 和 Linux。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 15006
+    "stars": 15113
   },
   "THU-MAIC/OpenMAIC": {
     "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
     "description_zh": "开放的多代理互动课堂 — 只需一键即可获得沉浸式多代理学习体验。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 47528
+    "stars": 47592
   },
   "garrytan/gstack": {
     "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
     "description_zh": "交付由代理编写且值得信赖的代码：支持审查、QA、破坏性命令防护，以及附带自身证据的 PR，适用于 Claude Code 及其他编码代理。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 144252
+    "stars": 144329
   },
   "BytePioneer-AI/codex-host": {
     "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
@@ -935,14 +935,14 @@
     "description_zh": "可自托管的 WhatsApp CRM 模板——共享收件箱、联系人、销售流程、群发功能及无代码自动化。可分叉、定制品牌并自行托管。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 4848
+    "stars": 4896
   },
   "fluxerapp/fluxer": {
     "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
     "description_zh": "一款免费且开源的即时消息与 VoIP 聊天应用，专为好友、群组及社区而构建。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 11710
+    "stars": 11715
   },
   "laravel/rust": {
     "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
@@ -956,7 +956,7 @@
     "description_zh": "Cursor 插件规范与官方插件",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 25394
+    "stars": 25588
   },
   "iptv-org/iptv": {
     "description": "Collection of publicly available IPTV channels from all over the world",
@@ -984,28 +984,28 @@
     "description_zh": "🚀 适用于 macOS 的优秀开源应用列表。https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 52367
+    "stars": 52374
   },
   "projectdiscovery/nuclei-templates": {
     "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
     "description_zh": "由社区精心整理的 nuclei 引擎模板列表，用于发现安全漏洞。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 13571
+    "stars": 13574
   },
   "affaan-m/ECC": {
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
     "description_zh": "智能体效能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及以研究为先的开发支持。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 323598
+    "stars": 323832
   },
   "coreyhaines31/marketingskills": {
     "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
     "description_zh": "适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 66594
+    "stars": 66699
   },
   "microsoft/Web-Dev-For-Beginners": {
     "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
@@ -1019,7 +1019,7 @@
     "description_zh": "一款专为自托管设计的开源远程桌面应用，可作为 TeamViewer 的替代方案。",
     "language": "Rust",
     "homepage": null,
-    "stars": 135657
+    "stars": 135778
   },
   "juspay/hyperswitch": {
     "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
@@ -1040,14 +1040,14 @@
     "description_zh": "真正具备高速性能的编程化视频渲染框架",
     "language": "Rust",
     "homepage": null,
-    "stars": 7163
+    "stars": 7210
   },
   "flectar/mail": {
     "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
     "description_zh": "专为速度而从头构建。Flectar Mail 提供原生性能、即时启动，空闲时仅占用约 20 MB 私有内存。",
     "language": "Rust",
     "homepage": null,
-    "stars": 4864
+    "stars": 4946
   },
   "trycua/cua": {
     "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
@@ -1061,7 +1061,7 @@
     "description_zh": "reims-vgpu 是一款面向 macOS 客户机的实验性虚拟 GPU 解决方案",
     "language": "Rust",
     "homepage": null,
-    "stars": 1249
+    "stars": 1262
   },
   "laravel/rust-framework": {
     "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
@@ -1089,21 +1089,21 @@
     "description_zh": "面向 Kubernetes 的开放且可扩展的持续交付解决方案。由 GitOps Toolkit 提供支持。",
     "language": "Go",
     "homepage": null,
-    "stars": 8803
+    "stars": 8807
   },
   "GopeedLab/gopeed": {
     "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
     "description_zh": "一款快速、现代的下载管理器，支持 HTTP、BitTorrent、Magnet、HlS(m3u8)、FTP 和 ed2k 协议。跨平台，采用 Golang 和 Flutter 构建。",
     "language": "Go",
     "homepage": null,
-    "stars": 30013
+    "stars": 30038
   },
   "avelino/awesome-go": {
     "description": "A curated list of awesome Go frameworks, libraries and software",
     "description_zh": "精心整理的优秀 Go 框架、库和软件列表",
     "language": "Go",
     "homepage": null,
-    "stars": 199824
+    "stars": 199901
   },
   "prometheus/prometheus": {
     "description": "The Prometheus monitoring system and time series database.",
@@ -1138,7 +1138,7 @@
     "description_zh": "Harbor 是一个已毕业自 CNCF 的开源容器仓库，可通过策略、基于角色的访问控制、漏洞扫描和签名功能，安全地管理容器镜像及其他 OCI 制品。",
     "language": "Go",
     "homepage": null,
-    "stars": 30198
+    "stars": 30208
   },
   "Asymptote-Labs/agent-beacon": {
     "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
@@ -1152,14 +1152,14 @@
     "description_zh": "快速上手 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 及其他模型。",
     "language": "Go",
     "homepage": null,
-    "stars": 190326
+    "stars": 190375
   },
   "grafana/grafana": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
     "description_zh": "开放且可组合的观测性与数据可视化平台。可可视化来自 Prometheus、Loki、Elasticsearch、InfluxDB、Postgres 等多种来源的指标、日志和追踪数据。",
     "language": "Go",
     "homepage": null,
-    "stars": 78565
+    "stars": 78568
   },
   "Armur-Ai/Pentest-Swarm-AI": {
     "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
@@ -1187,7 +1187,7 @@
     "description_zh": "使用 Go 开发具有原生 UI 或 Web 前端的应用程序",
     "language": "Go",
     "homepage": null,
-    "stars": 8463
+    "stars": 8484
   },
   "TecharoHQ/anubis": {
     "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
@@ -1201,7 +1201,7 @@
     "description_zh": "免费且开源、分布式、RESTful 搜索引擎",
     "language": "Java",
     "homepage": null,
-    "stars": 79530
+    "stars": 79533
   },
   "conductor-oss/conductor": {
     "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
@@ -1215,7 +1215,7 @@
     "description_zh": "适用于 Android 平台《我的世界：基岩版》的启动器",
     "language": "Java",
     "homepage": null,
-    "stars": 808
+    "stars": 809
   },
   "SeleniumHQ/selenium": {
     "description": "A browser automation framework and ecosystem.",
@@ -1236,7 +1236,7 @@
     "description_zh": "Apache Kafka——分布式事件流媒体平台",
     "language": "Java",
     "homepage": null,
-    "stars": 34491
+    "stars": 34493
   },
   "bazelbuild/bazel": {
     "description": "a fast, scalable, multi-language and extensible build system",
@@ -1250,14 +1250,14 @@
     "description_zh": "Apache Iceberg",
     "language": "Java",
     "homepage": null,
-    "stars": 9503
+    "stars": 9505
   },
   "ghorbelhamdi/buddy-android": {
     "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
     "description_zh": "悬浮气泡中的 Android AI 助手：Claude Code、Codex、OpenCode、Gemini (Antigravity CLI) 或 Grok 可代你操作手机——读取屏幕、轻触、输入。在您的自有计划上运行，开源，无需 root，无需 adb，无需 PC。",
     "language": "Java",
     "homepage": null,
-    "stars": 528
+    "stars": 534
   },
   "comet-ml/opik": {
     "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
@@ -1271,21 +1271,21 @@
     "description_zh": "Telegram for Android 源代码",
     "language": "Java",
     "homepage": null,
-    "stars": 30698
+    "stars": 30702
   },
   "bitcoin/bitcoin": {
     "description": "Bitcoin Core integration/staging tree",
     "description_zh": "Bitcoin Core 集成/暂存树",
     "language": "C++",
     "homepage": null,
-    "stars": 92454
+    "stars": 92462
   },
   "incoai/splash": {
     "description": "A local inference engine for Apple silicon, built around the model.",
     "description_zh": "围绕该模型构建的适用于 Apple 芯片的本地推理引擎。",
     "language": "C++",
     "homepage": null,
-    "stars": 4283
+    "stars": 4320
   },
   "dragonflydb/dragonfly": {
     "description": "A modern replacement for Redis and Memcached",
@@ -1299,14 +1299,14 @@
     "description_zh": "用于优化网格，使其更小且渲染更快的库",
     "language": "C++",
     "homepage": null,
-    "stars": 9525
+    "stars": 9529
   },
   "noctalia-dev/umbriel": {
     "description": "A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.",
     "description_zh": "一款专为日常使用设计的 Wayland 合成器，支持滚动、dwindle、master 和 stacking 布局、各输出独立的工作区、窗口规则、模糊、阴影及流畅动画。",
     "language": "C++",
     "homepage": null,
-    "stars": 2430
+    "stars": 2440
   },
   "FreeCAD/FreeCAD": {
     "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
@@ -1327,14 +1327,14 @@
     "description_zh": "适用于 Godot 4 的高性能可编辑地形系统。",
     "language": "C++",
     "homepage": null,
-    "stars": 5326
+    "stars": 5335
   },
   "jrouwe/JoltPhysics": {
     "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
     "description_zh": "一个对多核友好的刚体物理与碰撞检测库。采用 C++ 编写，适用于游戏和 VR 应用。被《地平线：西之绝境》和《死亡搁浅 2》采用。",
     "language": "C++",
     "homepage": null,
-    "stars": 13180
+    "stars": 13197
   },
   "jimmgreen/pulse": {
     "description": "为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | QQ Group 1043250162",
@@ -1355,35 +1355,35 @@
     "description_zh": "用于漏洞挖掘与外部红队工作的 Claude Code 技能包——包含 87 项技能、17 个斜线命令、681 个已披露报告模式（覆盖 24 类核心漏洞），以及企业身份与基础设施攻击矩阵。",
     "language": "Python",
     "homepage": null,
-    "stars": 38777
+    "stars": 38907
   },
   "google-labs-code/stitch-skills": {
     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "description_zh": "一个专为 Stitch MCP 服务器设计的智能体技能库。每项技能均遵循 Agent Skills 开放标准，确保与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体兼容。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 18221
+    "stars": 18261
   },
   "p-e-w/heretic": {
     "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
     "description_zh": "无需训练的语言模型修改方案：去除审查、抑制废话、减少迎合行为等。",
     "language": "Python",
     "homepage": null,
-    "stars": 47320
+    "stars": 47373
   },
   "mvanhorn/last30days-skill": {
     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
     "description_zh": "排名第一的智能体社交搜索引擎。该 AI 智能体技能可针对任何主题，在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15 多个来源中进行研究。",
     "language": "Python",
     "homepage": null,
-    "stars": 84844
+    "stars": 85008
   },
   "HKUDS/CLI-Anything": {
     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "description_zh": "\"CLI-Anything：让所有软件都具备智能体原生能力\" -- CLI-Hub：https://clianything.cc/",
     "language": "Python",
     "homepage": null,
-    "stars": 73967
+    "stars": 74096
   },
   "lemomo-ai/lemo-opuscar": {
     "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
@@ -1397,56 +1397,56 @@
     "description_zh": "一个让您随时掌握智能体动态的工作区——只需一键即可塑造、决策、规划、注释、审查代码，与团队共享并将所有反馈发送给智能体。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 17435
+    "stars": 17463
   },
   "pingdotgg/t3code": {
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
     "description_zh": "从任意电脑或手机控制 Claude Code、Codex 等的最佳方式。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 102086
+    "stars": 102679
   },
   "kajisho5/ffmpeg-skill": {
     "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
     "description_zh": "专为编码智能体打造的本地视频编辑器：提供 41 个 FFmpeg 工具，附带机器可读协议和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。支持剪辑、添加字幕、重新构图、调整响度及平台导出。无需云端，无需 API 密钥。",
     "language": "Python",
     "homepage": null,
-    "stars": 17057
+    "stars": 17164
   },
   "anthropics/skills": {
     "description": "Public repository for Agent Skills",
     "description_zh": "智能体技能的公共代码库。",
     "language": "Python",
     "homepage": null,
-    "stars": 208505
+    "stars": 208659
   },
   "jingyaogong/minimind": {
     "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
     "description_zh": null,
     "language": "Python",
     "homepage": null,
-    "stars": 77124
+    "stars": 77203
   },
   "obra/superpowers": {
     "description": "An agentic skills framework & software development methodology that works.",
     "description_zh": "一个真正可用的智能体技能框架与软件开发方法论。",
     "language": "Shell",
     "homepage": null,
-    "stars": 338693
+    "stars": 339075
   },
   "tradermonty/claude-trading-skills": {
     "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
     "description_zh": "专为股票投资者和交易员打造的 Claude Code 技能——涵盖市场分析、技术图表、经济日历、筛选器和交易策略开发。",
     "language": "Python",
     "homepage": null,
-    "stars": 11005
+    "stars": 11014
   },
   "arjun988/blender-skills": {
     "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
     "description_zh": "94 项专用于 Blender 的智能体技能，适用于 Cursor、Claude Code、Kiro 和 Codex -> 基于 MCP 的完整生产管线，从块状布局到引擎导出全程覆盖。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 8194
+    "stars": 8289
   },
   "obsidianmd/obsidian-skills": {
     "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
@@ -1460,28 +1460,28 @@
     "description_zh": "真正独立的网络浏览器。",
     "language": "Rust",
     "homepage": null,
-    "stars": 71898
+    "stars": 71952
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "description_zh": "一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。",
     "language": "Python",
     "homepage": null,
-    "stars": 164226
+    "stars": 164460
   },
   "bradautomates/claude-video": {
     "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
     "description_zh": "赋予 Claude 观看任何视频的能力。/watch 命令可下载视频、提取帧、转录内容，并将所有信息交给 Claude。",
     "language": "Python",
     "homepage": null,
-    "stars": 23731
+    "stars": 23764
   },
   "ahujasid/mcp-for-blender": {
     "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
     "description_zh": "用于通过任意 LLM 控制 Blender 3D 的社区插件，与官方 Blender 基金会无关联。",
     "language": "Python",
     "homepage": null,
-    "stars": 39304
+    "stars": 39444
   },
   "AgriciDaniel/claude-seo": {
     "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
@@ -1502,7 +1502,7 @@
     "description_zh": "功能丰富的命令行音视频下载器。",
     "language": "Python",
     "homepage": null,
-    "stars": 215376
+    "stars": 216006
   },
   "NVIDIA/auto-ontology": {
     "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
@@ -1523,7 +1523,7 @@
     "description_zh": "Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alexandria 库。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 220819
+    "stars": 221010
   },
   "ag-ui-protocol/ag-ui": {
     "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
@@ -1537,14 +1537,14 @@
     "description_zh": "Playwright 是一个用于 Web 测试与自动化的框架。它允许通过单一 API 测试 Chromium、Firefox 和 WebKit。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 102611
+    "stars": 102662
   },
   "vercel-labs/skills": {
     "description": "The open agent skills tool - npx skills",
     "description_zh": "开源智能体技能工具 - npx skills",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 43853
+    "stars": 43910
   },
   "milind-soni/OpenMausBot": {
     "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
@@ -1565,21 +1565,21 @@
     "description_zh": "开源生成式 UI 框架：智能体流式传输布局数据，应用则使用 React、Angular、Lit、Flutter、SwiftUI 和 Jetpack Compose 的原生组件进行渲染。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 19791
+    "stars": 19827
   },
   "getpaseo/paseo": {
     "description": "Orchestrate multiple coding agents from desktop and mobile",
     "description_zh": "从桌面和移动设备协调多个编码智能体",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 28184
+    "stars": 28230
   },
   "yc-software/qm": {
     "description": "Multiplayer agent harness for teams",
     "description_zh": "面向团队的多人智能体运行框架",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 16642
+    "stars": 16647
   },
   "n8n-io/n8n": {
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
@@ -1593,28 +1593,28 @@
     "description_zh": "JavaScript 3D 库。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 121328
+    "stars": 121386
   },
   "vercel-labs/agent-skills": {
     "description": "Vercel's official collection of agent skills",
     "description_zh": "Vercel 官方智能体技能合集",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 35985
+    "stars": 36000
   },
   "zarazhangrui/frontend-slides": {
     "description": "Create beautiful slides on the web using a coding agent's frontend skills",
     "description_zh": "利用编码智能体的前端技能，在网络上创建精美的幻灯片",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 34575
+    "stars": 34601
   },
   "citrolabs/ego-lite": {
     "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
     "description_zh": "专为 AI 智能体打造的最快浏览器，用于运行浏览器自动化。该浏览器旨在让您无需中断当前操作，即可将已登录的浏览器状态共享给 Codex 或 Claude Code 等 AI 智能体。零成本，零配置。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 28111
+    "stars": 28233
   },
   "DeanChensj/jiangshan-map": {
     "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
@@ -1635,7 +1635,7 @@
     "description_zh": "适用于 Mac、Windows 和 Linux 的本地语音输入工具",
     "language": "Rust",
     "homepage": null,
-    "stars": 10798
+    "stars": 10851
   },
   "vercel-labs/agent-browser": {
     "description": "Browser automation CLI for AI agents",
@@ -1649,7 +1649,7 @@
     "description_zh": null,
     "language": "Rust",
     "homepage": null,
-    "stars": 35638
+    "stars": 35665
   },
   "aimod-cc/Agent2API": {
     "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
@@ -1663,7 +1663,7 @@
     "description_zh": "ARTEX 全球版——一个用于 LLM 多智能体自主渗透测试的框架。默认英文，可切换为韩语/中文/西班牙语/日语。仅限授权、防御和检测用途。（上游项目：Autumn-27/ARTEX，AGPL-3.0）",
     "language": "Go",
     "homepage": null,
-    "stars": 6535
+    "stars": 6558
   },
   "cli/cli": {
     "description": "GitHub’s official command line tool",
@@ -1684,42 +1684,42 @@
     "description_zh": "为何在少量 token 即可解决问题时使用大量 token。为编码智能体提供技能 + 本地代理：更简洁的答案、更小的工具输出，所有内容均可恢复。",
     "language": "Go",
     "homepage": null,
-    "stars": 126944
+    "stars": 127049
   },
   "multica-ai/multica": {
     "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
     "description_zh": "面向编码智能体的团队工作空间。将 Antigravity、Claude Code、Codex 等连接至同一个共享看板。支持自托管。",
     "language": "Go",
     "homepage": null,
-    "stars": 60602
+    "stars": 60672
   },
   "tailscale/tailscale": {
     "description": "The easiest, most secure way to use WireGuard and 2FA.",
     "description_zh": "使用 WireGuard 和 2FA 最简单、最安全的方式。",
     "language": "Go",
     "homepage": null,
-    "stars": 40875
+    "stars": 40924
   },
   "Tencent/LoopForge": {
     "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
     "description_zh": "面向编码智能体交付的自托管工作流。通过脚本和人工审批网关协调 CodeBuddy、Codex 与 Claude Code。包含用于编码助手的本地工作流。",
     "language": "Go",
     "homepage": null,
-    "stars": 6715
+    "stars": 6754
   },
   "google-gemini/gemini-api-cli": {
     "description": "An (experimental) CLI for the Gemini API",
     "description_zh": "Gemini API 的（实验性）CLI 工具",
     "language": "Go",
     "homepage": null,
-    "stars": 5196
+    "stars": 5207
   },
   "getarcaneapp/arcane": {
     "description": "Modern Docker Management, Designed for Everyone",
     "description_zh": "为所有人设计的现代化 Docker 管理工具",
     "language": "Go",
     "homepage": null,
-    "stars": 11065
+    "stars": 11078
   },
   "agent-substrate/substrate": {
     "description": "Agent Substrate: the core system",
@@ -1733,7 +1733,7 @@
     "description_zh": "使用 Docker 定义并运行多容器应用。",
     "language": "Go",
     "homepage": null,
-    "stars": 39267
+    "stars": 39272
   },
   "runkids/skillshare": {
     "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
@@ -1754,14 +1754,14 @@
     "description_zh": "类似 netcat，但基于 Tailscale 的数据平面，无需 Tailscale 的控制平面。",
     "language": "Go",
     "homepage": null,
-    "stars": 12515
+    "stars": 12526
   },
   "netdata/netdata": {
     "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
     "description_zh": "全栈可观测性 · 指标 · 日志 · 追踪 · 流程 · 拓扑 · 基础设施 · APM · NPM · DBM · RUM · 合成监控 · 云 · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ 集成",
     "language": "Go",
     "homepage": null,
-    "stars": 81926
+    "stars": 81930
   },
   "tinygo-org/tinygo": {
     "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
@@ -1775,21 +1775,21 @@
     "description_zh": "面向现代应用和服务的开源身份与访问管理解决方案",
     "language": "Java",
     "homepage": null,
-    "stars": 38395
+    "stars": 38406
   },
   "MorpheApp/morphe-patches": {
     "description": "Morphe Patches",
     "description_zh": "Morphe 补丁",
     "language": "Java",
     "homepage": null,
-    "stars": 5641
+    "stars": 5648
   },
   "termux/termux-api": {
     "description": "Termux add-on app which exposes device functionality as API to command line programs.",
     "description_zh": "Termux 附加应用，将设备功能以 API 形式暴露给命令行程序。",
     "language": "Java",
     "homepage": null,
-    "stars": 4863
+    "stars": 4867
   },
   "LSPosed/LSPosed": {
     "description": "LSPosed Framework",
@@ -1817,7 +1817,7 @@
     "description_zh": "Shizuku 和 Sui 的 API 与开发者指南。",
     "language": "Java",
     "homepage": null,
-    "stars": 2943
+    "stars": 2946
   },
   "aleixrodriala/newtube": {
     "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
@@ -1831,7 +1831,7 @@
     "description_zh": "C/C++ 中的 LLM 推理",
     "language": "C++",
     "homepage": null,
-    "stars": 139344
+    "stars": 139415
   },
   "ggml-org/whisper.cpp": {
     "description": "Port of OpenAI's Whisper model in C/C++",
@@ -1845,70 +1845,70 @@
     "description_zh": "通过 DLSS 5 将 PS5 上的 GTA6 提升至 120FPS。这是一款先进的 Windows 视频播放与采集增强工具，支持对视频、图像及采集卡源进行实时预览。结合 AI 超分辨率、DLSS5 图像增强与帧生成技术，提供下一代视觉体验。",
     "language": "C++",
     "homepage": null,
-    "stars": 7208
+    "stars": 7217
   },
   "hypery11/flipper-tesla-fsd": {
     "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
     "description_zh": "Tesla Mod — Flipper Zero & ESP32。包含通知终结器、FSD 区域解锁、赛道模式、BMS 仪表盘、盲点警报、远光灯频闪、CAN 数据采集、转向模式等功能。可通过 OBD-II 或 X179 连接器实现。",
     "language": "C++",
     "homepage": null,
-    "stars": 1974
+    "stars": 1976
   },
   "OrcaSlicer/OrcaSlicer": {
     "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
     "description_zh": "适用于 3D 打印机（Bambu、Prusa、Voron、VzBot、RatRig、Creality 等）的 G-code 生成器",
     "language": "C++",
     "homepage": null,
-    "stars": 16920
+    "stars": 16925
   },
   "throneproj/Throne": {
     "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
     "description_zh": "跨平台 GUI 代理工具（由 sing-box 驱动）",
     "language": "C++",
     "homepage": null,
-    "stars": 8986
+    "stars": 8998
   },
   "k2-fsa/sherpa-onnx": {
     "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
     "description_zh": "基于新一代 Kaldi 与 onnxruntime，无需网络连接即可实现语音转文本、文本转语音、说话人分离、语音增强、音源分离及 VAD。支持嵌入式系统、Android、iOS、HarmonyOS、Raspberry Pi、RISC-V、RK NPU、Axera NPU、Ascend NPU、x86_64 服务器、WebSocket 服务器/客户端，并支持 12 种编程语言。",
     "language": "C++",
     "homepage": null,
-    "stars": 16649
+    "stars": 16664
   },
   "mg-chao/snow-shot": {
     "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
     "description_zh": null,
     "language": "C++",
     "homepage": null,
-    "stars": 8832
+    "stars": 8857
   },
   "google/googletest": {
     "description": "GoogleTest - Google Testing and Mocking Framework",
     "description_zh": "GoogleTest - Google 测试与模拟框架",
     "language": "C++",
     "homepage": null,
-    "stars": 39883
+    "stars": 39886
   },
   "microsoft/BitNet": {
     "description": "Official inference framework for 1-bit LLMs",
     "description_zh": "1-bit LLM 的官方推理框架",
     "language": "C++",
     "homepage": null,
-    "stars": 42872
+    "stars": 42883
   },
   "openvinotoolkit/openvino": {
     "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
     "description_zh": "OpenVINO™ 是一款用于优化和部署 AI 推理的开源工具包",
     "language": "C++",
     "homepage": null,
-    "stars": 13872
+    "stars": 13875
   },
   "godotengine/godot": {
     "description": "Godot Engine – Multi-platform 2D and 3D game engine",
     "description_zh": "Godot Engine – 多平台 2D 与 3D 游戏引擎",
     "language": "C++",
     "homepage": null,
-    "stars": 122238
+    "stars": 122270
   },
   "BruceDevices/firmware": {
     "description": "Predatory ESP32 Firmware",
@@ -1929,7 +1929,7 @@
     "description_zh": "让您所有的电脑和手机/iPhone协同如一台桌面设备。屏幕、应用、文件、剪贴板、通话、短信、通知、鼠标和键盘，均可在 Mac、Windows、Linux、Android、Web 以及 iOS/iPadOS 之间共享。免费且开源。无需账户、无需云端、也无需共享网络。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 6537
+    "stars": 6600
   },
   "Alishahryar1/free-claude-code": {
     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
@@ -2009,11 +2009,11 @@
     "stars": 11337
   },
   "Marker-Inc-Korea/AutoRAG": {
-    "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
-    "description_zh": "您的个人图书管理员代理。可在您的电脑上提问任何内容、整理文件、记住重要信息和文件。",
+    "description": "Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, email, chats, and coding sessions. Powers Dazzi (Mac & Windows)",
+    "description_zh": "开源（Apache-2.0）本地优先、无需 Docker 的个人图书管理员智能体，提供 CLI 和 MCP 服务器，用于在 PDF、Office 文档、电子邮件、聊天和编程会话中执行本地语义文件搜索。为 Dazzi（Mac 和 Windows 平台）提供支持。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 7019
+    "stars": 7028
   },
   "callstack/agent-device": {
     "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
@@ -2041,7 +2041,7 @@
     "description_zh": "Scrypted 是一个高性能的视频集成与自动化平台。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 6290
+    "stars": 6305
   },
   "millida/launcher": {
     "description": "Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic Java, skins, friends. Open source, Tauri 2 + React.",
@@ -2097,7 +2097,7 @@
     "description_zh": "适用于 AI 编码代理的生产级工程技能。",
     "language": "JavaScript",
     "homepage": null,
-    "stars": 124834
+    "stars": 125245
   },
   "maillab/cloud-mail": {
     "description": "An all-in-one email service platform powered by Cloudflare | 基于 Cloudflare 的一站式邮箱服务平台 | Cloudflare Email 邮箱 Mail",
@@ -2209,21 +2209,21 @@
     "description_zh": "电话号码信息收集框架。",
     "language": "Go",
     "homepage": null,
-    "stars": 18923
+    "stars": 18944
   },
   "OpenRefine/OpenRefine": {
     "description": "OpenRefine is a free, open source power tool for working with messy data and improving it",
     "description_zh": "OpenRefine 是一款免费开源的强力工具，用于处理混乱数据并加以改进。",
     "language": "Java",
     "homepage": null,
-    "stars": 12230
+    "stars": 12234
   },
   "hxreborn/morphe-patches": {
     "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
     "description_zh": "🧩 适用于 Viber、BeReal、MovieBox、Proton Mail、Proton VPN、TeraBox 等应用的 Android 补丁。通过 Morphe 为 200 多款应用提供 AMOLED 主题、广告移除和高级功能解锁。",
     "language": "Java",
     "homepage": null,
-    "stars": 653
+    "stars": 671
   },
   "FCL-Team/FoldCraftLauncher": {
     "description": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
@@ -2314,21 +2314,21 @@
     "description_zh": "用于 Moonlight 的自托管游戏串流主机。",
     "language": "C++",
     "homepage": null,
-    "stars": 44950
+    "stars": 44976
   },
   "mw00/project-maya": {
     "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
     "description_zh": "在您的 GPU 上运行 GLM-5.3 (744B)、DeepSeek-V4.1-Flash-1214 (748B)、Inkling 2 Small (594B)、MiniMax-M3.1-Flash (428B)、GLM-5.3-Flash (321B)、Hy4-Flash (220B)、Ling-3.2-air (128B)、Qwen4-35B-A3B (35B) 和 Inkling 2 Mini (26B)——仅需 8 GB 显存，支持 NVIDIA、AMD 和 Intel Arc，统一仪表盘，提供兼容 OpenAI 和 Anthropic 的 API。",
     "language": "C++",
     "homepage": null,
-    "stars": 4071
+    "stars": 4105
   },
   "nyosegawa/speech.cpp": {
     "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
     "description_zh": "用于语音对话的语音合成、语音识别和语音活动检测，基于 C++ 和 ggml 实现：Qwen3-TTS、Irodori-TTS、Qwen3-ASR、ReazonSpeech、parakeet 以及 Silero VAD，支持 Metal、Vulkan 和 CPU 平台，并提供兼容 OpenAI 的服务器与实时转录功能。",
     "language": "C++",
     "homepage": null,
-    "stars": 780
+    "stars": 790
   },
   "x64dbg/x64dbg": {
     "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
@@ -2363,7 +2363,7 @@
     "description_zh": "Native Shell 是一个用 Rust 构建的、适用于 iOS、Android、macOS、Windows、Linux 和 Web 平台的原生 UI 框架。",
     "language": "Rust",
     "homepage": null,
-    "stars": 4701
+    "stars": 4777
   },
   "slint-ui/slint": {
     "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
@@ -2391,7 +2391,7 @@
     "description_zh": null,
     "language": "Java",
     "homepage": null,
-    "stars": 40699
+    "stars": 40706
   },
   "kunal-kushwaha/DSA-Bootcamp-Java": {
     "description": "This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.",
@@ -2440,35 +2440,35 @@
     "description_zh": "用于去除文本中 AI 生成痕迹的智能体技能。",
     "language": "Python",
     "homepage": null,
-    "stars": 81191
+    "stars": 81400
   },
   "ViceVerse-cz/Serein": {
     "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
     "description_zh": "用 Rust 编写的 Discord 客户端，小巧、高性能且 100% 原生。",
     "language": "Rust",
     "homepage": null,
-    "stars": 2363
+    "stars": 2377
   },
   "mattpocock/skills": {
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "description_zh": "面向真实工程师的技能。直接来自我的 .agents 目录。",
     "language": "Shell",
     "homepage": null,
-    "stars": 348575
+    "stars": 349311
   },
   "danieldaeschle/rusty-teams": {
     "description": "A fast, native Microsoft Teams chat client.",
     "description_zh": "一款快速、原生的 Microsoft Teams 聊天客户端。",
     "language": "Rust",
     "homepage": null,
-    "stars": 2020
+    "stars": 2421
   },
   "microsoft/markitdown": {
     "description": "Python tool for converting files and office documents to Markdown.",
     "description_zh": "用于将文件和办公文档转换为 Markdown 的 Python 工具。",
     "language": "Python",
     "homepage": null,
-    "stars": 202160
+    "stars": 202286
   },
   "debpalash/VoiceStudio": {
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
@@ -2489,7 +2489,7 @@
     "description_zh": "开源 AI 安全运营中心：支持警报融合、LLM 智能体分级处理、MITRE ATT&CK 调查，并为每个智能体步骤提供可重演的决策账本。可自托管，无需 API 密钥，采用 AGPL-3.0 许可证。内置适用于 Claude、Cursor 和 Continue 的 MCP 服务器。",
     "language": "Python",
     "homepage": null,
-    "stars": 9017
+    "stars": 9032
   },
   "oraios/serena": {
     "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent",
@@ -2510,21 +2510,21 @@
     "description_zh": "适用于 React 和 JavaScript 的现代动画库。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 36698
+    "stars": 36748
   },
   "konvajs/konva": {
     "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
     "description_zh": "Konva.js 是一个用于交互式图形、设计编辑器、白板和图表的 HTML5 Canvas JavaScript 框架。具备场景图、事件、拖放、变换、动画和导出功能。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 15265
+    "stars": 15291
   },
   "motion-canvas/motion-canvas": {
     "description": "Visualize Your Ideas With Code",
     "description_zh": "用代码可视化你的想法。",
     "language": "TypeScript",
     "homepage": null,
-    "stars": 21154
+    "stars": 21206
   },
   "google/brotli": {
     "description": "Brotli compression format",
@@ -2573,14 +2573,14 @@
     "description_zh": "用 Rust 重写的 Postgres，现在比 Postgres 和 Clickhouse 更快。",
     "language": "Rust",
     "homepage": null,
-    "stars": 6698
+    "stars": 6717
   },
   "longbridge/gpui-kit": {
     "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
     "description_zh": "使用 GPUI 构建出色跨平台桌面应用的 Rust GUI 组件。",
     "language": "Rust",
     "homepage": null,
-    "stars": 23013
+    "stars": 23063
   },
   "cjpais/Handy": {
     "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
@@ -2601,21 +2601,21 @@
     "description_zh": null,
     "language": "Rust",
     "homepage": null,
-    "stars": 634
+    "stars": 645
   },
   "gofiber/fiber": {
     "description": "⚡️ Express inspired web framework written in Go",
     "description_zh": "⚡️ 基于 Express 的 Go 语言 Web 框架",
     "language": "Go",
     "homepage": null,
-    "stars": 40447
+    "stars": 40578
   },
   "aquasecurity/trivy": {
     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "description_zh": "在容器、Kubernetes、代码仓库、云环境等中查找漏洞、配置错误、敏感信息、SBOM 等",
     "language": "Go",
     "homepage": null,
-    "stars": 40280
+    "stars": 40377
   },
   "razeencheng/iosbackup": {
     "description": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。",
@@ -2685,21 +2685,21 @@
     "description_zh": "开源基础设施即代码自动化与协作软件。",
     "language": "Java",
     "homepage": null,
-    "stars": 1084
+    "stars": 1093
   },
   "microsoft/copilot-sdk": {
     "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
     "description_zh": "用于将 GitHub Copilot 智能体集成到应用和服务中的多平台 SDK",
     "language": "Java",
     "homepage": null,
-    "stars": 10789
+    "stars": 10790
   },
   "spring-projects/spring-boot": {
     "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
     "description_zh": "Spring Boot 可帮助您轻松创建基于 Spring 的生产级应用和服务。",
     "language": "Java",
     "homepage": null,
-    "stars": 81924
+    "stars": 81934
   },
   "camunda/camunda": {
     "description": "Agentic Orchestration Platform",
@@ -2748,7 +2748,7 @@
     "description_zh": "Checkmarx Core 的 ZAP 项目",
     "language": "Java",
     "homepage": null,
-    "stars": 16485
+    "stars": 16492
   },
   "debezium/debezium": {
     "description": "Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues.",
@@ -2776,7 +2776,7 @@
     "description_zh": "开源 GPS 追踪平台 - 支持自托管或托管服务，兼容 200 多种设备协议",
     "language": "Java",
     "homepage": null,
-    "stars": 8344
+    "stars": 8349
   },
   "project-chip/connectedhomeip": {
     "description": "Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.",
@@ -2790,14 +2790,14 @@
     "description_zh": "Visual Pinball - 一款开源弹珠台表格编辑器与模拟器。",
     "language": "C++",
     "homepage": null,
-    "stars": 1158
+    "stars": 1162
   },
   "MariaDB/server": {
     "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
     "description_zh": "MariaDB 服务器是 MySQL 服务器由社区开发的分支版本。它由原始 MySQL 团队的核心成员发起，并与外部开发者积极合作，旨在提供业内功能最丰富、最稳定且授权许可最合理的开源 SQL 服务器。",
     "language": "C++",
     "homepage": null,
-    "stars": 8775
+    "stars": 8777
   },
   "microsoft/microsoft-ui-xaml": {
     "description": "WinUI: a modern UI framework with a rich set of controls and styles to build dynamic and high-performing Windows applications.",
@@ -2874,28 +2874,28 @@
     "description_zh": "Xendroid+ 是 Xendroid 的一个增强版分支，旨在提升 Android 平台上的 Xbox 360 模拟能力。它在原项目的基础上进行了扩展，重点在于提升性能、扩大游戏兼容性、改善图形与音频效果，并提供更完善的使用体验。",
     "language": "C++",
     "homepage": null,
-    "stars": 383
+    "stars": 387
   },
   "simdjson/simdjson": {
     "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
     "description_zh": "每秒可解析数十亿字节 JSON：被 Facebook/Meta Velox、Node.js 运行时、ClickHouse、WatermelonDB、Apache Doris、Milvus、StarRocks 使用",
     "language": "C++",
     "homepage": null,
-    "stars": 24876
+    "stars": 24880
   },
   "recastnavigation/recastnavigation": {
     "description": "Industry-standard navigation-mesh toolset for games",
     "description_zh": "面向游戏的行业标准导航网格工具集",
     "language": "C++",
     "homepage": null,
-    "stars": 8765
+    "stars": 8776
   },
   "Jakeschincariol/instagram-agent-skill": {
     "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
     "description_zh": "用于运营 Instagram 账户的十三项 Claude 技能：基于 26 个带评分的钩子公式生成 Reels、病毒式传播研究技能、文案校验器与拟人化工具。免费，采用 MIT 许可证。",
     "language": "Python",
     "homepage": null,
-    "stars": 13453
+    "stars": 13505
   },
   "yuaotian/antigravity-proxy": {
     "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
@@ -2916,14 +2916,14 @@
     "description_zh": "适用于 Windows、macOS 和 Linux 的免费开源 IDM 替代品——支持最多 32 个连接、浏览器集成、视频与 MP3 下载、Torrent 文件以及断点续传。",
     "language": "Rust",
     "homepage": null,
-    "stars": 4877
+    "stars": 5071
   },
   "serde-rs/serde": {
     "description": "Serialization framework for Rust",
     "description_zh": "Rust 序列化框架",
     "language": "Rust",
     "homepage": null,
-    "stars": 11149
+    "stars": 11158
   },
   "googleapis/mcp-toolbox": {
     "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
@@ -2931,5 +2931,544 @@
     "language": "Go",
     "homepage": null,
     "stars": 17266
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "description_zh": "从氛围编码到智能体工程——实践让 Claude 趋于完美",
+    "language": "HTML",
+    "homepage": null,
+    "stars": 70951
+  },
+  "Zaneris/passenger": {
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "description_zh": "一个用于 C# 和 .NET 的开源 IDE，基于 Avalonia 构建，支持 Windows、macOS 和 Linux：由 Roslyn 驱动的编辑器、支持热重载的专属调试器、CPU 和内存分析工具、适用于 Avalonia 和 WPF 的 XAML 工具，以及用于编码智能体的 MCP 服务器。",
+    "language": "C#",
+    "homepage": null,
+    "stars": 1781
+  },
+  "jamwithai/production-agentic-rag-course": {
+    "description": "",
+    "description_zh": null,
+    "language": "Python",
+    "homepage": null,
+    "stars": 10785
+  },
+  "vllm-project/vllm-ascend": {
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "description_zh": "华为昇腾平台上 vLLM 的社区维护硬件插件",
+    "language": "Python",
+    "homepage": null,
+    "stars": 3325
+  },
+  "wshobson/agents": {
+    "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+    "description_zh": "适用于 Claude Code、Codex CLI、Cursor、OpenCode、Antigravity CLI、GitHub Copilot 和 Pi 的插件、智能体、技能和命令。这些组件以 Markdown 编写一次，再通过生成器适配各工具，并附带验证与评估功能。",
+    "language": "Python",
+    "homepage": null,
+    "stars": 43820
+  },
+  "wagtail/wagtail": {
+    "description": "A Django content management system focused on flexibility and user experience",
+    "description_zh": "一个注重灵活性和用户体验的 Django 内容管理系统",
+    "language": "Python",
+    "homepage": null,
+    "stars": 20759
+  },
+  "anthropics/knowledge-work-plugins": {
+    "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+    "description_zh": "主要为知识工作者在 Claude Cowork 中使用的插件开源仓库。",
+    "language": "Python",
+    "homepage": null,
+    "stars": 38294
+  },
+  "commaai/openpilot": {
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "description_zh": "openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。",
+    "language": "Python",
+    "homepage": null,
+    "stars": 64785
+  },
+  "Zie619/n8n-workflows": {
+    "description": "all of the workflows of n8n i could find (also from the site itself)",
+    "description_zh": "我能找到的所有 n8n 工作流（也包括来自其官网的工作流）",
+    "language": "Python",
+    "homepage": null,
+    "stars": 57552
+  },
+  "apache/superset": {
+    "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+    "description_zh": "Apache Superset 是一个数据可视化与数据探索平台",
+    "language": "Python",
+    "homepage": null,
+    "stars": 75973
+  },
+  "odoo/odoo": {
+    "description": "Odoo. Open Source Apps To Grow Your Business.",
+    "description_zh": "Odoo。用于业务增长的开源应用。",
+    "language": "Python",
+    "homepage": null,
+    "stars": 56528
+  },
+  "jitsi/jitsi-meet": {
+    "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
+    "description_zh": "Jitsi Meet——安全、简洁且可扩展的视频会议工具，可用作独立应用或嵌入到您的 Web 应用中。",
+    "language": "TypeScript",
+    "homepage": null,
+    "stars": 30437
+  },
+  "ionic-team/ionic-framework": {
+    "description": "A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.",
+    "description_zh": "一个强大的跨平台 UI 工具包，可用于构建原生品质的 iOS、Android 和渐进式 Web 应用，开发语言为 HTML、CSS 和 JavaScript。",
+    "language": "TypeScript",
+    "homepage": null,
+    "stars": 52815
+  },
+  "sqfcyily/deva": {
+    "description": "对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。",
+    "description_zh": null,
+    "language": "TypeScript",
+    "homepage": null,
+    "stars": 2345
+  },
+  "elastic/kibana": {
+    "description": "Your window into all of your data",
+    "description_zh": "您洞察所有数据的窗口",
+    "language": "TypeScript",
+    "homepage": null,
+    "stars": 21429
+  },
+  "promptfoo/promptfoo": {
+    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
+    "description_zh": "测试您的提示、智能体和 RAG。为 AI 提供红队测试/渗透测试/漏洞扫描服务。比较 GPT、Claude、Gemini、DeepSeek 等模型的性能。采用简洁的声明式配置，并支持命令行和 CI/CD 集成。已被 OpenAI 和 Anthropic 采用。",
+    "language": "TypeScript",
+    "homepage": null,
+    "stars": 28502
+  },
+  "ant-design/ant-design": {
+    "description": "An enterprise-class UI design language and React UI library",
+    "description_zh": "一套企业级 UI 设计语言和 React UI 库",
+    "language": "TypeScript",
+    "homepage": null,
+    "stars": 100615
+  },
+  "nuxt/nuxt": {
+    "description": "The full-stack Vue framework.",
+    "description_zh": "完整的 Vue 全栈框架。",
+    "language": "TypeScript",
+    "homepage": null,
+    "stars": 61135
+  },
+  "maboloshi/github-chinese": {
+    "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
+    "description_zh": null,
+    "language": "JavaScript",
+    "homepage": null,
+    "stars": 41056
+  },
+  "jonobr1/two.js": {
+    "description": "A renderer agnostic two-dimensional drawing api for the web",
+    "description_zh": "一个与渲染器无关的 Web 二维绘图 API",
+    "language": "JavaScript",
+    "homepage": null,
+    "stars": 9000
+  },
+  "mattdesl/gifenc": {
+    "description": "fast GIF encoding",
+    "description_zh": "快速 GIF 编码",
+    "language": "JavaScript",
+    "homepage": null,
+    "stars": 576
+  },
+  "DefiLlama/DefiLlama-Adapters": {
+    "description": "",
+    "description_zh": null,
+    "language": "JavaScript",
+    "homepage": null,
+    "stars": 1284
+  },
+  "ardia-browser/ardia": {
+    "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+    "description_zh": "免费开源的 Chromium 浏览器，集成了 Arc 侧边栏、Dia 的美化效果、uBlock Origin，并自带用于您自己智能体的命令行工具。支持 Mac、Windows、Linux、iOS 和 Android。",
+    "language": "Rust",
+    "homepage": null,
+    "stars": 4425
+  },
+  "t8y2/dbx": {
+    "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+    "description_zh": null,
+    "language": "Rust",
+    "homepage": null,
+    "stars": 33557
+  },
+  "CapSoftware/Cap": {
+    "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+    "description_zh": "开源 Loom 替代方案。可轻松创建并分享的精美屏幕录制工具。",
+    "language": "Rust",
+    "homepage": null,
+    "stars": 26660
+  },
+  "max-sixty/worktrunk": {
+    "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+    "description_zh": "Worktrunk 是一款用于 Git 工作树管理的命令行工具，专为并行 AI 智能体工作流而设计",
+    "language": "Rust",
+    "homepage": null,
+    "stars": 13053
+  },
+  "surrealdb/surrealdb": {
+    "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web",
+    "description_zh": "一个可扩展、分布式、协作式的文档图数据库，适用于实时网络",
+    "language": "Rust",
+    "homepage": null,
+    "stars": 33432
+  },
+  "zed-industries/zed": {
+    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+    "description_zh": "以思维的速度编写代码——Zed 是一款由 Atom 和 Tree-sitter 的创造者打造的高性能多人代码编辑器。",
+    "language": "Rust",
+    "homepage": null,
+    "stars": 97035
+  },
+  "cockroachdb/cockroach": {
+    "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+    "description_zh": "CockroachDB——专为高可用性、轻松扩展和数据放置控制而设计的云原生分布式 SQL 数据库。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 32675
+  },
+  "moby/moby": {
+    "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+    "description_zh": "Moby 项目——一个旨在整合容器化系统的容器生态系统协作项目",
+    "language": "Go",
+    "homepage": null,
+    "stars": 72389
+  },
+  "sirupsen/logrus": {
+    "description": "Structured, pluggable logging for Go.",
+    "description_zh": "用于 Go 的结构化、可插拔日志记录库。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 25773
+  },
+  "misakano7545/workbuddy2api-panel": {
+    "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+    "description_zh": null,
+    "language": "Go",
+    "homepage": null,
+    "stars": 1975
+  },
+  "yreidev/workbuddy2api-panel": {
+    "description": "把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。",
+    "description_zh": null,
+    "language": "Go",
+    "homepage": null,
+    "stars": 321
+  },
+  "kyverno/kyverno": {
+    "description": "Unified Policy as Code",
+    "description_zh": "统一策略即代码",
+    "language": "Go",
+    "homepage": null,
+    "stars": 8455
+  },
+  "go-gorm/gorm": {
+    "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+    "description_zh": "出色的 Golang ORM 库，旨在提供友好的开发者体验",
+    "language": "Go",
+    "homepage": null,
+    "stars": 40030
+  },
+  "open-telemetry/opentelemetry-collector-contrib": {
+    "description": "Contrib repository for the OpenTelemetry Collector",
+    "description_zh": "OpenTelemetry Collector 的贡献仓库",
+    "language": "Go",
+    "homepage": null,
+    "stars": 5105
+  },
+  "gitleaks/gitleaks": {
+    "description": "Find secrets with Gitleaks 🔑",
+    "description_zh": "使用 Gitleaks 查找秘密信息 🔑",
+    "language": "Go",
+    "homepage": null,
+    "stars": 31858
+  },
+  "argoproj/argo-rollouts": {
+    "description": "Progressive Delivery for Kubernetes",
+    "description_zh": "Kubernetes 渐进式交付",
+    "language": "Go",
+    "homepage": null,
+    "stars": 3655
+  },
+  "rclone/rclone": {
+    "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+    "description_zh": "‘云存储的 rsync’——支持 Google Drive、S3、Dropbox、Backblaze B2、One Drive、Swift、Hubic、Wasabi、Google Cloud Storage、Azure Blob、Azure Files、Yandex Files",
+    "language": "Go",
+    "homepage": null,
+    "stars": 61727
+  },
+  "yetone/magpie": {
+    "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+    "description_zh": "将你付费购买的各类计划整合到一个池中——Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等——并可在任何智能体中使用：Claude Code、Codex、Claude Desktop……当其中一个用完时，下一个会自动接替。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 49478
+  },
+  "open-telemetry/opentelemetry-collector": {
+    "description": "OpenTelemetry Collector",
+    "description_zh": "OpenTelemetry Collector",
+    "language": "Go",
+    "homepage": null,
+    "stars": 7879
+  },
+  "grafana/gcx": {
+    "description": "A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.",
+    "description_zh": "用于管理 Grafana 和 Grafana Cloud 资源的命令行工具。针对智能体使用场景进行了优化。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 869
+  },
+  "zalexdev/strykerapp": {
+    "description": "Magic tool for pentest from your android device!",
+    "description_zh": "从你的安卓设备进行渗透测试的神奇工具！",
+    "language": "Java",
+    "homepage": null,
+    "stars": 2401
+  },
+  "WebGoat/WebGoat": {
+    "description": "WebGoat is a deliberately insecure application",
+    "description_zh": "WebGoat 是一款故意设计为不安全的应用程序",
+    "language": "Java",
+    "homepage": null,
+    "stars": 9538
+  },
+  "apache/tomcat": {
+    "description": "Apache Tomcat",
+    "description_zh": "Apache Tomcat",
+    "language": "Java",
+    "homepage": null,
+    "stars": 8297
+  },
+  "quarkusio/quarkus": {
+    "description": "Quarkus: Supersonic Subatomic Java.",
+    "description_zh": "Quarkus：超音速亚原子 Java。",
+    "language": "Java",
+    "homepage": null,
+    "stars": 16035
+  },
+  "neo4j/neo4j": {
+    "description": "Graphs for Everyone",
+    "description_zh": "适合所有人的图数据库",
+    "language": "Java",
+    "homepage": null,
+    "stars": 17558
+  },
+  "floci-io/floci": {
+    "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
+    "description_zh": "轻巧、简洁、始终免费——AWS 本地模拟器的替代方案",
+    "language": "Java",
+    "homepage": null,
+    "stars": 32568
+  },
+  "kestra-io/kestra": {
+    "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
+    "description_zh": "随时随地编排一切。面向数据、基础设施、业务流程和 AI 智能体的开源工作流控制平面。采用声明式 YAML、事件驱动、支持任意语言、Git 版本控制，可扩展至数百万次执行。",
+    "language": "Java",
+    "homepage": null,
+    "stars": 30535
+  },
+  "apache/hertzbeat": {
+    "description": "An AI-powered next-generation open source real-time observability system.",
+    "description_zh": "由 AI 驱动的新一代开源实时可观测性系统。",
+    "language": "Java",
+    "homepage": null,
+    "stars": 7500
+  },
+  "apache/fineract": {
+    "description": "Apache Fineract",
+    "description_zh": "Apache Fineract",
+    "language": "Java",
+    "homepage": null,
+    "stars": 2729
+  },
+  "hiero-ledger/hiero-consensus-node": {
+    "description": "Crypto, token, consensus, file, and smart contract services for a Hiero based network",
+    "description_zh": "为基于 Hiero 的网络提供加密、代币、共识、文件和智能合约服务",
+    "language": "Java",
+    "homepage": null,
+    "stars": 409
+  },
+  "OpenFeign/feign": {
+    "description": "Feign makes writing java http clients easier",
+    "description_zh": "Feign 让编写 Java HTTP 客户端变得更加轻松",
+    "language": "Java",
+    "homepage": null,
+    "stars": 9792
+  },
+  "apache/pulsar": {
+    "description": "Apache Pulsar - distributed pub-sub messaging system",
+    "description_zh": "Apache Pulsar——分布式发布-订阅消息系统",
+    "language": "Java",
+    "homepage": null,
+    "stars": 15390
+  },
+  "xD3I/PZ_Optimization": {
+    "description": "Project Zomboid Build 42 performance work: class overrides, harness, findings",
+    "description_zh": "Project Zomboid Build 42 性能优化工作：类覆盖、测试框架、发现的问题",
+    "language": "Java",
+    "homepage": null,
+    "stars": 290
+  },
+  "microsoft/WSL": {
+    "description": "Windows Subsystem for Linux",
+    "description_zh": "Windows Subsystem for Linux",
+    "language": "C++",
+    "homepage": null,
+    "stars": 34639
+  },
+  "envoyproxy/envoy": {
+    "description": "Cloud-native high-performance edge/middle/service proxy",
+    "description_zh": "云原生高性能边缘/中间/服务代理",
+    "language": "C++",
+    "homepage": null,
+    "stars": 29392
+  },
+  "react/react-native": {
+    "description": "A framework for building native applications using React",
+    "description_zh": "用于构建原生应用的 React 框架",
+    "language": "C++",
+    "homepage": null,
+    "stars": 127141
+  },
+  "Zylann/godot_voxel": {
+    "description": "Voxel module for Godot Engine",
+    "description_zh": "Godot 引擎的体素模块",
+    "language": "C++",
+    "homepage": null,
+    "stars": 4422
+  },
+  "ERGO-Code/HiGHS": {
+    "description": "Linear optimization software",
+    "description_zh": "线性优化软件",
+    "language": "C++",
+    "homepage": null,
+    "stars": 2004
+  },
+  "duckdb/duckdb": {
+    "description": "DuckDB is a high-performance analytical database system",
+    "description_zh": "DuckDB 是一款高性能分析型数据库系统",
+    "language": "C++",
+    "homepage": null,
+    "stars": 44022
+  },
+  "guillaumeblanc/ozz-animation": {
+    "description": "Open source c++ skeletal animation library and toolset",
+    "description_zh": "开源 C++ 骨骼动画库及工具集",
+    "language": "C++",
+    "homepage": null,
+    "stars": 3409
+  },
+  "googlecolab/colab-mcp": {
+    "description": "An MCP server for interacting with Google Colab",
+    "description_zh": "用于与 Google Colab 交互的 MCP 服务器",
+    "language": "Python",
+    "homepage": null,
+    "stars": 1956
+  },
+  "vllm-project/vllm": {
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "description_zh": "面向 LLM 的高吞吐量、内存高效推理与提供服务引擎",
+    "language": "Python",
+    "homepage": null,
+    "stars": 98950
+  },
+  "netease-youdao/LobsterAI": {
+    "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
+    "description_zh": "由 DeepSeek Harness（DSH）驱动的开源本地优先桌面 AI 智能体——支持原生 Office 编辑、浏览器与计算机操作、多智能体、MCP、插件和定时任务，可通过 WeChat、WeCom、Feishu、DingTalk、QQ、Telegram 和 Discord 进行控制。",
+    "language": "TypeScript",
+    "homepage": null,
+    "stars": 6760
+  },
+  "siderolabs/talos": {
+    "description": "Talos Linux is a modern Linux distribution built for Kubernetes.",
+    "description_zh": "Talos Linux 是一款专为 Kubernetes 打造的现代 Linux 发行版。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 11703
+  },
+  "bex-co/bex": {
+    "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+    "description_zh": "开源 Render 替代方案——AI 原生。Git push → 构建 → 在自有基础设施上部署；智能体是头等用户。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 1958
+  },
+  "superplanehq/superplane": {
+    "description": "Open Source workflow engine for building your own software factory.",
+    "description_zh": "用于构建您自己软件工厂的开源工作流引擎。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 10559
+  },
+  "garethgeorge/backrest": {
+    "description": "Backrest is a web UI and orchestrator for restic backup.",
+    "description_zh": "Backrest 是用于 restic 备份的 Web UI 和协调器。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 8176
+  },
+  "vllm-project/semantic-router": {
+    "description": "An open, programmable decision layer for models and compute.",
+    "description_zh": "一个面向模型和计算的开放、可编程决策层。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 6726
+  },
+  "Atmosphere-NX/Atmosphere": {
+    "description": "Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.",
+    "description_zh": "Atmosphère 是一款为任天堂 Switch 定制的、开发中的固件。",
+    "language": "C++",
+    "homepage": null,
+    "stars": 20578
+  },
+  "MengTo/Skills": {
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+    "description_zh": "为使用 Codex、Claude、Cursor 及其他 AI 编程智能体的设计师和构建者提供的智能体技能。",
+    "language": "HTML",
+    "homepage": null,
+    "stars": 10590
+  },
+  "upstash/context7": {
+    "description": "Context7 Platform -- Up-to-date docs for AI agents",
+    "description_zh": "Context7 平台——面向 AI 智能体的最新文档。",
+    "language": "TypeScript",
+    "homepage": null,
+    "stars": 66502
+  },
+  "asgeirtj/system_prompts_leaks": {
+    "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
+    "description_zh": "ChatGPT、Claude、Gemini 等系统的泄露系统提示。自 2025 年 5 月以来，每个热门聊天机器人的每个版本的完整隐藏系统提示。此外还包括 Anthropic Claude Code、OpenAI Codex、Google Antigravity、xAI Grok、Meta Muse、Moonshot Kimi、Alibaba Qwen、Z.ai GLM ZCode、MiniMax、Cursor、Perplexity、DeepSeek 等 30 多个系统。每日更新。",
+    "language": "JavaScript",
+    "homepage": null,
+    "stars": 74760
+  },
+  "traefik/traefik": {
+    "description": "The Cloud Native Application Proxy",
+    "description_zh": "云原生应用代理。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 65986
+  },
+  "juanfont/headscale": {
+    "description": "An open source, self-hosted implementation of the Tailscale control server",
+    "description_zh": "Tailscale 控制服务器的开源、自托管实现。",
+    "language": "Go",
+    "homepage": null,
+    "stars": 46933
+  },
+  "ReChronoRain/HyperCeiler": {
+    "description": "HyperOS enhancement module - Make HyperOS Great Again!",
+    "description_zh": "HyperOS 增强模块——让 HyperOS 再次伟大！",
+    "language": "Java",
+    "homepage": null,
+    "stars": 5984
   }
 }
