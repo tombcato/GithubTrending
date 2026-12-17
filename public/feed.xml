@@ -6,8 +6,34 @@
     <description>每日 GitHub Trending 榜单，附机器翻译的中文简介</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-17 · GitHub Trending 中文榜</title>
+      <link>https://tombcato.github.io/GithubTrending/</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>1. openai/plugins — OpenAI 插件
+2. danieldaeschle/rusty-teams — 一款快速、原生的 Microsoft Teams 聊天客户端。
+3. heygen-com/hyperframes — 开源 AI 视频编辑器：编辑自己的素材，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重…
+4. shanraisshan/claude-code-best-practice — 从氛围编码到智能体工程——实践让 Claude 趋于完美
+5. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
+6. BitterSecurity/Decepticon — 红队自主黑客智能体
+7. Zaneris/passenger — 一个用于 C# 和 .NET 的开源 IDE，基于 Avalonia 构建，支持 Windows、macOS 和 Lin…
+8. horizon-rust/horizon — 用 Rust 重写的 Minecraft 26.3。
+9. jamwithai/production-agentic-rag-course
+10. vllm-project/vllm-ascend — 华为昇腾平台上 vLLM 的社区维护硬件插件</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/openai/plugins">openai/plugins</a> · JavaScript · ★ 10,374 · +620 今日<br/>OpenAI 插件</p>
+<p><strong>#2</strong> · <a href="https://github.com/danieldaeschle/rusty-teams">danieldaeschle/rusty-teams</a> · Rust · ★ 2,713 · +825 今日<br/>一款快速、原生的 Microsoft Teams 聊天客户端。</p>
+<p><strong>#3</strong> · <a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a> · TypeScript · ★ 108,929 · +2,118 今日<br/>开源 AI 视频编辑器：编辑自己的素材，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 打造。</p>
+<p><strong>#4</strong> · <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> · HTML · ★ 71,576 · +753 今日<br/>从氛围编码到智能体工程——实践让 Claude 趋于完美</p>
+<p><strong>#5</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 349,905 · +1,313 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#6</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 18,221 · +2,614 今日<br/>红队自主黑客智能体</p>
+<p><strong>#7</strong> · <a href="https://github.com/Zaneris/passenger">Zaneris/passenger</a> · C# · ★ 1,956 · +523 今日<br/>一个用于 C# 和 .NET 的开源 IDE，基于 Avalonia 构建，支持 Windows、macOS 和 Linux：由 Roslyn 驱动的编辑器、支持热重载的专属调试器、CPU 和内存分析工具、适用于 Avalonia 和 WPF 的 XAML 工具，以及用于编码智能体的 MCP 服务器。</p>
+<p><strong>#8</strong> · <a href="https://github.com/horizon-rust/horizon">horizon-rust/horizon</a> · Rust · ★ 14,936 · +1,040 今日<br/>用 Rust 重写的 Minecraft 26.3。</p>
+<p><strong>#9</strong> · <a href="https://github.com/jamwithai/production-agentic-rag-course">jamwithai/production-agentic-rag-course</a> · Python · ★ 11,006 · +173 今日</p>
+<p><strong>#10</strong> · <a href="https://github.com/vllm-project/vllm-ascend">vllm-project/vllm-ascend</a> · Python · ★ 3,407 · +6 今日<br/>华为昇腾平台上 vLLM 的社区维护硬件插件</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-16 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
