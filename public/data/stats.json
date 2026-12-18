@@ -120,10 +120,10 @@
     "lastDate": "2026-12-18"
   },
   "danieldaeschle/rusty-teams": {
-    "days": 3,
-    "streak": 3,
+    "days": 2,
+    "streak": 0,
     "bestRank": 2,
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-17"
   },
   "shanraisshan/claude-code-best-practice": {
     "days": 3,
@@ -134,20 +134,20 @@
   "mattpocock/skills": {
     "days": 3,
     "streak": 3,
-    "bestRank": 2,
+    "bestRank": 1,
     "lastDate": "2026-12-18"
   },
   "BitterSecurity/Decepticon": {
-    "days": 3,
-    "streak": 3,
+    "days": 2,
+    "streak": 0,
     "bestRank": 6,
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-17"
   },
   "Zaneris/passenger": {
-    "days": 3,
-    "streak": 3,
+    "days": 2,
+    "streak": 0,
     "bestRank": 7,
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-17"
   },
   "jamwithai/production-agentic-rag-course": {
     "days": 1,
@@ -156,10 +156,10 @@
     "lastDate": "2026-12-16"
   },
   "vllm-project/vllm-ascend": {
-    "days": 1,
-    "streak": 0,
+    "days": 2,
+    "streak": 1,
     "bestRank": 10,
-    "lastDate": "2026-12-16"
+    "lastDate": "2026-12-18"
   },
   "aquasecurity/trivy": {
     "days": 3,
@@ -168,10 +168,10 @@
     "lastDate": "2026-12-18"
   },
   "gofiber/fiber": {
-    "days": 3,
-    "streak": 3,
+    "days": 2,
+    "streak": 0,
     "bestRank": 6,
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-17"
   },
   "google-gemini/gemini-skills": {
     "days": 2,
@@ -182,13 +182,43 @@
   "commaai/openpilot": {
     "days": 2,
     "streak": 2,
-    "bestRank": 7,
+    "bestRank": 6,
     "lastDate": "2026-12-18"
   },
   "obra/superpowers": {
     "days": 2,
     "streak": 2,
-    "bestRank": 11,
+    "bestRank": 8,
+    "lastDate": "2026-12-18"
+  },
+  "Leonxlnx/cinetic": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 2,
+    "lastDate": "2026-12-18"
+  },
+  "php/php-src": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 4,
+    "lastDate": "2026-12-18"
+  },
+  "unitycatalog/unitycatalog": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 9,
+    "lastDate": "2026-12-18"
+  },
+  "fastrepl/anarlog": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 10,
+    "lastDate": "2026-12-18"
+  },
+  "NVIDIA/physicsnemo": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 13,
     "lastDate": "2026-12-18"
   }
 }

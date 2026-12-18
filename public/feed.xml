@@ -13,26 +13,26 @@
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>1. openai/plugins — OpenAI 插件
-2. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
-3. shanraisshan/claude-code-best-practice — 从氛围编码到智能体工程——实践让 Claude 趋于完美
-4. google-gemini/gemini-skills — 适用于 Gemini API、SDK 以及模型/代理交互的技能集
-5. danieldaeschle/rusty-teams — 一款快速、原生的 Microsoft Teams 聊天客户端。
-6. gofiber/fiber — ⚡️ 基于 Express 的 Go 语言 Web 框架
-7. commaai/openpilot — openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。
-8. aquasecurity/trivy — 在容器、Kubernetes、代码仓库、云环境等中查找漏洞、配置错误、敏感信息、SBOM 等
-9. Zaneris/passenger — 一款适用于 Windows、macOS 和 Linux 平台的免费开源 C# 与 .NET IDE：支持逐步回溯调试、热…
-10. BitterSecurity/Decepticon — 红队自主黑客智能体</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/openai/plugins">openai/plugins</a> · JavaScript · ★ 11,698 · +1,248 今日<br/>OpenAI 插件</p>
-<p><strong>#2</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 351,343 · +1,347 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
-<p><strong>#3</strong> · <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> · HTML · ★ 72,951 · +1,265 今日<br/>从氛围编码到智能体工程——实践让 Claude 趋于完美</p>
-<p><strong>#4</strong> · <a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills</a> · Python · ★ 6,261 · +265 今日<br/>适用于 Gemini API、SDK 以及模型/代理交互的技能集</p>
-<p><strong>#5</strong> · <a href="https://github.com/danieldaeschle/rusty-teams">danieldaeschle/rusty-teams</a> · Rust · ★ 3,162 · +670 今日<br/>一款快速、原生的 Microsoft Teams 聊天客户端。</p>
-<p><strong>#6</strong> · <a href="https://github.com/gofiber/fiber">gofiber/fiber</a> · Go · ★ 41,064 · +385 今日<br/>⚡️ 基于 Express 的 Go 语言 Web 框架</p>
-<p><strong>#7</strong> · <a href="https://github.com/commaai/openpilot">commaai/openpilot</a> · Python · ★ 65,582 · +218 今日<br/>openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。</p>
-<p><strong>#8</strong> · <a href="https://github.com/aquasecurity/trivy">aquasecurity/trivy</a> · Go · ★ 40,944 · +369 今日<br/>在容器、Kubernetes、代码仓库、云环境等中查找漏洞、配置错误、敏感信息、SBOM 等</p>
-<p><strong>#9</strong> · <a href="https://github.com/Zaneris/passenger">Zaneris/passenger</a> · C# · ★ 2,252 · +386 今日<br/>一款适用于 Windows、macOS 和 Linux 平台的免费开源 C# 与 .NET IDE：支持逐步回溯调试、热重载、CPU 与内存分析工具、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 与容器，以及 AI 编码智能体可用的工具。</p>
-<p><strong>#10</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 19,554 · +1,419 今日<br/>红队自主黑客智能体</p>]]></content:encoded>
+      <description>1. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
+2. Leonxlnx/cinetic — 由代码生成的电影级发布影片与动态设计，由您的编码代理执导。
+3. openai/plugins — OpenAI 插件
+4. php/php-src — PHP 解释器
+5. google-gemini/gemini-skills — 适用于 Gemini API、SDK 以及模型/代理交互的技能集
+6. commaai/openpilot — openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。
+7. shanraisshan/claude-code-best-practice — 从氛围编码到智能体工程——实践让 Claude 趋于完美
+8. obra/superpowers — 一个真正可用的智能体技能框架与软件开发方法论。
+9. unitycatalog/unitycatalog — 开放的多模态数据与 AI 目录
+10. fastrepl/anarlog — 一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的…</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 351,817 · +1,242 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#2</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 3,671 · +768 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
+<p><strong>#3</strong> · <a href="https://github.com/openai/plugins">openai/plugins</a> · JavaScript · ★ 11,892 · +1,117 今日<br/>OpenAI 插件</p>
+<p><strong>#4</strong> · <a href="https://github.com/php/php-src">php/php-src</a> · C · ★ 41,960 · +41 今日<br/>PHP 解释器</p>
+<p><strong>#5</strong> · <a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills</a> · Python · ★ 6,471 · +711 今日<br/>适用于 Gemini API、SDK 以及模型/代理交互的技能集</p>
+<p><strong>#6</strong> · <a href="https://github.com/commaai/openpilot">commaai/openpilot</a> · Python · ★ 65,729 · +715 今日<br/>openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。</p>
+<p><strong>#7</strong> · <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> · HTML · ★ 73,286 · +1,179 今日<br/>从氛围编码到智能体工程——实践让 Claude 趋于完美</p>
+<p><strong>#8</strong> · <a href="https://github.com/obra/superpowers">obra/superpowers</a> · Shell · ★ 340,291 · +715 今日<br/>一个真正可用的智能体技能框架与软件开发方法论。</p>
+<p><strong>#9</strong> · <a href="https://github.com/unitycatalog/unitycatalog">unitycatalog/unitycatalog</a> · Java · ★ 3,866 · +112 今日<br/>开放的多模态数据与 AI 目录</p>
+<p><strong>#10</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 10,405 · +16 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-17 · GitHub Trending 中文榜</title>
