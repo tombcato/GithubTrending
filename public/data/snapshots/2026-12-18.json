@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-18T00:22:49.511Z",
+  "captured_at": "2026-12-18T09:23:56.250Z",
   "lists": {
     "daily": {
       "all": [
@@ -7,67 +7,67 @@
           "rank": 1,
           "repo": "openai/plugins",
           "starsToday": 1248,
-          "totalStars": 11224
+          "totalStars": 11698
         },
         {
           "rank": 2,
           "repo": "mattpocock/skills",
           "starsToday": 1347,
-          "totalStars": 350834
+          "totalStars": 351343
         },
         {
           "rank": 3,
           "repo": "shanraisshan/claude-code-best-practice",
           "starsToday": 1265,
-          "totalStars": 72493
+          "totalStars": 72951
         },
         {
           "rank": 4,
           "repo": "google-gemini/gemini-skills",
           "starsToday": 265,
-          "totalStars": 5941
+          "totalStars": 6261
         },
         {
           "rank": 5,
           "repo": "danieldaeschle/rusty-teams",
           "starsToday": 670,
-          "totalStars": 3055
+          "totalStars": 3162
         },
         {
           "rank": 6,
           "repo": "gofiber/fiber",
           "starsToday": 385,
-          "totalStars": 40969
+          "totalStars": 41064
         },
         {
           "rank": 7,
           "repo": "commaai/openpilot",
           "starsToday": 218,
-          "totalStars": 65314
+          "totalStars": 65582
         },
         {
           "rank": 8,
           "repo": "aquasecurity/trivy",
           "starsToday": 369,
-          "totalStars": 40804
+          "totalStars": 40944
         },
         {
           "rank": 9,
           "repo": "Zaneris/passenger",
           "starsToday": 386,
-          "totalStars": 2151
+          "totalStars": 2252
         },
         {
           "rank": 10,
           "repo": "BitterSecurity/Decepticon",
           "starsToday": 1419,
-          "totalStars": 19166
+          "totalStars": 19554
         },
         {
           "rank": 11,
           "repo": "obra/superpowers",
           "starsToday": 571,
-          "totalStars": 339777
+          "totalStars": 340052
         }
       ],
       "python": [
@@ -75,55 +75,55 @@
           "rank": 1,
           "repo": "google-gemini/gemini-skills",
           "starsToday": 265,
-          "totalStars": 5941
+          "totalStars": 6261
         },
         {
           "rank": 2,
           "repo": "commaai/openpilot",
           "starsToday": 218,
-          "totalStars": 65314
+          "totalStars": 65582
         },
         {
           "rank": 3,
           "repo": "BitterSecurity/Decepticon",
           "starsToday": 1419,
-          "totalStars": 19166
+          "totalStars": 19554
         },
         {
           "rank": 4,
           "repo": "vllm-project/vllm-ascend",
           "starsToday": 136,
-          "totalStars": 3450
+          "totalStars": 3459
         },
         {
           "rank": 5,
           "repo": "anthropics/knowledge-work-plugins",
           "starsToday": 78,
-          "totalStars": 38384
+          "totalStars": 38407
         },
         {
           "rank": 6,
           "repo": "MemPalace/mempalace",
           "starsToday": 20,
-          "totalStars": 60986
+          "totalStars": 60995
         },
         {
           "rank": 7,
           "repo": "Wan-Video/Wan2.1",
           "starsToday": 51,
-          "totalStars": 17724
+          "totalStars": 17735
         },
         {
           "rank": 8,
           "repo": "jamwithai/production-agentic-rag-course",
           "starsToday": 374,
-          "totalStars": 11147
+          "totalStars": 11169
         },
         {
           "rank": 9,
           "repo": "apache/superset",
           "starsToday": 33,
-          "totalStars": 76007
+          "totalStars": 76014
         }
       ],
       "typescript": [
@@ -131,91 +131,91 @@
           "rank": 1,
           "repo": "clash-verge-rev/clash-verge-rev",
           "starsToday": 322,
-          "totalStars": 165438
+          "totalStars": 165599
         },
         {
           "rank": 2,
           "repo": "mermaid-js/mermaid",
           "starsToday": 43,
-          "totalStars": 91559
+          "totalStars": 91570
         },
         {
           "rank": 3,
           "repo": "yikart/AiToEarn",
           "starsToday": 321,
-          "totalStars": 29903
+          "totalStars": 30128
         },
         {
           "rank": 4,
           "repo": "morluto/rea",
           "starsToday": 1215,
-          "totalStars": 502916
+          "totalStars": 503382
         },
         {
           "rank": 5,
           "repo": "Leonxlnx/cinetic",
           "starsToday": 812,
-          "totalStars": 3014
+          "totalStars": 3194
         },
         {
           "rank": 6,
           "repo": "heygen-com/hyperframes",
           "starsToday": 1463,
-          "totalStars": 109625
+          "totalStars": 109828
         },
         {
           "rank": 7,
           "repo": "Expensify/App",
           "starsToday": 5,
-          "totalStars": 5140
+          "totalStars": 5145
         },
         {
           "rank": 8,
           "repo": "CodeWithCJ/SparkyFitness",
           "starsToday": 151,
-          "totalStars": 7420
+          "totalStars": 7441
         },
         {
           "rank": 9,
           "repo": "sun168567/cc-desk-tunnel",
           "starsToday": 28,
-          "totalStars": 1790
+          "totalStars": 1795
         },
         {
           "rank": 10,
           "repo": "mastra-ai/mastra",
           "starsToday": 24,
-          "totalStars": 30255
+          "totalStars": 30265
         },
         {
           "rank": 11,
           "repo": "emilkowalski/sonner",
           "starsToday": 24,
-          "totalStars": 13535
+          "totalStars": 13539
         },
         {
           "rank": 12,
           "repo": "elder-plinius/T3MP3ST",
           "starsToday": 92,
-          "totalStars": 7381
+          "totalStars": 7402
         },
         {
           "rank": 13,
           "repo": "ui-layouts/uilayouts",
           "starsToday": 12,
-          "totalStars": 3956
+          "totalStars": 3959
         },
         {
           "rank": 14,
           "repo": "cloudflare/cloudflare-os",
           "starsToday": 68,
-          "totalStars": 12087
+          "totalStars": 12092
         },
         {
           "rank": 15,
           "repo": "truefoundry/trueforge",
           "starsToday": 279,
-          "totalStars": 7232
+          "totalStars": 7265
         }
       ],
       "javascript": [
@@ -223,73 +223,73 @@
           "rank": 1,
           "repo": "openai/plugins",
           "starsToday": 1248,
-          "totalStars": 11224
+          "totalStars": 11699
         },
         {
           "rank": 2,
           "repo": "openai/community-plugins",
           "starsToday": 8,
-          "totalStars": 67
+          "totalStars": 68
         },
         {
           "rank": 3,
           "repo": "addyosmani/agent-skills",
           "starsToday": 214,
-          "totalStars": 125491
+          "totalStars": 125542
         },
         {
           "rank": 4,
           "repo": "poteto/hiring-without-whiteboards",
           "starsToday": 70,
-          "totalStars": 54368
+          "totalStars": 54384
         },
         {
           "rank": 5,
           "repo": "soumatheusgomes/vibe-coding-toolkit",
           "starsToday": 7,
-          "totalStars": 2686
+          "totalStars": 2687
         },
         {
           "rank": 6,
           "repo": "gaotianliuyun/gao",
           "starsToday": 17,
-          "totalStars": 8445
+          "totalStars": 8457
         },
         {
           "rank": 7,
           "repo": "jaisurya-dev-art/rigby2d",
           "starsToday": 16,
-          "totalStars": 607
+          "totalStars": 611
         },
         {
           "rank": 8,
           "repo": "PenglongHuang/chinese-novelist-skill",
           "starsToday": 42,
-          "totalStars": 6485
+          "totalStars": 6510
         },
         {
           "rank": 9,
           "repo": "maboloshi/github-chinese",
           "starsToday": 178,
-          "totalStars": 41244
+          "totalStars": 41314
         },
         {
           "rank": 10,
           "repo": "vercel/next.js",
           "starsToday": 25,
-          "totalStars": 144074
+          "totalStars": 144082
         },
         {
           "rank": 11,
           "repo": "FB208/OpenBidKit_Yibiao",
           "starsToday": 14,
-          "totalStars": 3523
+          "totalStars": 3527
         },
         {
           "rank": 12,
           "repo": "HiveForensics-AI/knolo-core",
           "starsToday": 7,
-          "totalStars": 225
+          "totalStars": 241
         }
       ],
       "rust": [
@@ -297,61 +297,61 @@
           "rank": 1,
           "repo": "danieldaeschle/rusty-teams",
           "starsToday": 670,
-          "totalStars": 3055
+          "totalStars": 3162
         },
         {
           "rank": 2,
           "repo": "degenview/degenview",
           "starsToday": 28,
-          "totalStars": 469
+          "totalStars": 493
         },
         {
           "rank": 3,
           "repo": "t8y2/dbx",
           "starsToday": 225,
-          "totalStars": 33777
+          "totalStars": 33874
         },
         {
           "rank": 4,
           "repo": "storytold/pdfcraft",
           "starsToday": 164,
-          "totalStars": 23773
+          "totalStars": 23848
         },
         {
           "rank": 5,
           "repo": "ardia-browser/ardia",
           "starsToday": 143,
-          "totalStars": 4645
+          "totalStars": 4705
         },
         {
           "rank": 6,
           "repo": "Automattic/harper",
           "starsToday": 39,
-          "totalStars": 18474
+          "totalStars": 18486
         },
         {
           "rank": 7,
           "repo": "horizon-rust/horizon",
           "starsToday": 539,
-          "totalStars": 15140
+          "totalStars": 15180
         },
         {
           "rank": 8,
           "repo": "FortoGraphy/prism-download-manager",
           "starsToday": 278,
-          "totalStars": 5425
+          "totalStars": 5529
         },
         {
           "rank": 9,
           "repo": "rolldown/rolldown",
           "starsToday": 9,
-          "totalStars": 14181
+          "totalStars": 14182
         },
         {
           "rank": 10,
           "repo": "rust-unofficial/awesome-rust",
           "starsToday": 50,
-          "totalStars": 61578
+          "totalStars": 61615
         }
       ],
       "go": [
@@ -359,73 +359,73 @@
           "rank": 1,
           "repo": "gofiber/fiber",
           "starsToday": 385,
-          "totalStars": 40969
+          "totalStars": 41064
         },
         {
           "rank": 2,
           "repo": "aquasecurity/trivy",
           "starsToday": 369,
-          "totalStars": 40804
+          "totalStars": 40944
         },
         {
           "rank": 3,
           "repo": "komari-monitor/komari",
           "starsToday": 32,
-          "totalStars": 7714
+          "totalStars": 7725
         },
         {
           "rank": 4,
           "repo": "skyhook-io/radar",
           "starsToday": 17,
-          "totalStars": 4481
+          "totalStars": 4483
         },
         {
           "rank": 5,
           "repo": "vxcontrol/pentagi",
           "starsToday": 96,
-          "totalStars": 36440
+          "totalStars": 36467
         },
         {
           "rank": 6,
           "repo": "seaweedfs/seaweedfs",
           "starsToday": 18,
-          "totalStars": 36640
+          "totalStars": 36659
         },
         {
           "rank": 7,
           "repo": "traefik/traefik",
           "starsToday": 19,
-          "totalStars": 66005
+          "totalStars": 66012
         },
         {
           "rank": 8,
           "repo": "yetone/magpie",
           "starsToday": 400,
-          "totalStars": 49887
+          "totalStars": 50074
         },
         {
           "rank": 9,
           "repo": "temporalio/temporal",
           "starsToday": 24,
-          "totalStars": 25138
+          "totalStars": 25149
         },
         {
           "rank": 10,
           "repo": "go-acme/lego",
           "starsToday": 9,
-          "totalStars": 10109
+          "totalStars": 10111
         },
         {
           "rank": 11,
           "repo": "dsx-ai-factory/run-ai",
           "starsToday": 4,
-          "totalStars": 820
+          "totalStars": 821
         },
         {
           "rank": 12,
           "repo": "golangci/golangci-lint",
           "starsToday": 5,
-          "totalStars": 19604
+          "totalStars": 19603
         },
         {
           "rank": 13,
@@ -437,43 +437,43 @@
           "rank": 14,
           "repo": "argoproj/argo-workflows",
           "starsToday": 5,
-          "totalStars": 17166
+          "totalStars": 17167
         },
         {
           "rank": 15,
           "repo": "kedacore/keda",
           "starsToday": 5,
-          "totalStars": 10783
+          "totalStars": 10784
         },
         {
           "rank": 16,
           "repo": "gitleaks/gitleaks",
           "starsToday": 48,
-          "totalStars": 31914
+          "totalStars": 31923
         },
         {
           "rank": 17,
           "repo": "Christ9038/Ydisks-Xianyu-Helper",
           "starsToday": 15,
-          "totalStars": 2720
+          "totalStars": 2732
         },
         {
           "rank": 18,
           "repo": "sundowndev/phoneinfoga",
           "starsToday": 49,
-          "totalStars": 18993
+          "totalStars": 19000
         },
         {
           "rank": 19,
           "repo": "go-vikunja/vikunja",
           "starsToday": 6,
-          "totalStars": 6377
+          "totalStars": 6384
         },
         {
           "rank": 20,
           "repo": "open-telemetry/opentelemetry-collector-contrib",
           "starsToday": 5,
-          "totalStars": 5108
+          "totalStars": 5110
         }
       ],
       "java": [
@@ -481,109 +481,109 @@
           "rank": 1,
           "repo": "open-metadata/OpenMetadata",
           "starsToday": 30,
-          "totalStars": 16095
+          "totalStars": 16101
         },
         {
           "rank": 2,
           "repo": "keycloak/keycloak",
           "starsToday": 20,
-          "totalStars": 38424
+          "totalStars": 38436
         },
         {
           "rank": 3,
           "repo": "iluwatar/java-design-patterns",
           "starsToday": 32,
-          "totalStars": 94978
+          "totalStars": 94982
         },
         {
           "rank": 4,
           "repo": "TheAlgorithms/Java",
           "starsToday": 28,
-          "totalStars": 67548
+          "totalStars": 67552
         },
         {
           "rank": 5,
           "repo": "ashishps1/awesome-system-design-resources",
           "starsToday": 25,
-          "totalStars": 43968
+          "totalStars": 43975
         },
         {
           "rank": 6,
           "repo": "OpenAPITools/openapi-generator",
           "starsToday": 4,
-          "totalStars": 26915
+          "totalStars": 26917
         },
         {
           "rank": 7,
           "repo": "spring-projects/spring-boot",
           "starsToday": 28,
-          "totalStars": 81970
+          "totalStars": 81980
         },
         {
           "rank": 8,
           "repo": "langchain4j/langchain4j",
           "starsToday": 5,
-          "totalStars": 13522
+          "totalStars": 13526
         },
         {
           "rank": 9,
           "repo": "AbdurazaaqMohammed/MP-Manager",
           "starsToday": 82,
-          "totalStars": 1001
+          "totalStars": 1005
         },
         {
           "rank": 10,
           "repo": "MorpheApp/morphe-patches",
           "starsToday": 17,
-          "totalStars": 5672
+          "totalStars": 5678
         },
         {
           "rank": 11,
           "repo": "comet-ml/opik",
           "starsToday": 9,
-          "totalStars": 23656
+          "totalStars": 23660
         },
         {
           "rank": 12,
           "repo": "terrakube-io/terrakube",
           "starsToday": 17,
-          "totalStars": 1115
+          "totalStars": 1122
         },
         {
           "rank": 13,
           "repo": "hxreborn/morphe-patches",
           "starsToday": 18,
-          "totalStars": 695
+          "totalStars": 718
         },
         {
           "rank": 14,
           "repo": "unitycatalog/unitycatalog",
           "starsToday": 137,
-          "totalStars": 3762
+          "totalStars": 3780
         },
         {
           "rank": 15,
           "repo": "netty/netty",
           "starsToday": 1,
-          "totalStars": 35076
+          "totalStars": 35077
         },
         {
           "rank": 16,
           "repo": "hiero-ledger/hiero-consensus-node",
           "starsToday": 0,
-          "totalStars": 409
+          "totalStars": 410
         },
         {
           "rank": 17,
           "repo": "open-telemetry/opentelemetry-java-instrumentation",
           "starsToday": 1,
-          "totalStars": 2676
+          "totalStars": 2678
         },
         {
           "rank": 18,
           "repo": "zhukunpenglinyutong/jetbrains-cc-gui",
           "starsToday": 12,
-          "totalStars": 8038
+          "totalStars": 8051
         },
         {
           "rank": 19,
@@ -595,7 +595,7 @@
           "rank": 20,
           "repo": "apache/seatunnel",
           "starsToday": 3,
-          "totalStars": 9886
+          "totalStars": 9888
         }
       ],
       "cpp": [
@@ -603,7 +603,7 @@
           "rank": 1,
           "repo": "harry7557558/spirula-studio",
           "starsToday": 16,
-          "totalStars": 2943
+          "totalStars": 2948
         },
         {
           "rank": 2,
@@ -615,19 +615,19 @@
           "rank": 3,
           "repo": "wazuh/wazuh",
           "starsToday": 28,
-          "totalStars": 18284
+          "totalStars": 18290
         },
         {
           "rank": 4,
           "repo": "google-ai-edge/LiteRT-LM",
           "starsToday": 38,
-          "totalStars": 7127
+          "totalStars": 7137
         },
         {
           "rank": 5,
           "repo": "google/leveldb",
           "starsToday": 3,
-          "totalStars": 39632
+          "totalStars": 39633
         },
         {
           "rank": 6,
@@ -639,13 +639,13 @@
           "rank": 7,
           "repo": "mw00/project-maya",
           "starsToday": 59,
-          "totalStars": 4172
+          "totalStars": 4198
         },
         {
           "rank": 8,
           "repo": "project-chip/connectedhomeip",
           "starsToday": 4,
-          "totalStars": 9034
+          "totalStars": 9038
         },
         {
           "rank": 9,
@@ -657,49 +657,49 @@
           "rank": 10,
           "repo": "LTSharpe/OblivionRemasteredPerformanceFix",
           "starsToday": 16,
-          "totalStars": 692
+          "totalStars": 696
         },
         {
           "rank": 11,
           "repo": "ai-dynamo/nixl",
           "starsToday": 1,
-          "totalStars": 1419
+          "totalStars": 1423
         },
         {
           "rank": 12,
           "repo": "envoyproxy/envoy",
           "starsToday": 5,
-          "totalStars": 29397
+          "totalStars": 29402
         },
         {
           "rank": 13,
           "repo": "MariaDB/server",
           "starsToday": 5,
-          "totalStars": 8786
+          "totalStars": 8788
         },
         {
           "rank": 14,
           "repo": "godotengine/godot",
           "starsToday": 74,
-          "totalStars": 122360
+          "totalStars": 122398
         },
         {
           "rank": 15,
           "repo": "noctalia-dev/noctalia",
           "starsToday": 23,
-          "totalStars": 12777
+          "totalStars": 12786
         },
         {
           "rank": 16,
           "repo": "ClickHouse/ClickHouse",
           "starsToday": 21,
-          "totalStars": 51579
+          "totalStars": 51590
         },
         {
           "rank": 17,
           "repo": "uxlfoundation/oneTBB",
           "starsToday": 0,
-          "totalStars": 6813
+          "totalStars": 6814
         }
       ]
     },
@@ -709,91 +709,91 @@
           "rank": 1,
           "repo": "BitterSecurity/Decepticon",
           "starsToday": 8324,
-          "totalStars": 19165
+          "totalStars": 19554
         },
         {
           "rank": 2,
           "repo": "twobirdsfly/Hentai-Park",
           "starsToday": 13305,
-          "totalStars": 19236
+          "totalStars": 19624
         },
         {
           "rank": 3,
           "repo": "mksglu/context-mode",
           "starsToday": 6461,
-          "totalStars": 42126
+          "totalStars": 42301
         },
         {
           "rank": 4,
           "repo": "langbot-app/LangBot",
           "starsToday": 4378,
-          "totalStars": 25584
+          "totalStars": 25705
         },
         {
           "rank": 5,
           "repo": "magnitudedev/magnitude",
           "starsToday": 5835,
-          "totalStars": 21767
+          "totalStars": 21971
         },
         {
           "rank": 6,
           "repo": "koala73/worldmonitor",
           "starsToday": 3418,
-          "totalStars": 95414
+          "totalStars": 95497
         },
         {
           "rank": 7,
           "repo": "openai/plugins",
           "starsToday": 2209,
-          "totalStars": 11223
+          "totalStars": 11699
         },
         {
           "rank": 8,
           "repo": "MiniMax-AI/minimax-code",
           "starsToday": 940,
-          "totalStars": 3763
+          "totalStars": 3834
         },
         {
           "rank": 9,
           "repo": "KKKKhazix/khazix-skills",
           "starsToday": 952,
-          "totalStars": 24099
+          "totalStars": 24184
         },
         {
           "rank": 10,
           "repo": "shanraisshan/claude-code-best-practice",
           "starsToday": 2256,
-          "totalStars": 72493
+          "totalStars": 72951
         },
         {
           "rank": 11,
           "repo": "NousResearch/hermes-agent",
           "starsToday": 4257,
-          "totalStars": 273939
+          "totalStars": 274059
         },
         {
           "rank": 12,
           "repo": "jesdga95/basalt",
           "starsToday": 2461,
-          "totalStars": 8020
+          "totalStars": 8146
         },
         {
           "rank": 13,
           "repo": "hindsightai/hindsight",
           "starsToday": 6103,
-          "totalStars": 74533
+          "totalStars": 74666
         },
         {
           "rank": 14,
           "repo": "forcedotcom/sf-skills",
           "starsToday": 506,
-          "totalStars": 1758
+          "totalStars": 1773
         },
         {
           "rank": 15,
           "repo": "DietrichGebert/ponytail",
           "starsToday": 7133,
-          "totalStars": 215414
+          "totalStars": 215690
         }
       ],
       "python": [
@@ -801,109 +801,109 @@
           "rank": 1,
           "repo": "BitterSecurity/Decepticon",
           "starsToday": 8324,
-          "totalStars": 19166
+          "totalStars": 19554
         },
         {
           "rank": 2,
           "repo": "langbot-app/LangBot",
           "starsToday": 4378,
-          "totalStars": 25584
+          "totalStars": 25705
         },
         {
           "rank": 3,
           "repo": "KKKKhazix/khazix-skills",
           "starsToday": 952,
-          "totalStars": 24099
+          "totalStars": 24184
         },
         {
           "rank": 4,
           "repo": "NousResearch/hermes-agent",
           "starsToday": 4257,
-          "totalStars": 273939
+          "totalStars": 274059
         },
         {
           "rank": 5,
           "repo": "hindsightai/hindsight",
           "starsToday": 6103,
-          "totalStars": 74534
+          "totalStars": 74666
         },
         {
           "rank": 6,
           "repo": "forcedotcom/sf-skills",
           "starsToday": 506,
-          "totalStars": 1758
+          "totalStars": 1773
         },
         {
           "rank": 7,
           "repo": "shiyu-coder/Kronos",
           "starsToday": 1358,
-          "totalStars": 50022
+          "totalStars": 50074
         },
         {
           "rank": 8,
           "repo": "RinDig/icm-architect",
           "starsToday": 2355,
-          "totalStars": 13251
+          "totalStars": 13342
         },
         {
           "rank": 9,
           "repo": "unslothai/unsloth",
           "starsToday": 1379,
-          "totalStars": 84496
+          "totalStars": 84547
         },
         {
           "rank": 10,
           "repo": "future-agi/future-agi",
           "starsToday": 684,
-          "totalStars": 3029
+          "totalStars": 3054
         },
         {
           "rank": 11,
           "repo": "openai/skills",
           "starsToday": 1025,
-          "totalStars": 30429
+          "totalStars": 30456
         },
         {
           "rank": 12,
           "repo": "microsoft/agent-framework",
           "starsToday": 119,
-          "totalStars": 402
+          "totalStars": 416
         },
         {
           "rank": 13,
           "repo": "ethanplusai/sellbird",
           "starsToday": 1488,
-          "totalStars": 11735
+          "totalStars": 11768
         },
         {
           "rank": 14,
           "repo": "Wan-Video/Wan2.2",
           "starsToday": 646,
-          "totalStars": 20166
+          "totalStars": 20197
         },
         {
           "rank": 15,
           "repo": "google-gemini/gemini-skills",
           "starsToday": 570,
-          "totalStars": 5941
+          "totalStars": 6261
         },
         {
           "rank": 16,
           "repo": "karpathy/autoresearch",
           "starsToday": 658,
-          "totalStars": 102516
+          "totalStars": 102539
         },
         {
           "rank": 17,
           "repo": "MervinPraison/PraisonAI",
           "starsToday": 651,
-          "totalStars": 10542
+          "totalStars": 10544
         },
         {
           "rank": 18,
           "repo": "elder-plinius/OBLITERATUS",
           "starsToday": 369,
-          "totalStars": 10715
+          "totalStars": 10732
         }
       ],
       "typescript": [
@@ -911,115 +911,115 @@
           "rank": 1,
           "repo": "twobirdsfly/Hentai-Park",
           "starsToday": 13305,
-          "totalStars": 19237
+          "totalStars": 19624
         },
         {
           "rank": 2,
           "repo": "koala73/worldmonitor",
           "starsToday": 3418,
-          "totalStars": 95414
+          "totalStars": 95497
         },
         {
           "rank": 3,
           "repo": "MiniMax-AI/minimax-code",
           "starsToday": 940,
-          "totalStars": 3763
+          "totalStars": 3834
         },
         {
           "rank": 4,
           "repo": "PurpleDoubleD/locally-uncensored",
           "starsToday": 2708,
-          "totalStars": 9779
+          "totalStars": 9806
         },
         {
           "rank": 5,
           "repo": "stablyai/orca",
           "starsToday": 19640,
-          "totalStars": 191839
+          "totalStars": 193260
         },
         {
           "rank": 6,
           "repo": "ArnasDon/wacrm",
           "starsToday": 692,
-          "totalStars": 4967
+          "totalStars": 4970
         },
         {
           "rank": 7,
           "repo": "monid-ai/monid",
           "starsToday": 605,
-          "totalStars": 6179
+          "totalStars": 6187
         },
         {
           "rank": 8,
           "repo": "Leonxlnx/cinetic",
           "starsToday": 1093,
-          "totalStars": 3014
+          "totalStars": 3194
         },
         {
           "rank": 9,
           "repo": "bookorbit/bookorbit",
           "starsToday": 808,
-          "totalStars": 8284
+          "totalStars": 8328
         },
         {
           "rank": 10,
           "repo": "KeygraphHQ/shannon",
           "starsToday": 1898,
-          "totalStars": 54735
+          "totalStars": 54775
         },
         {
           "rank": 11,
           "repo": "genspark-ai/genoffice",
           "starsToday": 1221,
-          "totalStars": 15275
+          "totalStars": 15313
         },
         {
           "rank": 12,
           "repo": "garrytan/gstack",
           "starsToday": 1392,
-          "totalStars": 144665
+          "totalStars": 144738
         },
         {
           "rank": 13,
           "repo": "Marker-Inc-Korea/AutoRAG",
           "starsToday": 498,
-          "totalStars": 6341
+          "totalStars": 6351
         },
         {
           "rank": 14,
           "repo": "ahmedkhaleel2004/gitdiagram",
           "starsToday": 547,
-          "totalStars": 20256
+          "totalStars": 20274
         },
         {
           "rank": 15,
           "repo": "heygen-com/hyperframes",
           "starsToday": 11441,
-          "totalStars": 109625
+          "totalStars": 109828
         },
         {
           "rank": 16,
           "repo": "netease-youdao/LobsterAI",
           "starsToday": 332,
-          "totalStars": 6775
+          "totalStars": 6787
         },
         {
           "rank": 17,
           "repo": "THU-MAIC/OpenMAIC",
           "starsToday": 1092,
-          "totalStars": 47746
+          "totalStars": 47803
         },
         {
           "rank": 18,
           "repo": "arjun988/blender-skills",
           "starsToday": 1821,
-          "totalStars": 8427
+          "totalStars": 8482
         },
         {
           "rank": 19,
           "repo": "openclaw/openclaw",
           "starsToday": 813,
-          "totalStars": 396375
+          "totalStars": 396389
         }
       ],
       "javascript": [
@@ -1027,73 +1027,73 @@
           "rank": 1,
           "repo": "mksglu/context-mode",
           "starsToday": 6461,
-          "totalStars": 42126
+          "totalStars": 42301
         },
         {
           "rank": 2,
           "repo": "openai/plugins",
           "starsToday": 2209,
-          "totalStars": 11224
+          "totalStars": 11699
         },
         {
           "rank": 3,
           "repo": "DietrichGebert/ponytail",
           "starsToday": 7133,
-          "totalStars": 215414
+          "totalStars": 215690
         },
         {
           "rank": 4,
           "repo": "tt-a1i/archify",
           "starsToday": 4605,
-          "totalStars": 111869
+          "totalStars": 112006
         },
         {
           "rank": 5,
           "repo": "cloudflare/security-audit-skill",
           "starsToday": 4492,
-          "totalStars": 88574
+          "totalStars": 88678
         },
         {
           "rank": 6,
           "repo": "serhii-londar/open-source-mac-os-apps",
           "starsToday": 436,
-          "totalStars": 52397
+          "totalStars": 52402
         },
         {
           "rank": 7,
           "repo": "is-a-dev/register",
           "starsToday": 143,
-          "totalStars": 12166
+          "totalStars": 12168
         },
         {
           "rank": 8,
           "repo": "juliangarnier/anime",
           "starsToday": 429,
-          "totalStars": 76049
+          "totalStars": 76063
         },
         {
           "rank": 9,
           "repo": "InukaAsith/TwinDesk",
           "starsToday": 530,
-          "totalStars": 6683
+          "totalStars": 6706
         },
         {
           "rank": 10,
           "repo": "mozilla-firefox/firefox",
           "starsToday": 91,
-          "totalStars": 14171
+          "totalStars": 14174
         },
         {
           "rank": 11,
           "repo": "citrolabs/ego-lite",
           "starsToday": 1156,
-          "totalStars": 28386
+          "totalStars": 28499
         },
         {
           "rank": 12,
           "repo": "projectdiscovery/nuclei-templates",
           "starsToday": 55,
-          "totalStars": 13575
+          "totalStars": 13578
         }
       ],
       "rust": [
@@ -1101,67 +1101,67 @@
           "rank": 1,
           "repo": "magnitudedev/magnitude",
           "starsToday": 5835,
-          "totalStars": 21768
+          "totalStars": 21971
         },
         {
           "rank": 2,
           "repo": "flectar/mail",
           "starsToday": 1178,
-          "totalStars": 5025
+          "totalStars": 5047
         },
         {
           "rank": 3,
           "repo": "AlexsJones/llmfit",
           "starsToday": 1757,
-          "totalStars": 41475
+          "totalStars": 41507
         },
         {
           "rank": 4,
           "repo": "openai/codex",
           "starsToday": 1223,
-          "totalStars": 138947
+          "totalStars": 139014
         },
         {
           "rank": 5,
           "repo": "longbridge/gpui-kit",
           "starsToday": 1068,
-          "totalStars": 23311
+          "totalStars": 23392
         },
         {
           "rank": 6,
           "repo": "Ray-lea/Argus",
           "starsToday": 11560,
-          "totalStars": 24353
+          "totalStars": 25187
         },
         {
           "rank": 7,
           "repo": "zed-industries/gpui",
           "starsToday": 3244,
-          "totalStars": 7535
+          "totalStars": 7625
         },
         {
           "rank": 8,
           "repo": "GeorgeXie2333/usque-app",
           "starsToday": 949,
-          "totalStars": 1836
+          "totalStars": 1848
         },
         {
           "rank": 9,
           "repo": "horizon-rust/horizon",
           "starsToday": 3221,
-          "totalStars": 15140
+          "totalStars": 15180
         },
         {
           "rank": 10,
           "repo": "longbridge/nsh",
           "starsToday": 563,
-          "totalStars": 4923
+          "totalStars": 4981
         },
         {
           "rank": 11,
           "repo": "ruvnet/RuView",
           "starsToday": 884,
-          "totalStars": 107664
+          "totalStars": 107686
         }
       ],
       "go": [
@@ -1169,103 +1169,103 @@
           "rank": 1,
           "repo": "BaaRai/ARTEX",
           "starsToday": 8634,
-          "totalStars": 45120
+          "totalStars": 45542
         },
         {
           "rank": 2,
           "repo": "HelixDB/helix-foundry",
           "starsToday": 324,
-          "totalStars": 2707
+          "totalStars": 2710
         },
         {
           "rank": 3,
           "repo": "abhinavxd/libredesk",
           "starsToday": 2122,
-          "totalStars": 5415
+          "totalStars": 5426
         },
         {
           "rank": 4,
           "repo": "sundowndev/phoneinfoga",
           "starsToday": 182,
-          "totalStars": 18993
+          "totalStars": 19000
         },
         {
           "rank": 5,
           "repo": "gofiber/fiber",
           "starsToday": 535,
-          "totalStars": 40969
+          "totalStars": 41064
         },
         {
           "rank": 6,
           "repo": "siderolabs/talos",
           "starsToday": 56,
-          "totalStars": 11712
+          "totalStars": 11717
         },
         {
           "rank": 7,
           "repo": "pocket-id/pocket-id",
           "starsToday": 396,
-          "totalStars": 11051
+          "totalStars": 11060
         },
         {
           "rank": 8,
           "repo": "GoogleCloudPlatform/scion",
           "starsToday": 45,
-          "totalStars": 2225
+          "totalStars": 2226
         },
         {
           "rank": 9,
           "repo": "vshulcz/deja-vu",
           "starsToday": 164,
-          "totalStars": 1940
+          "totalStars": 1942
         },
         {
           "rank": 10,
           "repo": "mostlygeek/llama-swap",
           "starsToday": 88,
-          "totalStars": 6526
+          "totalStars": 6529
         },
         {
           "rank": 11,
           "repo": "d2lang/d2",
           "starsToday": 160,
-          "totalStars": 26247
+          "totalStars": 26249
         },
         {
           "rank": 12,
           "repo": "weave-os/router",
           "starsToday": 710,
-          "totalStars": 6509
+          "totalStars": 6512
         },
         {
           "rank": 13,
           "repo": "superplanehq/superplane",
           "starsToday": 239,
-          "totalStars": 10586
+          "totalStars": 10593
         },
         {
           "rank": 14,
           "repo": "RuoJi6/ARTEX",
           "starsToday": 475,
-          "totalStars": 4056
+          "totalStars": 4069
         },
         {
           "rank": 15,
           "repo": "aquasecurity/trivy",
           "starsToday": 603,
-          "totalStars": 40804
+          "totalStars": 40944
         },
         {
           "rank": 16,
           "repo": "charmbracelet/crush",
           "starsToday": 450,
-          "totalStars": 29751
+          "totalStars": 29759
         },
         {
           "rank": 17,
           "repo": "garethgeorge/backrest",
           "starsToday": 104,
-          "totalStars": 8193
+          "totalStars": 8196
         },
         {
           "rank": 18,
@@ -1277,19 +1277,19 @@
           "rank": 19,
           "repo": "Wei-Shaw/sub2api",
           "starsToday": 489,
-          "totalStars": 47679
+          "totalStars": 47711
         },
         {
           "rank": 20,
           "repo": "modelcontextprotocol/registry",
           "starsToday": 31,
-          "totalStars": 7578
+          "totalStars": 7581
         },
         {
           "rank": 21,
           "repo": "aldinokemal/go-whatsapp-web-multidevice",
           "starsToday": 48,
-          "totalStars": 5228
+          "totalStars": 5229
         }
       ],
       "java": [
@@ -1297,43 +1297,43 @@
           "rank": 1,
           "repo": "hxreborn/morphe-patches",
           "starsToday": 145,
-          "totalStars": 695
+          "totalStars": 718
         },
         {
           "rank": 2,
           "repo": "termux/termux-app",
           "starsToday": 606,
-          "totalStars": 67282
+          "totalStars": 67308
         },
         {
           "rank": 3,
           "repo": "microg/GmsCore",
           "starsToday": 129,
-          "totalStars": 15790
+          "totalStars": 15798
         },
         {
           "rank": 4,
           "repo": "zalexdev/strykerapp",
           "starsToday": 172,
-          "totalStars": 2436
+          "totalStars": 2449
         },
         {
           "rank": 5,
           "repo": "PaperMC/Paper",
           "starsToday": 38,
-          "totalStars": 12906
+          "totalStars": 12907
         },
         {
           "rank": 6,
           "repo": "elastic/elasticsearch",
           "starsToday": 221,
-          "totalStars": 79564
+          "totalStars": 79568
         },
         {
           "rank": 7,
           "repo": "keycloak/keycloak",
           "starsToday": 116,
-          "totalStars": 38424
+          "totalStars": 38436
         },
         {
           "rank": 8,
@@ -1345,25 +1345,25 @@
           "rank": 9,
           "repo": "camunda/camunda",
           "starsToday": 13,
-          "totalStars": 4387
+          "totalStars": 4388
         },
         {
           "rank": 10,
           "repo": "LiteLDev/LeviLauncher-Android",
           "starsToday": 33,
-          "totalStars": 812
+          "totalStars": 814
         },
         {
           "rank": 11,
           "repo": "OpenRefine/OpenRefine",
           "starsToday": 66,
-          "totalStars": 12237
+          "totalStars": 12238
         },
         {
           "rank": 12,
           "repo": "ghorbelhamdi/buddy-android",
           "starsToday": 115,
-          "totalStars": 552
+          "totalStars": 553
         },
         {
           "rank": 13,
@@ -1375,13 +1375,13 @@
           "rank": 14,
           "repo": "Keeperorowner/NagramXF",
           "starsToday": 53,
-          "totalStars": 1297
+          "totalStars": 1298
         },
         {
           "rank": 15,
           "repo": "comet-ml/opik",
           "starsToday": 64,
-          "totalStars": 23656
+          "totalStars": 23660
         },
         {
           "rank": 16,
@@ -1393,7 +1393,7 @@
           "rank": 17,
           "repo": "LawnchairLauncher/lawnchair",
           "starsToday": 95,
-          "totalStars": 14206
+          "totalStars": 14209
         }
       ],
       "cpp": [
@@ -1401,85 +1401,85 @@
           "rank": 1,
           "repo": "jesdga95/basalt",
           "starsToday": 2461,
-          "totalStars": 8021
+          "totalStars": 8147
         },
         {
           "rank": 2,
           "repo": "jrouwe/JoltPhysics",
           "starsToday": 263,
-          "totalStars": 13233
+          "totalStars": 13246
         },
         {
           "rank": 3,
           "repo": "incoai/splash",
           "starsToday": 536,
-          "totalStars": 4391
+          "totalStars": 4418
         },
         {
           "rank": 4,
           "repo": "imputnet/helium",
           "starsToday": 399,
-          "totalStars": 23955
+          "totalStars": 23969
         },
         {
           "rank": 5,
           "repo": "Niko1221/Strata",
           "starsToday": 5827,
-          "totalStars": 65409
+          "totalStars": 65629
         },
         {
           "rank": 6,
           "repo": "hrydgard/ppsspp",
           "starsToday": 198,
-          "totalStars": 15311
+          "totalStars": 15313
         },
         {
           "rank": 7,
           "repo": "ikawrakow/ik_llama.cpp",
           "starsToday": 104,
-          "totalStars": 3609
+          "totalStars": 3611
         },
         {
           "rank": 8,
           "repo": "TokisanGames/Terrain3D",
           "starsToday": 196,
-          "totalStars": 5363
+          "totalStars": 5367
         },
         {
           "rank": 9,
           "repo": "simdjson/simdjson",
           "starsToday": 140,
-          "totalStars": 24894
+          "totalStars": 24895
         },
         {
           "rank": 10,
           "repo": "qbittorrent/qBittorrent",
           "starsToday": 487,
-          "totalStars": 42807
+          "totalStars": 42816
         },
         {
           "rank": 11,
           "repo": "0xShug0/audio.cpp",
           "starsToday": 160,
-          "totalStars": 4878
+          "totalStars": 4887
         },
         {
           "rank": 12,
           "repo": "recastnavigation/recastnavigation",
           "starsToday": 182,
-          "totalStars": 8794
+          "totalStars": 8800
         },
         {
           "rank": 13,
           "repo": "Atmosphere-NX/Atmosphere",
           "starsToday": 77,
-          "totalStars": 20590
+          "totalStars": 20594
         },
         {
           "rank": 14,
           "repo": "ClickHouse/ClickHouse",
           "starsToday": 197,
-          "totalStars": 51579
+          "totalStars": 51590
         }
       ]
     },
@@ -1489,103 +1489,103 @@
           "rank": 1,
           "repo": "BaaRai/ARTEX",
           "starsToday": 39703,
-          "totalStars": 45119
+          "totalStars": 45542
         },
         {
           "rank": 2,
           "repo": "elementalsouls/Claude-BugHunter",
           "starsToday": 31430,
-          "totalStars": 39221
+          "totalStars": 39325
         },
         {
           "rank": 3,
           "repo": "mvanhorn/last30days-skill",
           "starsToday": 17109,
-          "totalStars": 85373
+          "totalStars": 85498
         },
         {
           "rank": 4,
           "repo": "HKUDS/CLI-Anything",
           "starsToday": 15649,
-          "totalStars": 74395
+          "totalStars": 74496
         },
         {
           "rank": 5,
           "repo": "google-labs-code/stitch-skills",
           "starsToday": 8556,
-          "totalStars": 18345
+          "totalStars": 18383
         },
         {
           "rank": 6,
           "repo": "pingdotgg/t3code",
           "starsToday": 40810,
-          "totalStars": 103988
+          "totalStars": 104324
         },
         {
           "rank": 7,
           "repo": "cursor/plugins",
           "starsToday": 9261,
-          "totalStars": 25961
+          "totalStars": 26092
         },
         {
           "rank": 8,
           "repo": "p-e-w/heretic",
           "starsToday": 6440,
-          "totalStars": 47556
+          "totalStars": 47668
         },
         {
           "rank": 9,
           "repo": "stablyai/orca",
           "starsToday": 64558,
-          "totalStars": 191838
+          "totalStars": 193260
         },
         {
           "rank": 10,
           "repo": "openai/plugins",
           "starsToday": 2840,
-          "totalStars": 11224
+          "totalStars": 11699
         },
         {
           "rank": 11,
           "repo": "anthropics/skills",
           "starsToday": 13113,
-          "totalStars": 209076
+          "totalStars": 209222
         },
         {
           "rank": 12,
           "repo": "jingyaogong/minimind",
           "starsToday": 11949,
-          "totalStars": 77337
+          "totalStars": 77392
         },
         {
           "rank": 13,
           "repo": "obra/superpowers",
           "starsToday": 23443,
-          "totalStars": 339777
+          "totalStars": 340052
         },
         {
           "rank": 14,
           "repo": "VoltAgent/awesome-design-md",
           "starsToday": 14427,
-          "totalStars": 142011
+          "totalStars": 142225
         },
         {
           "rank": 15,
           "repo": "mksglu/context-mode",
           "starsToday": 8015,
-          "totalStars": 42126
+          "totalStars": 42301
         },
         {
           "rank": 16,
           "repo": "LadybirdBrowser/ladybird",
           "starsToday": 5219,
-          "totalStars": 72089
+          "totalStars": 72138
         },
         {
           "rank": 17,
           "repo": "kajisho5/ffmpeg-skill",
           "starsToday": 9967,
-          "totalStars": 17469
+          "totalStars": 17581
         }
       ],
       "python": [
@@ -1593,121 +1593,121 @@
           "rank": 1,
           "repo": "elementalsouls/Claude-BugHunter",
           "starsToday": 31430,
-          "totalStars": 39221
+          "totalStars": 39325
         },
         {
           "rank": 2,
           "repo": "mvanhorn/last30days-skill",
           "starsToday": 17109,
-          "totalStars": 85373
+          "totalStars": 85498
         },
         {
           "rank": 3,
           "repo": "HKUDS/CLI-Anything",
           "starsToday": 15649,
-          "totalStars": 74395
+          "totalStars": 74496
         },
         {
           "rank": 4,
           "repo": "p-e-w/heretic",
           "starsToday": 6440,
-          "totalStars": 47556
+          "totalStars": 47668
         },
         {
           "rank": 5,
           "repo": "anthropics/skills",
           "starsToday": 13113,
-          "totalStars": 209076
+          "totalStars": 209222
         },
         {
           "rank": 6,
           "repo": "jingyaogong/minimind",
           "starsToday": 11949,
-          "totalStars": 77337
+          "totalStars": 77392
         },
         {
           "rank": 7,
           "repo": "kajisho5/ffmpeg-skill",
           "starsToday": 9967,
-          "totalStars": 17469
+          "totalStars": 17581
         },
         {
           "rank": 8,
           "repo": "unslothai/unsloth",
           "starsToday": 5009,
-          "totalStars": 84496
+          "totalStars": 84547
         },
         {
           "rank": 9,
           "repo": "jundot/omlx",
           "starsToday": 2306,
-          "totalStars": 25913
+          "totalStars": 25941
         },
         {
           "rank": 10,
           "repo": "ethanplusai/sellbird",
           "starsToday": 5587,
-          "totalStars": 11735
+          "totalStars": 11768
         },
         {
           "rank": 11,
           "repo": "openai/skills",
           "starsToday": 1744,
-          "totalStars": 30429
+          "totalStars": 30456
         },
         {
           "rank": 12,
           "repo": "blader/humanizer",
           "starsToday": 11858,
-          "totalStars": 81846
+          "totalStars": 81972
         },
         {
           "rank": 13,
           "repo": "bradautomates/claude-video",
           "starsToday": 2799,
-          "totalStars": 23842
+          "totalStars": 23861
         },
         {
           "rank": 14,
           "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
           "starsToday": 14702,
-          "totalStars": 164981
+          "totalStars": 165151
         },
         {
           "rank": 15,
           "repo": "forcedotcom/sf-skills",
           "starsToday": 588,
-          "totalStars": 1758
+          "totalStars": 1773
         },
         {
           "rank": 16,
           "repo": "ahujasid/mcp-for-blender",
           "starsToday": 4995,
-          "totalStars": 39705
+          "totalStars": 39793
         },
         {
           "rank": 17,
           "repo": "tradermonty/claude-trading-skills",
           "starsToday": 4314,
-          "totalStars": 11048
+          "totalStars": 11058
         },
         {
           "rank": 18,
           "repo": "Jakeschincariol/instagram-agent-skill",
           "starsToday": 6734,
-          "totalStars": 13629
+          "totalStars": 13667
         },
         {
           "rank": 19,
           "repo": "NousResearch/hermes-agent",
           "starsToday": 10985,
-          "totalStars": 273939
+          "totalStars": 274059
         },
         {
           "rank": 20,
           "repo": "yt-dlp/yt-dlp",
           "starsToday": 8219,
-          "totalStars": 216300
+          "totalStars": 216387
         }
       ],
       "typescript": [
@@ -1715,115 +1715,115 @@
           "rank": 1,
           "repo": "google-labs-code/stitch-skills",
           "starsToday": 8556,
-          "totalStars": 18345
+          "totalStars": 18383
         },
         {
           "rank": 2,
           "repo": "pingdotgg/t3code",
           "starsToday": 40810,
-          "totalStars": 103988
+          "totalStars": 104324
         },
         {
           "rank": 3,
           "repo": "cursor/plugins",
           "starsToday": 9261,
-          "totalStars": 25961
+          "totalStars": 26092
         },
         {
           "rank": 4,
           "repo": "stablyai/orca",
           "starsToday": 64558,
-          "totalStars": 191840
+          "totalStars": 193262
         },
         {
           "rank": 5,
           "repo": "heygen-com/hyperframes",
           "starsToday": 24248,
-          "totalStars": 109625
+          "totalStars": 109828
         },
         {
           "rank": 6,
           "repo": "firecrawl/firecrawl",
           "starsToday": 19625,
-          "totalStars": 221415
+          "totalStars": 221549
         },
         {
           "rank": 7,
           "repo": "arjun988/blender-skills",
           "starsToday": 4375,
-          "totalStars": 8427
+          "totalStars": 8482
         },
         {
           "rank": 8,
           "repo": "thesysdev/openui",
           "starsToday": 9109,
-          "totalStars": 24318
+          "totalStars": 24373
         },
         {
           "rank": 9,
           "repo": "microsoft/playwright",
           "starsToday": 2558,
-          "totalStars": 102769
+          "totalStars": 102806
         },
         {
           "rank": 10,
           "repo": "THU-MAIC/OpenMAIC",
           "starsToday": 4068,
-          "totalStars": 47746
+          "totalStars": 47803
         },
         {
           "rank": 11,
           "repo": "vercel-labs/skills",
           "starsToday": 4370,
-          "totalStars": 44064
+          "totalStars": 44123
         },
         {
           "rank": 12,
           "repo": "koala73/worldmonitor",
           "starsToday": 4799,
-          "totalStars": 95414
+          "totalStars": 95497
         },
         {
           "rank": 13,
           "repo": "getpaseo/paseo",
           "starsToday": 4267,
-          "totalStars": 28332
+          "totalStars": 28374
         },
         {
           "rank": 14,
           "repo": "tashfeenahmed/freellmapi",
           "starsToday": 12930,
-          "totalStars": 66538
+          "totalStars": 66635
         },
         {
           "rank": 15,
           "repo": "KeygraphHQ/shannon",
           "starsToday": 2867,
-          "totalStars": 54735
+          "totalStars": 54775
         },
         {
           "rank": 16,
           "repo": "backnotprop/plannotator",
           "starsToday": 4665,
-          "totalStars": 17523
+          "totalStars": 17557
         },
         {
           "rank": 17,
           "repo": "a2ui-project/a2ui",
           "starsToday": 2365,
-          "totalStars": 19874
+          "totalStars": 19891
         },
         {
           "rank": 18,
           "repo": "MiniMax-AI/minimax-code",
           "starsToday": 1517,
-          "totalStars": 3763
+          "totalStars": 3834
         },
         {
           "rank": 19,
           "repo": "yc-software/qm",
           "starsToday": 977,
-          "totalStars": 16664
+          "totalStars": 16667
         }
       ],
       "javascript": [
@@ -1831,79 +1831,79 @@
           "rank": 1,
           "repo": "openai/plugins",
           "starsToday": 2840,
-          "totalStars": 11225
+          "totalStars": 11699
         },
         {
           "rank": 2,
           "repo": "mksglu/context-mode",
           "starsToday": 8015,
-          "totalStars": 42126
+          "totalStars": 42301
         },
         {
           "rank": 3,
           "repo": "coreyhaines31/marketingskills",
           "starsToday": 6087,
-          "totalStars": 66913
+          "totalStars": 66969
         },
         {
           "rank": 4,
           "repo": "mrdoob/three.js",
           "starsToday": 2924,
-          "totalStars": 121520
+          "totalStars": 121560
         },
         {
           "rank": 5,
           "repo": "DietrichGebert/ponytail",
           "starsToday": 23259,
-          "totalStars": 215415
+          "totalStars": 215690
         },
         {
           "rank": 6,
           "repo": "affaan-m/ECC",
           "starsToday": 20236,
-          "totalStars": 324375
+          "totalStars": 324491
         },
         {
           "rank": 7,
           "repo": "citrolabs/ego-lite",
           "starsToday": 5132,
-          "totalStars": 28386
+          "totalStars": 28499
         },
         {
           "rank": 8,
           "repo": "tt-a1i/archify",
           "starsToday": 14820,
-          "totalStars": 111869
+          "totalStars": 112006
         },
         {
           "rank": 9,
           "repo": "asgeirtj/system_prompts_leaks",
           "starsToday": 3405,
-          "totalStars": 74828
+          "totalStars": 74846
         },
         {
           "rank": 10,
           "repo": "jackwener/OpenCLI",
           "starsToday": 2549,
-          "totalStars": 33587
+          "totalStars": 33599
         },
         {
           "rank": 11,
           "repo": "zarazhangrui/frontend-slides",
           "starsToday": 2303,
-          "totalStars": 34679
+          "totalStars": 34711
         },
         {
           "rank": 12,
           "repo": "vercel-labs/agent-skills",
           "starsToday": 1821,
-          "totalStars": 36054
+          "totalStars": 36069
         },
         {
           "rank": 13,
           "repo": "serhii-londar/open-source-mac-os-apps",
           "starsToday": 1050,
-          "totalStars": 52397
+          "totalStars": 52402
         }
       ],
       "rust": [
@@ -1911,91 +1911,91 @@
           "rank": 1,
           "repo": "LadybirdBrowser/ladybird",
           "starsToday": 5219,
-          "totalStars": 72089
+          "totalStars": 72138
         },
         {
           "rank": 2,
           "repo": "rustdesk/rustdesk",
           "starsToday": 6516,
-          "totalStars": 136070
+          "totalStars": 136146
         },
         {
           "rank": 3,
           "repo": "anomalyco/hex",
           "starsToday": 3782,
-          "totalStars": 10983
+          "totalStars": 11018
         },
         {
           "rank": 4,
           "repo": "magnitudedev/magnitude",
           "starsToday": 13825,
-          "totalStars": 21768
+          "totalStars": 21971
         },
         {
           "rank": 5,
           "repo": "Ray-lea/Argus",
           "starsToday": 22289,
-          "totalStars": 24353
+          "totalStars": 25187
         },
         {
           "rank": 6,
           "repo": "herdrdev/herdr-core",
           "starsToday": 505,
-          "totalStars": 1270
+          "totalStars": 1277
         },
         {
           "rank": 7,
           "repo": "andrewyng/openworker",
           "starsToday": 4470,
-          "totalStars": 23819
+          "totalStars": 23882
         },
         {
           "rank": 8,
           "repo": "FortoGraphy/prism-download-manager",
           "starsToday": 4410,
-          "totalStars": 5425
+          "totalStars": 5530
         },
         {
           "rank": 9,
           "repo": "lbjlaq/Antigravity-Manager",
           "starsToday": 2644,
-          "totalStars": 35704
+          "totalStars": 35726
         },
         {
           "rank": 10,
           "repo": "CapSoftware/Cap",
           "starsToday": 1616,
-          "totalStars": 26740
+          "totalStars": 26756
         },
         {
           "rank": 11,
           "repo": "dmtrKovalenko/fframes",
           "starsToday": 4415,
-          "totalStars": 7285
+          "totalStars": 7289
         },
         {
           "rank": 12,
           "repo": "ViceVerse-cz/Serein",
           "starsToday": 1081,
-          "totalStars": 2422
+          "totalStars": 2428
         },
         {
           "rank": 13,
           "repo": "longbridge/nsh",
           "starsToday": 1966,
-          "totalStars": 4923
+          "totalStars": 4981
         },
         {
           "rank": 14,
           "repo": "bevyengine/bevy",
           "starsToday": 850,
-          "totalStars": 50550
+          "totalStars": 50563
         },
         {
           "rank": 15,
           "repo": "cjpais/Handy",
           "starsToday": 4015,
-          "totalStars": 43000
+          "totalStars": 43036
         }
       ],
       "go": [
@@ -2003,121 +2003,121 @@
           "rank": 1,
           "repo": "BaaRai/ARTEX",
           "starsToday": 39703,
-          "totalStars": 45120
+          "totalStars": 45542
         },
         {
           "rank": 2,
           "repo": "Tencent/LoopForge",
           "starsToday": 4644,
-          "totalStars": 6860
+          "totalStars": 6906
         },
         {
           "rank": 3,
           "repo": "multica-ai/multica",
           "starsToday": 4537,
-          "totalStars": 60796
+          "totalStars": 60845
         },
         {
           "rank": 4,
           "repo": "grafana/grafana",
           "starsToday": 1005,
-          "totalStars": 78597
+          "totalStars": 78601
         },
         {
           "rank": 5,
           "repo": "cli/cli",
           "starsToday": 887,
-          "totalStars": 47601
+          "totalStars": 47607
         },
         {
           "rank": 6,
           "repo": "tailscale/tailscale",
           "starsToday": 2074,
-          "totalStars": 41025
+          "totalStars": 41070
         },
         {
           "rank": 7,
           "repo": "JuliusBrussee/caveman",
           "starsToday": 6829,
-          "totalStars": 127291
+          "totalStars": 127366
         },
         {
           "rank": 8,
           "repo": "google-gemini/gemini-api-cli",
           "starsToday": 4785,
-          "totalStars": 5265
+          "totalStars": 5272
         },
         {
           "rank": 9,
           "repo": "GopeedLab/gopeed",
           "starsToday": 2448,
-          "totalStars": 30092
+          "totalStars": 30119
         },
         {
           "rank": 10,
           "repo": "avelino/awesome-go",
           "starsToday": 6213,
-          "totalStars": 200136
+          "totalStars": 200194
         },
         {
           "rank": 11,
           "repo": "goharbor/harbor",
           "starsToday": 534,
-          "totalStars": 30217
+          "totalStars": 30222
         },
         {
           "rank": 12,
           "repo": "tailscale/tailcat",
           "starsToday": 2545,
-          "totalStars": 12542
+          "totalStars": 12552
         },
         {
           "rank": 13,
           "repo": "juanfont/headscale",
           "starsToday": 1265,
-          "totalStars": 46981
+          "totalStars": 47008
         },
         {
           "rank": 14,
           "repo": "tinygo-org/tinygo",
           "starsToday": 350,
-          "totalStars": 18247
+          "totalStars": 18248
         },
         {
           "rank": 15,
           "repo": "fluxcd/flux2",
           "starsToday": 335,
-          "totalStars": 8810
+          "totalStars": 8814
         },
         {
           "rank": 16,
           "repo": "netdata/netdata",
           "starsToday": 622,
-          "totalStars": 81943
+          "totalStars": 81948
         },
         {
           "rank": 17,
           "repo": "jiwoochris/artex-global",
           "starsToday": 2913,
-          "totalStars": 6613
+          "totalStars": 6631
         },
         {
           "rank": 18,
           "repo": "aquasecurity/trivy",
           "starsToday": 1290,
-          "totalStars": 40805
+          "totalStars": 40944
         },
         {
           "rank": 19,
           "repo": "charmbracelet/crush",
           "starsToday": 748,
-          "totalStars": 29751
+          "totalStars": 29759
         },
         {
           "rank": 20,
           "repo": "syncthing/syncthing",
           "starsToday": 1641,
-          "totalStars": 91801
+          "totalStars": 91813
         }
       ],
       "java": [
@@ -2125,55 +2125,55 @@
           "rank": 1,
           "repo": "keycloak/keycloak",
           "starsToday": 588,
-          "totalStars": 38424
+          "totalStars": 38436
         },
         {
           "rank": 2,
           "repo": "apache/kafka",
           "starsToday": 448,
-          "totalStars": 34499
+          "totalStars": 34504
         },
         {
           "rank": 3,
           "repo": "MorpheApp/morphe-patches",
           "starsToday": 779,
-          "totalStars": 5672
+          "totalStars": 5678
         },
         {
           "rank": 4,
           "repo": "termux/termux-app",
           "starsToday": 2366,
-          "totalStars": 67282
+          "totalStars": 67308
         },
         {
           "rank": 5,
           "repo": "termux/termux-api",
           "starsToday": 222,
-          "totalStars": 4878
+          "totalStars": 4880
         },
         {
           "rank": 6,
           "repo": "LiteLDev/LeviLauncher-Android",
           "starsToday": 93,
-          "totalStars": 812
+          "totalStars": 814
         },
         {
           "rank": 7,
           "repo": "TGX-Android/Telegram-X",
           "starsToday": 166,
-          "totalStars": 6350
+          "totalStars": 6351
         },
         {
           "rank": 8,
           "repo": "TelegramMessenger/Telegram-Android",
           "starsToday": 464,
-          "totalStars": 30720
+          "totalStars": 30726
         },
         {
           "rank": 9,
           "repo": "ReChronoRain/HyperCeiler",
           "starsToday": 250,
-          "totalStars": 5992
+          "totalStars": 5996
         },
         {
           "rank": 10,
@@ -2185,31 +2185,31 @@
           "rank": 11,
           "repo": "apache/cassandra",
           "starsToday": 81,
-          "totalStars": 10181
+          "totalStars": 10182
         },
         {
           "rank": 12,
           "repo": "SysAdminDoc/HushGram",
           "starsToday": 216,
-          "totalStars": 634
+          "totalStars": 636
         },
         {
           "rank": 13,
           "repo": "quarkusio/quarkus",
           "starsToday": 88,
-          "totalStars": 16036
+          "totalStars": 16037
         },
         {
           "rank": 14,
           "repo": "LawnchairLauncher/lawnchair",
           "starsToday": 310,
-          "totalStars": 14206
+          "totalStars": 14209
         },
         {
           "rank": 15,
           "repo": "hxreborn/morphe-patches",
           "starsToday": 307,
-          "totalStars": 695
+          "totalStars": 718
         },
         {
           "rank": 16,
@@ -2223,127 +2223,127 @@
           "rank": 1,
           "repo": "bitcoin/bitcoin",
           "starsToday": 1983,
-          "totalStars": 92478
+          "totalStars": 92480
         },
         {
           "rank": 2,
           "repo": "ggml-org/whisper.cpp",
           "starsToday": 1176,
-          "totalStars": 56210
+          "totalStars": 56224
         },
         {
           "rank": 3,
           "repo": "zeux/meshoptimizer",
           "starsToday": 683,
-          "totalStars": 9543
+          "totalStars": 9546
         },
         {
           "rank": 4,
           "repo": "jrouwe/JoltPhysics",
           "starsToday": 954,
-          "totalStars": 13233
+          "totalStars": 13246
         },
         {
           "rank": 5,
           "repo": "incoai/splash",
           "starsToday": 2043,
-          "totalStars": 4391
+          "totalStars": 4418
         },
         {
           "rank": 6,
           "repo": "openvinotoolkit/openvino",
           "starsToday": 2757,
-          "totalStars": 13886
+          "totalStars": 13892
         },
         {
           "rank": 7,
           "repo": "jesdga95/basalt",
           "starsToday": 6823,
-          "totalStars": 8021
+          "totalStars": 8147
         },
         {
           "rank": 8,
           "repo": "Likely7/Veyra-NRVideo",
           "starsToday": 4128,
-          "totalStars": 7239
+          "totalStars": 7245
         },
         {
           "rank": 9,
           "repo": "hypery11/flipper-tesla-fsd",
           "starsToday": 711,
-          "totalStars": 1982
+          "totalStars": 1984
         },
         {
           "rank": 10,
           "repo": "ggml-org/llama.cpp",
           "starsToday": 5262,
-          "totalStars": 139603
+          "totalStars": 139683
         },
         {
           "rank": 11,
           "repo": "throneproj/Throne",
           "starsToday": 1155,
-          "totalStars": 9033
+          "totalStars": 9045
         },
         {
           "rank": 12,
           "repo": "Niko1221/Strata",
           "starsToday": 20517,
-          "totalStars": 65409
+          "totalStars": 65629
         },
         {
           "rank": 13,
           "repo": "SunshineStream/Sunshine",
           "starsToday": 1654,
-          "totalStars": 45016
+          "totalStars": 45038
         },
         {
           "rank": 14,
           "repo": "k2-fsa/sherpa-onnx",
           "starsToday": 725,
-          "totalStars": 16691
+          "totalStars": 16700
         },
         {
           "rank": 15,
           "repo": "Helldez/BigMoeOnEdge",
           "starsToday": 677,
-          "totalStars": 1675
+          "totalStars": 1679
         },
         {
           "rank": 16,
           "repo": "mg-chao/snow-shot",
           "starsToday": 1786,
-          "totalStars": 8916
+          "totalStars": 8941
         },
         {
           "rank": 17,
           "repo": "godotengine/godot",
           "starsToday": 2336,
-          "totalStars": 122360
+          "totalStars": 122398
         },
         {
           "rank": 18,
           "repo": "ClickHouse/ClickHouse",
           "starsToday": 790,
-          "totalStars": 51579
+          "totalStars": 51590
         },
         {
           "rank": 19,
           "repo": "nlohmann/json",
           "starsToday": 466,
-          "totalStars": 51131
+          "totalStars": 51135
         },
         {
           "rank": 20,
           "repo": "SethRobinson/Patchy",
           "starsToday": 606,
-          "totalStars": 1308
+          "totalStars": 1309
         },
         {
           "rank": 21,
           "repo": "BruceDevices/firmware",
           "starsToday": 429,
-          "totalStars": 7705
+          "totalStars": 7707
         }
       ]
     }
