@@ -32,7 +32,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 42579,
+      "stars": 42694,
       "onList": true
     }
   ],
@@ -69,7 +69,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 216128,
+      "stars": 216295,
       "onList": true
     }
   ],
@@ -106,7 +106,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 88822,
+      "stars": 88898,
       "onList": true
     }
   ],
@@ -143,7 +143,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 19980,
+      "stars": 20195,
       "onList": true
     }
   ],
@@ -180,7 +180,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 95622,
+      "stars": 95656,
       "onList": true
     }
   ],
@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 54858,
+      "stars": 54878,
       "onList": true
     }
   ],
@@ -254,7 +254,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 41574,
+      "stars": 41611,
       "onList": true
     }
   ],
@@ -291,7 +291,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 274329,
+      "stars": 274403,
       "onList": true
     }
   ],
@@ -328,7 +328,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 50176,
+      "stars": 50211,
       "onList": true
     }
   ],
@@ -424,7 +424,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 5448,
+      "stars": 5460,
       "onList": true
     }
   ],
@@ -461,7 +461,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 25876,
+      "stars": 25964,
       "onList": true
     }
   ],
@@ -498,7 +498,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 74862,
+      "stars": 74948,
       "onList": true
     }
   ],
@@ -549,6 +549,11 @@
       "date": "2026-12-17",
       "stars": 148293,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 148550,
+      "onList": true
     }
   ],
   "kaifcodec/user-scanner": [
@@ -596,7 +601,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 20261,
+      "stars": 20285,
       "onList": true
     }
   ],
@@ -667,7 +672,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 30475,
+      "stars": 30491,
       "onList": true
     }
   ],
@@ -755,7 +760,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 110222,
+      "stars": 110354,
       "onList": true
     }
   ],
@@ -785,6 +790,11 @@
     {
       "date": "2026-12-15",
       "stars": 1857,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 2100,
       "onList": true
     }
   ],
@@ -848,7 +858,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 8412,
+      "stars": 8452,
       "onList": true
     }
   ],
@@ -921,7 +931,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 66894,
+      "stars": 66995,
       "onList": true
     }
   ],
@@ -977,7 +987,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 3903,
+      "stars": 3912,
       "onList": true
     }
   ],
@@ -1031,7 +1041,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 12073,
+      "stars": 12194,
       "onList": true
     }
   ],
@@ -1068,7 +1078,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 112190,
+      "stars": 112254,
       "onList": true
     }
   ],
@@ -1100,7 +1110,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 12174,
+      "stars": 12178,
       "onList": true
     }
   ],
@@ -1173,7 +1183,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 7801,
+      "stars": 7882,
       "onList": true
     }
   ],
@@ -1210,7 +1220,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 1878,
+      "stars": 1885,
       "onList": true
     }
   ],
@@ -1247,7 +1257,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 139094,
+      "stars": 139136,
       "onList": true
     }
   ],
@@ -1269,7 +1279,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 28423,
+      "stars": 28500,
       "onList": true
     }
   ],
@@ -1306,7 +1316,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 26381,
+      "stars": 26848,
       "onList": true
     }
   ],
@@ -1343,7 +1353,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 15276,
+      "stars": 15307,
       "onList": true
     }
   ],
@@ -1456,7 +1466,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 46273,
+      "stars": 46470,
       "onList": true
     }
   ],
@@ -1493,7 +1503,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 11073,
+      "stars": 11077,
       "onList": true
     }
   ],
@@ -1562,7 +1572,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 29763,
+      "stars": 29766,
       "onList": true
     }
   ],
@@ -1599,7 +1609,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 1948,
+      "stars": 1949,
       "onList": true
     }
   ],
@@ -1660,7 +1670,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 2230,
+      "stars": 2231,
       "onList": true
     }
   ],
@@ -1709,7 +1719,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 26250,
+      "stars": 26252,
       "onList": true
     }
   ],
@@ -1741,7 +1751,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 2720,
+      "stars": 2721,
       "onList": true
     }
   ],
@@ -1802,7 +1812,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 6536,
+      "stars": 6537,
       "onList": true
     }
   ],
@@ -1816,6 +1826,11 @@
       "date": "2026-12-14",
       "stars": 12498,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 12553,
+      "onList": true
     }
   ],
   "jaegertracing/jaeger": [
@@ -1827,6 +1842,11 @@
     {
       "date": "2026-12-14",
       "stars": 23516,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 23537,
       "onList": true
     }
   ],
@@ -1875,7 +1895,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 4089,
+      "stars": 4102,
       "onList": true
     }
   ],
@@ -1912,7 +1932,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 67362,
+      "stars": 67389,
       "onList": true
     }
   ],
@@ -1945,6 +1965,11 @@
     {
       "date": "2026-12-18",
       "stars": 10182,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 10180,
       "onList": true
     }
   ],
@@ -2038,6 +2063,11 @@
       "date": "2026-12-14",
       "stars": 11201,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 11245,
+      "onList": true
     }
   ],
   "LawnchairLauncher/lawnchair": [
@@ -2063,7 +2093,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 14221,
+      "stars": 14224,
       "onList": true
     }
   ],
@@ -2117,7 +2147,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 6353,
+      "stars": 6354,
       "onList": true
     }
   ],
@@ -2166,7 +2196,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 15802,
+      "stars": 15806,
       "onList": true
     }
   ],
@@ -2244,6 +2274,11 @@
       "date": "2026-12-17",
       "stars": 41459,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 41495,
+      "onList": true
     }
   ],
   "StarRocks/starrocks": [
@@ -2313,7 +2348,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 15318,
+      "stars": 15320,
       "onList": true
     }
   ],
@@ -2379,7 +2414,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 3613,
+      "stars": 3616,
       "onList": true
     }
   ],
@@ -2428,7 +2463,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 24010,
+      "stars": 24020,
       "onList": true
     }
   ],
@@ -2472,7 +2507,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 1683,
+      "stars": 1684,
       "onList": true
     }
   ],
@@ -2545,7 +2580,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 51600,
+      "stars": 51603,
       "onList": true
     }
   ],
@@ -2604,7 +2639,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 42843,
+      "stars": 42855,
       "onList": true
     }
   ],
@@ -2653,7 +2688,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 22435,
+      "stars": 22609,
       "onList": true
     }
   ],
@@ -2690,7 +2725,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 13484,
+      "stars": 13520,
       "onList": true
     }
   ],
@@ -2727,7 +2762,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 8347,
+      "stars": 8442,
       "onList": true
     }
   ],
@@ -2764,7 +2799,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 20080,
+      "stars": 20257,
       "onList": true
     }
   ],
@@ -2801,7 +2836,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 24471,
+      "stars": 24503,
       "onList": true
     }
   ],
@@ -2838,7 +2873,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 65996,
+      "stars": 66126,
       "onList": true
     }
   ],
@@ -2875,7 +2910,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 194853,
+      "stars": 195578,
       "onList": true
     }
   ],
@@ -2912,7 +2947,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 23949,
+      "stars": 23970,
       "onList": true
     }
   ],
@@ -3008,7 +3043,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 84642,
+      "stars": 84672,
       "onList": true
     }
   ],
@@ -3045,7 +3080,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 33615,
+      "stars": 33617,
       "onList": true
     }
   ],
@@ -3077,7 +3112,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 142556,
+      "stars": 142677,
       "onList": true
     }
   ],
@@ -3114,7 +3149,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 25965,
+      "stars": 25979,
       "onList": true
     }
   ],
@@ -3151,7 +3186,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 11831,
+      "stars": 11862,
       "onList": true
     }
   ],
@@ -3318,7 +3353,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 6647,
+      "stars": 6790,
       "onList": true
     }
   ],
@@ -3355,7 +3390,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 24230,
+      "stars": 24241,
       "onList": true
     }
   ],
@@ -3510,7 +3545,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 47929,
+      "stars": 47973,
       "onList": true
     }
   ],
@@ -3547,7 +3582,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 144888,
+      "stars": 144930,
       "onList": true
     }
   ],
@@ -3633,7 +3668,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 4989,
+      "stars": 5001,
       "onList": true
     }
   ],
@@ -3709,7 +3744,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 26250,
+      "stars": 26322,
       "onList": true
     }
   ],
@@ -3856,7 +3891,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 324761,
+      "stars": 324879,
       "onList": true
     }
   ],
@@ -3893,7 +3928,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 67113,
+      "stars": 67153,
       "onList": true
     }
   ],
@@ -3952,7 +3987,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 136276,
+      "stars": 136341,
       "onList": true
     }
   ],
@@ -4038,7 +4073,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 7308,
+      "stars": 7313,
       "onList": true
     }
   ],
@@ -4075,7 +4110,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 5077,
+      "stars": 5095,
       "onList": true
     }
   ],
@@ -4120,6 +4155,11 @@
     {
       "date": "2026-12-17",
       "stars": 1286,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 1322,
       "onList": true
     }
   ],
@@ -4276,7 +4316,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 200357,
+      "stars": 200417,
       "onList": true
     }
   ],
@@ -4335,7 +4375,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 29619,
+      "stars": 29621,
       "onList": true
     }
   ],
@@ -4406,7 +4446,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 30223,
+      "stars": 30224,
       "onList": true
     }
   ],
@@ -4465,7 +4505,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 190664,
+      "stars": 190696,
       "onList": true
     }
   ],
@@ -4502,7 +4542,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 78609,
+      "stars": 78616,
       "onList": true
     }
   ],
@@ -4521,6 +4561,11 @@
       "date": "2026-12-15",
       "stars": 3539,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 3720,
+      "onList": true
     }
   ],
   "k3s-io/k3s": [
@@ -4532,6 +4577,11 @@
     {
       "date": "2026-12-14",
       "stars": 34772,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 34743,
       "onList": true
     }
   ],
@@ -4688,7 +4738,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 817,
+      "stars": 818,
       "onList": true
     }
   ],
@@ -4769,7 +4819,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 34508,
+      "stars": 34509,
       "onList": true
     }
   ],
@@ -4787,6 +4837,11 @@
     {
       "date": "2026-12-15",
       "stars": 26209,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 26222,
       "onList": true
     }
   ],
@@ -4850,7 +4905,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 561,
+      "stars": 562,
       "onList": true
     }
   ],
@@ -4951,7 +5006,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 92484,
+      "stars": 92491,
       "onList": true
     }
   ],
@@ -4988,7 +5043,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 4463,
+      "stars": 4484,
       "onList": true
     }
   ],
@@ -5042,7 +5097,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 9555,
+      "stars": 9557,
       "onList": true
     }
   ],
@@ -5172,7 +5227,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 13281,
+      "stars": 13286,
       "onList": true
     }
   ],
@@ -5248,7 +5303,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 39524,
+      "stars": 39582,
       "onList": true
     }
   ],
@@ -5285,7 +5340,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 18443,
+      "stars": 18464,
       "onList": true
     }
   ],
@@ -5322,7 +5377,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 47849,
+      "stars": 47905,
       "onList": true
     }
   ],
@@ -5359,7 +5414,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 85712,
+      "stars": 85782,
       "onList": true
     }
   ],
@@ -5396,7 +5451,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 74646,
+      "stars": 74701,
       "onList": true
     }
   ],
@@ -5472,7 +5527,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 105050,
+      "stars": 105302,
       "onList": true
     }
   ],
@@ -5509,7 +5564,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 17741,
+      "stars": 17804,
       "onList": true
     }
   ],
@@ -5546,7 +5601,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 209585,
+      "stars": 209685,
       "onList": true
     }
   ],
@@ -5583,7 +5638,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 77451,
+      "stars": 77475,
       "onList": true
     }
   ],
@@ -5620,7 +5675,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 340518,
+      "stars": 340664,
       "onList": true
     }
   ],
@@ -5657,7 +5712,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 11083,
+      "stars": 11088,
       "onList": true
     }
   ],
@@ -5694,7 +5749,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 8565,
+      "stars": 8608,
       "onList": true
     }
   ],
@@ -5743,7 +5798,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 72242,
+      "stars": 72272,
       "onList": true
     }
   ],
@@ -5780,7 +5835,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 165415,
+      "stars": 165511,
       "onList": true
     }
   ],
@@ -5817,7 +5872,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 23897,
+      "stars": 23910,
       "onList": true
     }
   ],
@@ -5854,7 +5909,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 39942,
+      "stars": 40007,
       "onList": true
     }
   ],
@@ -5916,6 +5971,11 @@
     {
       "date": "2026-12-18",
       "stars": 216387,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 216661,
       "onList": true
     }
   ],
@@ -5981,7 +6041,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 221760,
+      "stars": 221845,
       "onList": true
     }
   ],
@@ -5999,6 +6059,11 @@
     {
       "date": "2026-12-15",
       "stars": 22911,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 23097,
       "onList": true
     }
   ],
@@ -6035,7 +6100,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 102866,
+      "stars": 102885,
       "onList": true
     }
   ],
@@ -6072,7 +6137,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 44203,
+      "stars": 44244,
       "onList": true
     }
   ],
@@ -6143,7 +6208,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 19918,
+      "stars": 19922,
       "onList": true
     }
   ],
@@ -6180,7 +6245,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 28410,
+      "stars": 28422,
       "onList": true
     }
   ],
@@ -6212,7 +6277,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 16676,
+      "stars": 16679,
       "onList": true
     }
   ],
@@ -6271,7 +6336,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 121637,
+      "stars": 121669,
       "onList": true
     }
   ],
@@ -6345,7 +6410,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 34746,
+      "stars": 34756,
       "onList": true
     }
   ],
@@ -6382,7 +6447,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 28591,
+      "stars": 28653,
       "onList": true
     }
   ],
@@ -6428,6 +6493,11 @@
       "date": "2026-12-16",
       "stars": 42163,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 42269,
+      "onList": true
     }
   ],
   "anomalyco/hex": [
@@ -6463,7 +6533,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 11115,
+      "stars": 11144,
       "onList": true
     }
   ],
@@ -6517,7 +6587,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 35743,
+      "stars": 35750,
       "onList": true
     }
   ],
@@ -6608,7 +6678,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 47618,
+      "stars": 47623,
       "onList": true
     }
   ],
@@ -6667,7 +6737,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 127522,
+      "stars": 127566,
       "onList": true
     }
   ],
@@ -6704,7 +6774,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 60938,
+      "stars": 60968,
       "onList": true
     }
   ],
@@ -6741,7 +6811,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 41125,
+      "stars": 41149,
       "onList": true
     }
   ],
@@ -6778,7 +6848,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 6921,
+      "stars": 6938,
       "onList": true
     }
   ],
@@ -6815,7 +6885,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 5309,
+      "stars": 5351,
       "onList": true
     }
   ],
@@ -6962,7 +7032,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 12565,
+      "stars": 12567,
       "onList": true
     }
   ],
@@ -7031,7 +7101,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 18250,
+      "stars": 18252,
       "onList": true
     }
   ],
@@ -7068,7 +7138,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 38449,
+      "stars": 38453,
       "onList": true
     }
   ],
@@ -7105,7 +7175,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 5696,
+      "stars": 5704,
       "onList": true
     }
   ],
@@ -7142,7 +7212,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 4883,
+      "stars": 4884,
       "onList": true
     }
   ],
@@ -7260,7 +7330,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 2961,
+      "stars": 2963,
       "onList": true
     }
   ],
@@ -7283,6 +7353,11 @@
     {
       "date": "2026-12-16",
       "stars": 1219,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 1257,
       "onList": true
     }
   ],
@@ -7319,7 +7394,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 139791,
+      "stars": 139826,
       "onList": true
     }
   ],
@@ -7356,7 +7431,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 56241,
+      "stars": 56252,
       "onList": true
     }
   ],
@@ -7393,7 +7468,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 7267,
+      "stars": 7274,
       "onList": true
     }
   ],
@@ -7430,7 +7505,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 1991,
+      "stars": 1992,
       "onList": true
     }
   ],
@@ -7494,7 +7569,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 9066,
+      "stars": 9082,
       "onList": true
     }
   ],
@@ -7531,7 +7606,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 16707,
+      "stars": 16715,
       "onList": true
     }
   ],
@@ -7568,7 +7643,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 8970,
+      "stars": 8986,
       "onList": true
     }
   ],
@@ -7659,7 +7734,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 13899,
+      "stars": 13900,
       "onList": true
     }
   ],
@@ -7696,7 +7771,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 122454,
+      "stars": 122471,
       "onList": true
     }
   ],
@@ -7760,7 +7835,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 51138,
+      "stars": 51142,
       "onList": true
     }
   ],
@@ -7869,6 +7944,11 @@
       "date": "2026-12-16",
       "stars": 122242,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 123019,
+      "onList": true
     }
   ],
   "nexmoe/VidBee": [
@@ -7954,6 +8034,11 @@
     {
       "date": "2026-12-15",
       "stars": 121509,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 121948,
       "onList": true
     }
   ],
@@ -8066,7 +8151,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 21523,
+      "stars": 21570,
       "onList": true
     }
   ],
@@ -8101,12 +8186,22 @@
       "date": "2026-12-15",
       "stars": 50890,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 50966,
+      "onList": true
     }
   ],
   "HuskerMinion/techo5": [
     {
       "date": "2026-12-15",
       "stars": 1125,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 1257,
       "onList": true
     }
   ],
@@ -8180,7 +8275,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 5249,
+      "stars": 5269,
       "onList": true
     }
   ],
@@ -8207,7 +8302,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 19010,
+      "stars": 19015,
       "onList": true
     }
   ],
@@ -8234,7 +8329,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 12239,
+      "stars": 12241,
       "onList": true
     }
   ],
@@ -8261,7 +8356,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 776,
+      "stars": 785,
       "onList": true
     }
   ],
@@ -8285,7 +8380,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 13612,
+      "stars": 13613,
       "onList": true
     }
   ],
@@ -8397,7 +8492,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 45087,
+      "stars": 45102,
       "onList": true
     }
   ],
@@ -8424,7 +8519,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 4230,
+      "stars": 4247,
       "onList": true
     }
   ],
@@ -8492,7 +8587,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 3110,
+      "stars": 3155,
       "onList": true
     }
   ],
@@ -8526,7 +8621,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 5117,
+      "stars": 5154,
       "onList": true
     }
   ],
@@ -8579,7 +8674,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 40739,
+      "stars": 40741,
       "onList": true
     }
   ],
@@ -8592,6 +8687,11 @@
     {
       "date": "2026-12-16",
       "stars": 24284,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 24301,
       "onList": true
     }
   ],
@@ -8620,7 +8720,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 14377,
+      "stars": 14404,
       "onList": true
     }
   ],
@@ -8678,7 +8778,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 82222,
+      "stars": 82346,
       "onList": true
     }
   ],
@@ -8727,7 +8827,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 352207,
+      "stars": 352557,
       "onList": true
     }
   ],
@@ -8833,7 +8933,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 36946,
+      "stars": 36967,
       "onList": true
     }
   ],
@@ -8907,7 +9007,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 76133,
+      "stars": 76153,
       "onList": true
     }
   ],
@@ -8924,7 +9024,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 2892,
+      "stars": 2897,
       "onList": true
     }
   ],
@@ -8958,7 +9058,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 23470,
+      "stars": 23502,
       "onList": true
     }
   ],
@@ -9016,7 +9116,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 41094,
+      "stars": 41095,
       "onList": true
     }
   ],
@@ -9038,7 +9138,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 41141,
+      "stars": 41198,
       "onList": true
     }
   ],
@@ -9077,6 +9177,11 @@
     {
       "date": "2026-12-18",
       "stars": 36467,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 36548,
       "onList": true
     }
   ],
@@ -9162,7 +9267,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 81992,
+      "stars": 81999,
       "onList": true
     }
   ],
@@ -9274,7 +9379,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 8359,
+      "stars": 8360,
       "onList": true
     }
   ],
@@ -9292,6 +9397,11 @@
     {
       "date": "2026-12-18",
       "stars": 9038,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 9041,
       "onList": true
     }
   ],
@@ -9512,6 +9622,11 @@
       "date": "2026-12-16",
       "stars": 6923,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 6951,
+      "onList": true
     }
   ],
   "greensock/GSAP": [
@@ -9539,7 +9654,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 5721,
+      "stars": 5786,
       "onList": true
     }
   ],
@@ -9580,7 +9695,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 73705,
+      "stars": 73922,
       "onList": true
     }
   ],
@@ -9658,7 +9773,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 43931,
+      "stars": 43942,
       "onList": true
     }
   ],
@@ -9709,7 +9824,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 65888,
+      "stars": 65995,
       "onList": true
     }
   ],
@@ -9856,7 +9971,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 41422,
+      "stars": 41492,
       "onList": true
     }
   ],
@@ -9914,7 +10029,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 4804,
+      "stars": 4830,
       "onList": true
     }
   ],
@@ -9953,7 +10068,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 26785,
+      "stars": 26798,
       "onList": true
     }
   ],
@@ -10153,7 +10268,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 50270,
+      "stars": 50365,
       "onList": true
     }
   ],
@@ -10199,7 +10314,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 2466,
+      "stars": 2471,
       "onList": true
     }
   ],
@@ -10411,6 +10526,11 @@
       "date": "2026-12-17",
       "stars": 127142,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 127160,
+      "onList": true
     }
   ],
   "Zylann/godot_voxel": [
@@ -10479,7 +10599,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 1984,
+      "stars": 1985,
       "onList": true
     }
   ],
@@ -10513,7 +10633,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 6789,
+      "stars": 6791,
       "onList": true
     }
   ],
@@ -10608,7 +10728,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 6770,
+      "stars": 6777,
       "onList": true
     }
   ],
@@ -10647,7 +10767,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 10911,
+      "stars": 10942,
       "onList": true
     }
   ],
@@ -10669,7 +10789,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 66644,
+      "stars": 66660,
       "onList": true
     }
   ],
@@ -10691,7 +10811,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 74882,
+      "stars": 74890,
       "onList": true
     }
   ],
@@ -10713,7 +10833,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 66022,
+      "stars": 66027,
       "onList": true
     }
   ],
@@ -10735,7 +10855,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 47032,
+      "stars": 47042,
       "onList": true
     }
   ],
@@ -10753,6 +10873,11 @@
     {
       "date": "2026-12-18",
       "stars": 5996,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 6004,
       "onList": true
     }
   ],
@@ -10786,7 +10911,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 1294,
+      "stars": 1298,
       "onList": true
     }
   ],
@@ -10827,7 +10952,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 165768,
+      "stars": 165863,
       "onList": true
     }
   ],
@@ -10856,7 +10981,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 30346,
+      "stars": 30426,
       "onList": true
     }
   ],
@@ -10890,7 +11015,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 4211,
+      "stars": 4602,
       "onList": true
     }
   ],
@@ -11130,6 +11255,11 @@
       "date": "2026-12-18",
       "stars": 241,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 281,
+      "onList": true
     }
   ],
   "degenview/degenview": [
@@ -11141,6 +11271,11 @@
     {
       "date": "2026-12-18",
       "stars": 493,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 545,
       "onList": true
     }
   ],
@@ -11225,6 +11360,11 @@
     {
       "date": "2026-12-18",
       "stars": 36659,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 36679,
       "onList": true
     }
   ],
@@ -11344,6 +11484,11 @@
       "date": "2026-12-18",
       "stars": 6384,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 6396,
+      "onList": true
     }
   ],
   "open-metadata/OpenMetadata": [
@@ -11359,7 +11504,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 16114,
+      "stars": 16117,
       "onList": true
     }
   ],
@@ -11393,7 +11538,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 67560,
+      "stars": 67575,
       "onList": true
     }
   ],
@@ -11473,7 +11618,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 4086,
+      "stars": 4171,
       "onList": true
     }
   ],
@@ -11546,6 +11691,11 @@
     {
       "date": "2026-12-18",
       "stars": 2948,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 2971,
       "onList": true
     }
   ],
@@ -11661,7 +11811,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 5997,
+      "stars": 6009,
       "onList": true
     }
   ],
@@ -11678,7 +11828,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 14187,
+      "stars": 14191,
       "onList": true
     }
   ],
@@ -11774,6 +11924,11 @@
       "date": "2026-12-18",
       "stars": 50563,
       "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 50594,
+      "onList": true
     }
   ],
   "SysAdminDoc/HushGram": [
@@ -11802,6 +11957,11 @@
     {
       "date": "2026-12-18",
       "stars": 1309,
+      "onList": true
+    },
+    {
+      "date": "2026-12-19",
+      "stars": 1313,
       "onList": true
     }
   ],
@@ -11837,7 +11997,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 10648,
+      "stars": 10813,
       "onList": true
     }
   ],
@@ -11849,7 +12009,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 3867,
+      "stars": 3942,
       "onList": true
     }
   ],
@@ -11873,7 +12033,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 40265,
+      "stars": 40323,
       "onList": true
     }
   ],
@@ -11885,7 +12045,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 15322,
+      "stars": 15390,
       "onList": true
     }
   ],
@@ -11969,7 +12129,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 2769,
+      "stars": 2781,
       "onList": true
     }
   ],
@@ -12029,7 +12189,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 131073,
+      "stars": 131179,
       "onList": true
     }
   ],
@@ -12053,7 +12213,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 54861,
+      "stars": 54869,
       "onList": true
     }
   ],
@@ -12101,7 +12261,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 234291,
+      "stars": 234369,
       "onList": true
     }
   ],
@@ -12125,7 +12285,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 11433,
+      "stars": 11435,
       "onList": true
     }
   ],
@@ -12161,7 +12321,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 3105,
+      "stars": 3113,
       "onList": true
     }
   ],
@@ -12209,7 +12369,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 6361,
+      "stars": 6365,
       "onList": true
     }
   ],
@@ -12257,7 +12417,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 31912,
+      "stars": 31920,
       "onList": true
     }
   ],
@@ -12317,7 +12477,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 48835,
+      "stars": 48838,
       "onList": true
     }
   ],
@@ -12353,7 +12513,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 2511,
+      "stars": 2513,
       "onList": true
     }
   ],
@@ -12413,7 +12573,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 6007,
+      "stars": 6014,
       "onList": true
     }
   ],
@@ -12437,7 +12597,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 3876,
+      "stars": 3924,
       "onList": true
     }
   ],
@@ -12473,7 +12633,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 1789,
+      "stars": 1827,
       "onList": true
     }
   ],
@@ -12485,7 +12645,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 3063,
+      "stars": 3065,
       "onList": true
     }
   ],
@@ -12497,7 +12657,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 23139,
+      "stars": 23140,
       "onList": true
     }
   ],
@@ -12521,7 +12681,7 @@
     },
     {
       "date": "2026-12-19",
-      "stars": 33938,
+      "stars": 33941,
       "onList": true
     }
   ],
@@ -12529,6 +12689,370 @@
     {
       "date": "2026-12-18",
       "stars": 17047,
+      "onList": true
+    }
+  ],
+  "google/GNM": [
+    {
+      "date": "2026-12-19",
+      "stars": 2317,
+      "onList": true
+    }
+  ],
+  "sickn33/agentic-awesome-skills": [
+    {
+      "date": "2026-12-19",
+      "stars": 51805,
+      "onList": true
+    }
+  ],
+  "antirez/ds4": [
+    {
+      "date": "2026-12-19",
+      "stars": 24750,
+      "onList": true
+    }
+  ],
+  "seemoo-lab/openhaystack": [
+    {
+      "date": "2026-12-19",
+      "stars": 14727,
+      "onList": true
+    }
+  ],
+  "FlashML-org/FreeToken": [
+    {
+      "date": "2026-12-19",
+      "stars": 18078,
+      "onList": true
+    }
+  ],
+  "openbq-org/OpenBB": [
+    {
+      "date": "2026-12-19",
+      "stars": 76550,
+      "onList": true
+    }
+  ],
+  "CloakHQ/CloakBrowser": [
+    {
+      "date": "2026-12-19",
+      "stars": 36165,
+      "onList": true
+    }
+  ],
+  "rohitg00/ai-engineering-from-scratch": [
+    {
+      "date": "2026-12-19",
+      "stars": 83634,
+      "onList": true
+    }
+  ],
+  "pascalorg/editor": [
+    {
+      "date": "2026-12-19",
+      "stars": 26375,
+      "onList": true
+    }
+  ],
+  "CodebuffAI/freebuff": [
+    {
+      "date": "2026-12-19",
+      "stars": 14897,
+      "onList": true
+    }
+  ],
+  "westpoint-io/mimik": [
+    {
+      "date": "2026-12-19",
+      "stars": 2648,
+      "onList": true
+    }
+  ],
+  "hoppscotch/hoppscotch": [
+    {
+      "date": "2026-12-19",
+      "stars": 81148,
+      "onList": true
+    }
+  ],
+  "tobi/qmd": [
+    {
+      "date": "2026-12-19",
+      "stars": 32136,
+      "onList": true
+    }
+  ],
+  "AienTech/dossier": [
+    {
+      "date": "2026-12-19",
+      "stars": 6139,
+      "onList": true
+    }
+  ],
+  "RocketChat/Rocket.Chat": [
+    {
+      "date": "2026-12-19",
+      "stars": 46666,
+      "onList": true
+    }
+  ],
+  "CherryHQ/cherry-studio": [
+    {
+      "date": "2026-12-19",
+      "stars": 54557,
+      "onList": true
+    }
+  ],
+  "cynicalight/NeoRead": [
+    {
+      "date": "2026-12-19",
+      "stars": 1013,
+      "onList": true
+    }
+  ],
+  "nodejs/node": [
+    {
+      "date": "2026-12-19",
+      "stars": 122606,
+      "onList": true
+    }
+  ],
+  "Neet-Nestor/Telegram-Media-Downloader": [
+    {
+      "date": "2026-12-19",
+      "stars": 7113,
+      "onList": true
+    }
+  ],
+  "Javis603/token-monitor": [
+    {
+      "date": "2026-12-19",
+      "stars": 4717,
+      "onList": true
+    }
+  ],
+  "helloyanis/age-verification-bypass": [
+    {
+      "date": "2026-12-19",
+      "stars": 1769,
+      "onList": true
+    }
+  ],
+  "GyulyVGC/sniffnet": [
+    {
+      "date": "2026-12-19",
+      "stars": 44024,
+      "onList": true
+    }
+  ],
+  "betterleaks/betterleaks": [
+    {
+      "date": "2026-12-19",
+      "stars": 3561,
+      "onList": true
+    }
+  ],
+  "krishnassh/gophertube": [
+    {
+      "date": "2026-12-19",
+      "stars": 1004,
+      "onList": true
+    }
+  ],
+  "eugenioenko/ttt": [
+    {
+      "date": "2026-12-19",
+      "stars": 1397,
+      "onList": true
+    }
+  ],
+  "MHSanaei/3x-ui": [
+    {
+      "date": "2026-12-19",
+      "stars": 51865,
+      "onList": true
+    }
+  ],
+  "chu0119/Pojun": [
+    {
+      "date": "2026-12-19",
+      "stars": 910,
+      "onList": true
+    }
+  ],
+  "QuantumNous/new-api": [
+    {
+      "date": "2026-12-19",
+      "stars": 53762,
+      "onList": true
+    }
+  ],
+  "dagger/dagger": [
+    {
+      "date": "2026-12-19",
+      "stars": 16707,
+      "onList": true
+    }
+  ],
+  "woodpecker-ci/woodpecker": [
+    {
+      "date": "2026-12-19",
+      "stars": 8421,
+      "onList": true
+    }
+  ],
+  "black-ant/Ant-Browser": [
+    {
+      "date": "2026-12-19",
+      "stars": 2367,
+      "onList": true
+    }
+  ],
+  "iflytek/skillhub": [
+    {
+      "date": "2026-12-19",
+      "stars": 5582,
+      "onList": true
+    }
+  ],
+  "jeequan/jeepay": [
+    {
+      "date": "2026-12-19",
+      "stars": 6699,
+      "onList": true
+    }
+  ],
+  "tlaplus/tlaplus": [
+    {
+      "date": "2026-12-19",
+      "stars": 3454,
+      "onList": true
+    }
+  ],
+  "google/adk-java": [
+    {
+      "date": "2026-12-19",
+      "stars": 1813,
+      "onList": true
+    }
+  ],
+  "DependencyTrack/dependency-track": [
+    {
+      "date": "2026-12-19",
+      "stars": 4636,
+      "onList": true
+    }
+  ],
+  "cryptomator/cryptomator": [
+    {
+      "date": "2026-12-19",
+      "stars": 16728,
+      "onList": true
+    }
+  ],
+  "ClickHouse/clickhouse-java": [
+    {
+      "date": "2026-12-19",
+      "stars": 1638,
+      "onList": true
+    }
+  ],
+  "google-ai-edge/LiteRT": [
+    {
+      "date": "2026-12-19",
+      "stars": 3741,
+      "onList": true
+    }
+  ],
+  "Inginnng/EditHere": [
+    {
+      "date": "2026-12-19",
+      "stars": 2192,
+      "onList": true
+    }
+  ],
+  "opentoonz/opentoonz": [
+    {
+      "date": "2026-12-19",
+      "stars": 8538,
+      "onList": true
+    }
+  ],
+  "JakeATX/llamAmpere": [
+    {
+      "date": "2026-12-19",
+      "stars": 646,
+      "onList": true
+    }
+  ],
+  "tensorflow/tensorflow": [
+    {
+      "date": "2026-12-19",
+      "stars": 200257,
+      "onList": true
+    }
+  ],
+  "assimp/assimp": [
+    {
+      "date": "2026-12-19",
+      "stars": 13395,
+      "onList": true
+    }
+  ],
+  "ocornut/imgui": [
+    {
+      "date": "2026-12-19",
+      "stars": 77540,
+      "onList": true
+    }
+  ],
+  "electron/electron": [
+    {
+      "date": "2026-12-19",
+      "stars": 124410,
+      "onList": true
+    }
+  ],
+  "MrNeRF/LichtFeld-Studio": [
+    {
+      "date": "2026-12-19",
+      "stars": 4189,
+      "onList": true
+    }
+  ],
+  "audacity/audacity": [
+    {
+      "date": "2026-12-19",
+      "stars": 19377,
+      "onList": true
+    }
+  ],
+  "apple/foundationdb": [
+    {
+      "date": "2026-12-19",
+      "stars": 16943,
+      "onList": true
+    }
+  ],
+  "anomalyco/models.dev": [
+    {
+      "date": "2026-12-19",
+      "stars": 7989,
+      "onList": true
+    }
+  ],
+  "apache/camel": [
+    {
+      "date": "2026-12-19",
+      "stars": 6449,
+      "onList": true
+    }
+  ],
+  "biomejs/biome": [
+    {
+      "date": "2026-12-19",
+      "stars": 26408,
       "onList": true
     }
   ]

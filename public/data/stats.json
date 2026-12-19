@@ -114,10 +114,10 @@
     "lastDate": "2026-12-15"
   },
   "openai/plugins": {
-    "days": 4,
-    "streak": 4,
+    "days": 3,
+    "streak": 0,
     "bestRank": 1,
-    "lastDate": "2026-12-19"
+    "lastDate": "2026-12-18"
   },
   "danieldaeschle/rusty-teams": {
     "days": 2,
@@ -126,10 +126,10 @@
     "lastDate": "2026-12-17"
   },
   "shanraisshan/claude-code-best-practice": {
-    "days": 4,
-    "streak": 4,
+    "days": 3,
+    "streak": 0,
     "bestRank": 3,
-    "lastDate": "2026-12-19"
+    "lastDate": "2026-12-18"
   },
   "mattpocock/skills": {
     "days": 4,
@@ -156,16 +156,16 @@
     "lastDate": "2026-12-16"
   },
   "vllm-project/vllm-ascend": {
-    "days": 3,
-    "streak": 2,
+    "days": 2,
+    "streak": 0,
     "bestRank": 10,
-    "lastDate": "2026-12-19"
+    "lastDate": "2026-12-18"
   },
   "aquasecurity/trivy": {
-    "days": 4,
-    "streak": 4,
+    "days": 3,
+    "streak": 0,
     "bestRank": 8,
-    "lastDate": "2026-12-19"
+    "lastDate": "2026-12-18"
   },
   "gofiber/fiber": {
     "days": 2,
@@ -186,10 +186,10 @@
     "lastDate": "2026-12-19"
   },
   "obra/superpowers": {
-    "days": 3,
-    "streak": 3,
+    "days": 2,
+    "streak": 0,
     "bestRank": 8,
-    "lastDate": "2026-12-19"
+    "lastDate": "2026-12-18"
   },
   "Leonxlnx/cinetic": {
     "days": 2,
@@ -198,27 +198,75 @@
     "lastDate": "2026-12-19"
   },
   "php/php-src": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 4,
-    "lastDate": "2026-12-19"
+    "lastDate": "2026-12-18"
   },
   "unitycatalog/unitycatalog": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 9,
-    "lastDate": "2026-12-19"
+    "lastDate": "2026-12-18"
   },
   "fastrepl/anarlog": {
     "days": 2,
     "streak": 2,
-    "bestRank": 10,
+    "bestRank": 7,
     "lastDate": "2026-12-19"
   },
   "NVIDIA/physicsnemo": {
     "days": 2,
     "streak": 2,
-    "bestRank": 13,
+    "bestRank": 8,
+    "lastDate": "2026-12-19"
+  },
+  "google/GNM": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 1,
+    "lastDate": "2026-12-19"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 3,
+    "lastDate": "2026-12-19"
+  },
+  "HiveForensics-AI/knolo-core": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 4,
+    "lastDate": "2026-12-19"
+  },
+  "antirez/ds4": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 9,
+    "lastDate": "2026-12-19"
+  },
+  "0x4m4/hexstrike-ai": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 10,
+    "lastDate": "2026-12-19"
+  },
+  "seemoo-lab/openhaystack": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 11,
+    "lastDate": "2026-12-19"
+  },
+  "immich-app/immich": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 12,
+    "lastDate": "2026-12-19"
+  },
+  "HKUDS/Vibe-Trading": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 14,
     "lastDate": "2026-12-19"
   }
 }

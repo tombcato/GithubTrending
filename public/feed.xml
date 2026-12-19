@@ -13,26 +13,26 @@
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-19</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>1. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
+      <description>1. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
 2. Leonxlnx/cinetic — 由代码生成的电影级发布影片与动态设计，由您的编码代理执导。
-3. openai/plugins — OpenAI 插件
-4. php/php-src — PHP 解释器
-5. google-gemini/gemini-skills — 适用于 Gemini API、SDK 以及模型/代理交互的技能集
+3. sickn33/agentic-awesome-skills — 3,823+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini C…
+4. HiveForensics-AI/knolo-core — AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，…
+5. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
 6. commaai/openpilot — openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。
-7. shanraisshan/claude-code-best-practice — 从氛围编码到智能体工程——实践让 Claude 趋于完美
-8. obra/superpowers — 一个真正可用的智能体技能框架与软件开发方法论。
-9. unitycatalog/unitycatalog — 开放的多模态数据与 AI 目录
-10. fastrepl/anarlog — 一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的…</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 352,207 · +1,243 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
-<p><strong>#2</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 4,211 · +677 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
-<p><strong>#3</strong> · <a href="https://github.com/openai/plugins">openai/plugins</a> · JavaScript · ★ 12,073 · +1,136 今日<br/>OpenAI 插件</p>
-<p><strong>#4</strong> · <a href="https://github.com/php/php-src">php/php-src</a> · C · ★ 42,002 · +24 今日<br/>PHP 解释器</p>
-<p><strong>#5</strong> · <a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills</a> · Python · ★ 6,647 · +718 今日<br/>适用于 Gemini API、SDK 以及模型/代理交互的技能集</p>
-<p><strong>#6</strong> · <a href="https://github.com/commaai/openpilot">commaai/openpilot</a> · Python · ★ 65,888 · +719 今日<br/>openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。</p>
-<p><strong>#7</strong> · <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> · HTML · ★ 73,705 · +1,184 今日<br/>从氛围编码到智能体工程——实践让 Claude 趋于完美</p>
-<p><strong>#8</strong> · <a href="https://github.com/obra/superpowers">obra/superpowers</a> · Shell · ★ 340,518 · +712 今日<br/>一个真正可用的智能体技能框架与软件开发方法论。</p>
-<p><strong>#9</strong> · <a href="https://github.com/unitycatalog/unitycatalog">unitycatalog/unitycatalog</a> · Java · ★ 4,085 · +68 今日<br/>开放的多模态数据与 AI 目录</p>
-<p><strong>#10</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 10,648 · +24 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>]]></content:encoded>
+7. fastrepl/anarlog — 一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的…
+8. NVIDIA/physicsnemo — PhysicsNeMo 是一个用于研究、实现、训练和部署前沿物理人工智能（Physics-AI）模型的开源框架。
+9. antirez/ds4 — DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎
+10. 0x4m4/hexstrike-ai — HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、…</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 2,317 · +329 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
+<p><strong>#2</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 4,602 · +1,319 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
+<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 51,805 · +83 今日<br/>3,823+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#4</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 281 · +12 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
+<p><strong>#5</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 352,557 · +1,170 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#6</strong> · <a href="https://github.com/commaai/openpilot">commaai/openpilot</a> · Python · ★ 65,995 · +383 今日<br/>openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。</p>
+<p><strong>#7</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 10,813 · +598 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>
+<p><strong>#8</strong> · <a href="https://github.com/NVIDIA/physicsnemo">NVIDIA/physicsnemo</a> · Python · ★ 3,942 · +305 今日<br/>PhysicsNeMo 是一个用于研究、实现、训练和部署前沿物理人工智能（Physics-AI）模型的开源框架。</p>
+<p><strong>#9</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 24,750 · +75 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
+<p><strong>#10</strong> · <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> · Python · ★ 15,390 · +654 今日<br/>HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，实现自动化渗透测试、漏洞发现、赏金漏洞自动化及安全研究。它无缝连接了 LLM 与现实世界中的攻击性安全能力。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-18 · GitHub Trending 中文榜</title>
