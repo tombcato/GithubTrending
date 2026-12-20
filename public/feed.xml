@@ -23,16 +23,16 @@
 8. google-research/harness2
 9. SnailSploit/Claude-Red — claude-red 是一个为 Claude 技能系统精心打造的攻击性安全技能库。每个技能都是一个结构化的 SKILL.…
 10. fastrepl/anarlog — 一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的…</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 3,820 · +1,241 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
-<p><strong>#2</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 679 · +326 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
-<p><strong>#3</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 6,408 · +1,368 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
-<p><strong>#4</strong> · <a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui-protocol/ag-ui</a> · TypeScript · ★ 23,216 · +91 今日<br/>AG-UI：智能体-用户交互协议。将智能体引入前端应用。</p>
-<p><strong>#5</strong> · <a href="https://github.com/1jehuang/jcode">1jehuang/jcode</a> · Rust · ★ 22,939 · +180 今日<br/>用 Rust 编写的高性能编码智能体框架，专为复杂的多智能体开发工作流而设计</p>
-<p><strong>#6</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 24,987 · +202 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
-<p><strong>#7</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,575 · +613 今日<br/>3,823+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
-<p><strong>#8</strong> · <a href="https://github.com/google-research/harness2">google-research/harness2</a> · Python · ★ 30,702 · +357 今日</p>
-<p><strong>#9</strong> · <a href="https://github.com/SnailSploit/Claude-Red">SnailSploit/Claude-Red</a> · Python · ★ 12,812 · +191 今日<br/>claude-red 是一个为 Claude 技能系统精心打造的攻击性安全技能库。每个技能都是一个结构化的 SKILL.md 文件，可为 Claude 提供针对特定攻击面的专家级方法论——从 SQL 注入到 Shellcode、从 EDR 规避到漏洞开发。</p>
-<p><strong>#10</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 11,496 · +532 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 4,051 · +1,241 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
+<p><strong>#2</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 749 · +326 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
+<p><strong>#3</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 6,687 · +1,368 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
+<p><strong>#4</strong> · <a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui-protocol/ag-ui</a> · TypeScript · ★ 23,288 · +91 今日<br/>AG-UI：智能体-用户交互协议。将智能体引入前端应用。</p>
+<p><strong>#5</strong> · <a href="https://github.com/1jehuang/jcode">1jehuang/jcode</a> · Rust · ★ 23,008 · +180 今日<br/>用 Rust 编写的高性能编码智能体框架，专为复杂的多智能体开发工作流而设计</p>
+<p><strong>#6</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 25,022 · +202 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
+<p><strong>#7</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,698 · +613 今日<br/>3,823+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#8</strong> · <a href="https://github.com/google-research/harness2">google-research/harness2</a> · Python · ★ 30,819 · +357 今日</p>
+<p><strong>#9</strong> · <a href="https://github.com/SnailSploit/Claude-Red">SnailSploit/Claude-Red</a> · Python · ★ 12,893 · +191 今日<br/>claude-red 是一个为 Claude 技能系统精心打造的攻击性安全技能库。每个技能都是一个结构化的 SKILL.md 文件，可为 Claude 提供针对特定攻击面的专家级方法论——从 SQL 注入到 Shellcode、从 EDR 规避到漏洞开发。</p>
+<p><strong>#10</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 11,666 · +532 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-19 · GitHub Trending 中文榜</title>
