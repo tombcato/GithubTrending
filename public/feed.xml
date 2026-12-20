@@ -23,16 +23,16 @@
 8. NVIDIA/physicsnemo — PhysicsNeMo 是一个用于研究、实现、训练和部署前沿物理人工智能（Physics-AI）模型的开源框架。
 9. antirez/ds4 — DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎
 10. 0x4m4/hexstrike-ai — HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、…</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 3,123 · +351 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
-<p><strong>#2</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 5,517 · +1,319 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
-<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,248 · +91 今日<br/>3,823+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
-<p><strong>#4</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 512 · +21 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
-<p><strong>#5</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 353,182 · +1,170 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
-<p><strong>#6</strong> · <a href="https://github.com/commaai/openpilot">commaai/openpilot</a> · Python · ★ 66,251 · +382 今日<br/>openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。</p>
-<p><strong>#7</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 11,176 · +595 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>
-<p><strong>#8</strong> · <a href="https://github.com/NVIDIA/physicsnemo">NVIDIA/physicsnemo</a> · Python · ★ 4,163 · +304 今日<br/>PhysicsNeMo 是一个用于研究、实现、训练和部署前沿物理人工智能（Physics-AI）模型的开源框架。</p>
-<p><strong>#9</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 24,892 · +77 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
-<p><strong>#10</strong> · <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> · Python · ★ 15,829 · +299 今日<br/>HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，实现自动化渗透测试、漏洞发现、赏金漏洞自动化及安全研究。它无缝连接了 LLM 与现实世界中的攻击性安全能力。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 3,537 · +1,241 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
+<p><strong>#2</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 5,982 · +1,368 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
+<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,419 · +613 今日<br/>3,823+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#4</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 597 · +326 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
+<p><strong>#5</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 353,448 · +937 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#6</strong> · <a href="https://github.com/commaai/openpilot">commaai/openpilot</a> · Python · ★ 66,331 · +340 今日<br/>openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。</p>
+<p><strong>#7</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 11,342 · +532 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>
+<p><strong>#8</strong> · <a href="https://github.com/NVIDIA/physicsnemo">NVIDIA/physicsnemo</a> · Python · ★ 4,264 · +326 今日<br/>PhysicsNeMo 是一个用于研究、实现、训练和部署前沿物理人工智能（Physics-AI）模型的开源框架。</p>
+<p><strong>#9</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 24,947 · +202 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
+<p><strong>#10</strong> · <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> · Python · ★ 16,019 · +632 今日<br/>HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，实现自动化渗透测试、漏洞发现、赏金漏洞自动化及安全研究。它无缝连接了 LLM 与现实世界中的攻击性安全能力。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-19 · GitHub Trending 中文榜</title>
