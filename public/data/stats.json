@@ -212,7 +212,7 @@
   "fastrepl/anarlog": {
     "days": 4,
     "streak": 4,
-    "bestRank": 7,
+    "bestRank": 6,
     "lastDate": "2026-12-21"
   },
   "NVIDIA/physicsnemo": {
@@ -230,7 +230,7 @@
   "sickn33/agentic-awesome-skills": {
     "days": 3,
     "streak": 3,
-    "bestRank": 3,
+    "bestRank": 1,
     "lastDate": "2026-12-21"
   },
   "HiveForensics-AI/knolo-core": {
@@ -240,10 +240,10 @@
     "lastDate": "2026-12-21"
   },
   "antirez/ds4": {
-    "days": 3,
-    "streak": 3,
+    "days": 2,
+    "streak": 0,
     "bestRank": 6,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-20"
   },
   "0x4m4/hexstrike-ai": {
     "days": 1,
@@ -258,22 +258,22 @@
     "lastDate": "2026-12-19"
   },
   "immich-app/immich": {
-    "days": 3,
-    "streak": 3,
+    "days": 2,
+    "streak": 0,
     "bestRank": 11,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-20"
   },
   "HKUDS/Vibe-Trading": {
-    "days": 1,
-    "streak": 0,
-    "bestRank": 14,
-    "lastDate": "2026-12-19"
+    "days": 2,
+    "streak": 1,
+    "bestRank": 7,
+    "lastDate": "2026-12-21"
   },
   "ag-ui-protocol/ag-ui": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 4,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-20"
   },
   "1jehuang/jcode": {
     "days": 2,
@@ -282,27 +282,69 @@
     "lastDate": "2026-12-21"
   },
   "google-research/harness2": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 8,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-20"
   },
   "SnailSploit/Claude-Red": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 9,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-20"
   },
   "openhackai/OpenHack": {
     "days": 2,
     "streak": 2,
-    "bestRank": 12,
+    "bestRank": 4,
     "lastDate": "2026-12-21"
   },
   "debpalash/VoiceStudio": {
     "days": 2,
     "streak": 2,
-    "bestRank": 13,
+    "bestRank": 5,
+    "lastDate": "2026-12-21"
+  },
+  "NVIDIA/garak": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 8,
+    "lastDate": "2026-12-21"
+  },
+  "scenario-labs/skills": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 9,
+    "lastDate": "2026-12-21"
+  },
+  "affaan-m/ECC": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 10,
+    "lastDate": "2026-12-21"
+  },
+  "HuskerMinion/techo5": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 12,
+    "lastDate": "2026-12-21"
+  },
+  "deepseek-ai/3FS": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 14,
+    "lastDate": "2026-12-21"
+  },
+  "ZhuLinsen/daily_stock_analysis": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 15,
+    "lastDate": "2026-12-21"
+  },
+  "MengTo/Skills": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 16,
     "lastDate": "2026-12-21"
   }
 }
