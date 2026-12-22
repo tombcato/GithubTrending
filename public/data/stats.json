@@ -192,10 +192,10 @@
     "lastDate": "2026-12-18"
   },
   "Leonxlnx/cinetic": {
-    "days": 5,
-    "streak": 5,
+    "days": 6,
+    "streak": 6,
     "bestRank": 1,
-    "lastDate": "2026-12-22"
+    "lastDate": "2026-12-23"
   },
   "php/php-src": {
     "days": 1,
@@ -210,10 +210,10 @@
     "lastDate": "2026-12-18"
   },
   "fastrepl/anarlog": {
-    "days": 5,
-    "streak": 5,
+    "days": 6,
+    "streak": 6,
     "bestRank": 5,
-    "lastDate": "2026-12-22"
+    "lastDate": "2026-12-23"
   },
   "NVIDIA/physicsnemo": {
     "days": 2,
@@ -222,20 +222,20 @@
     "lastDate": "2026-12-19"
   },
   "google/GNM": {
-    "days": 4,
-    "streak": 4,
+    "days": 5,
+    "streak": 5,
     "bestRank": 1,
-    "lastDate": "2026-12-22"
+    "lastDate": "2026-12-23"
   },
   "sickn33/agentic-awesome-skills": {
-    "days": 3,
-    "streak": 1,
+    "days": 4,
+    "streak": 2,
     "bestRank": 1,
-    "lastDate": "2026-12-22"
+    "lastDate": "2026-12-23"
   },
   "HiveForensics-AI/knolo-core": {
     "days": 4,
-    "streak": 4,
+    "streak": 0,
     "bestRank": 2,
     "lastDate": "2026-12-22"
   },
@@ -264,10 +264,10 @@
     "lastDate": "2026-12-20"
   },
   "HKUDS/Vibe-Trading": {
-    "days": 3,
-    "streak": 2,
+    "days": 4,
+    "streak": 3,
     "bestRank": 6,
-    "lastDate": "2026-12-22"
+    "lastDate": "2026-12-23"
   },
   "ag-ui-protocol/ag-ui": {
     "days": 1,
@@ -276,16 +276,16 @@
     "lastDate": "2026-12-20"
   },
   "1jehuang/jcode": {
-    "days": 3,
-    "streak": 3,
+    "days": 4,
+    "streak": 4,
     "bestRank": 5,
-    "lastDate": "2026-12-22"
+    "lastDate": "2026-12-23"
   },
   "google-research/harness2": {
-    "days": 1,
-    "streak": 0,
+    "days": 2,
+    "streak": 1,
     "bestRank": 8,
-    "lastDate": "2026-12-20"
+    "lastDate": "2026-12-23"
   },
   "SnailSploit/Claude-Red": {
     "days": 1,
@@ -294,63 +294,123 @@
     "lastDate": "2026-12-20"
   },
   "openhackai/OpenHack": {
-    "days": 3,
-    "streak": 3,
+    "days": 4,
+    "streak": 4,
     "bestRank": 3,
-    "lastDate": "2026-12-22"
+    "lastDate": "2026-12-23"
   },
   "debpalash/VoiceStudio": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 4,
     "lastDate": "2026-12-22"
   },
   "NVIDIA/garak": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 7,
-    "lastDate": "2026-12-22"
+    "lastDate": "2026-12-23"
   },
   "scenario-labs/skills": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 8,
     "lastDate": "2026-12-22"
   },
   "affaan-m/ECC": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 9,
     "lastDate": "2026-12-22"
   },
   "HuskerMinion/techo5": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 11,
     "lastDate": "2026-12-22"
   },
   "deepseek-ai/3FS": {
-    "days": 2,
-    "streak": 2,
-    "bestRank": 13,
-    "lastDate": "2026-12-22"
+    "days": 3,
+    "streak": 3,
+    "bestRank": 3,
+    "lastDate": "2026-12-23"
   },
   "ZhuLinsen/daily_stock_analysis": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 14,
     "lastDate": "2026-12-22"
   },
   "MengTo/Skills": {
-    "days": 2,
-    "streak": 2,
-    "bestRank": 15,
-    "lastDate": "2026-12-22"
+    "days": 3,
+    "streak": 3,
+    "bestRank": 12,
+    "lastDate": "2026-12-23"
   },
   "anomalyco/rune": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 14,
     "lastDate": "2026-12-22"
+  },
+  "NVIDIA/NOCA": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 1,
+    "lastDate": "2026-12-23"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 4,
+    "lastDate": "2026-12-23"
+  },
+  "google/skills": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 5,
+    "lastDate": "2026-12-23"
+  },
+  "alibaba/open-code-review": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 10,
+    "lastDate": "2026-12-23"
+  },
+  "twbs/bootstrap": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 14,
+    "lastDate": "2026-12-23"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 15,
+    "lastDate": "2026-12-23"
+  },
+  "earendil-works/pi": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 17,
+    "lastDate": "2026-12-23"
+  },
+  "Jakubantalik/transitions.dev": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 18,
+    "lastDate": "2026-12-23"
+  },
+  "vitejs/vite": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 19,
+    "lastDate": "2026-12-23"
+  },
+  "hacksider/Deep-Live-Cam": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 21,
+    "lastDate": "2026-12-23"
   }
 }

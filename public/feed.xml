@@ -6,8 +6,34 @@
     <description>每日 GitHub Trending 榜单，附机器翻译的中文简介</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-23 · GitHub Trending 中文榜</title>
+      <link>https://tombcato.github.io/GithubTrending/</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-23</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. NVIDIA/NOCA — NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命…
+2. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
+3. deepseek-ai/3FS — 一款高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。
+4. kalil0321/reverse-api-engineer — 将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenC…
+5. google/skills — 适用于 Google 产品与技术的智能体技能
+6. sickn33/agentic-awesome-skills — 3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
+7. HKUDS/Vibe-Trading — Vibe-Trading：您的个人交易代理
+8. NVIDIA/garak — LLM 漏洞扫描仪
+9. google-research/harness2
+10. alibaba/open-code-review — 安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，…</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 7,892 · +2,494 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
+<p><strong>#2</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 7,971 · +2,300 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
+<p><strong>#3</strong> · <a href="https://github.com/deepseek-ai/3FS">deepseek-ai/3FS</a> · C++ · ★ 12,007 · +568 今日<br/>一款高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。</p>
+<p><strong>#4</strong> · <a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> · Python · ★ 7,305 · +457 今日<br/>将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。</p>
+<p><strong>#5</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 26,604 · +109 今日<br/>适用于 Google 产品与技术的智能体技能</p>
+<p><strong>#6</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 54,118 · +826 今日<br/>3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#7</strong> · <a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a> · Python · ★ 42,239 · +829 今日<br/>Vibe-Trading：您的个人交易代理</p>
+<p><strong>#8</strong> · <a href="https://github.com/NVIDIA/garak">NVIDIA/garak</a> · Python · ★ 12,366 · +1,024 今日<br/>LLM 漏洞扫描仪</p>
+<p><strong>#9</strong> · <a href="https://github.com/google-research/harness2">google-research/harness2</a> · Python · ★ 32,123 · +516 今日</p>
+<p><strong>#10</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 59,880 · +55 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-22 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
