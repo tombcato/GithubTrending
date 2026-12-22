@@ -23,16 +23,16 @@
 8. NVIDIA/garak — LLM 漏洞扫描仪
 9. scenario-labs/skills — 从任意 AI 智能体获取可直接投入生产的高质量图像、视频、音频和 3D 内容：具备选择合适模型、在投入前进行成本估算等技…
 10. affaan-m/ECC — 智能体效能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全…</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,687 · +753 今日<br/>3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
-<p><strong>#2</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 9,367 · +1,926 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
-<p><strong>#3</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 7,205 · +1,839 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
-<p><strong>#4</strong> · <a href="https://github.com/openhackai/OpenHack">openhackai/OpenHack</a> · TypeScript · ★ 4,350 · +1,134 今日<br/>排名第一的开源渗透测试框架</p>
-<p><strong>#5</strong> · <a href="https://github.com/debpalash/VoiceStudio">debpalash/VoiceStudio</a> · Python · ★ 133,550 · +1,640 今日<br/>VoiceStudio 是 ElevenLabs 的开源、全本地化替代方案——支持语音克隆、语音设计、视频配音、听写、转录以及 646 种语言的有声书创作。</p>
-<p><strong>#6</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 12,759 · +793 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>
-<p><strong>#7</strong> · <a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a> · Python · ★ 41,908 · +311 今日<br/>Vibe-Trading：您的个人交易代理</p>
-<p><strong>#8</strong> · <a href="https://github.com/NVIDIA/garak">NVIDIA/garak</a> · Python · ★ 12,088 · +678 今日<br/>LLM 漏洞扫描仪</p>
-<p><strong>#9</strong> · <a href="https://github.com/scenario-labs/skills">scenario-labs/skills</a> · Python · ★ 5,838 · +115 今日<br/>从任意 AI 智能体获取可直接投入生产的高质量图像、视频、音频和 3D 内容：具备选择合适模型、在投入前进行成本估算等技能的智能体，通过 Scenario MCP 保持角色与品牌的一致性，更有专家团队负责 Blender、Maya、ZBrush、Unreal 和 Unity 等工具。</p>
-<p><strong>#10</strong> · <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> · JavaScript · ★ 326,429 · +616 今日<br/>智能体效能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及以研究为先的开发支持。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#2</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 9,559 · +1,926 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
+<p><strong>#3</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 7,395 · +1,839 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
+<p><strong>#4</strong> · <a href="https://github.com/openhackai/OpenHack">openhackai/OpenHack</a> · TypeScript · ★ 4,438 · +1,134 今日<br/>排名第一的开源渗透测试框架</p>
+<p><strong>#5</strong> · <a href="https://github.com/debpalash/VoiceStudio">debpalash/VoiceStudio</a> · Python · ★ 133,690 · +1,640 今日<br/>VoiceStudio 是 ElevenLabs 的开源、全本地化替代方案——支持语音克隆、语音设计、视频配音、听写、转录以及 646 种语言的有声书创作。</p>
+<p><strong>#6</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 12,816 · +793 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>
+<p><strong>#7</strong> · <a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a> · Python · ★ 41,977 · +311 今日<br/>Vibe-Trading：您的个人交易代理</p>
+<p><strong>#8</strong> · <a href="https://github.com/NVIDIA/garak">NVIDIA/garak</a> · Python · ★ 12,150 · +678 今日<br/>LLM 漏洞扫描仪</p>
+<p><strong>#9</strong> · <a href="https://github.com/scenario-labs/skills">scenario-labs/skills</a> · Python · ★ 5,886 · +115 今日<br/>从任意 AI 智能体获取可直接投入生产的高质量图像、视频、音频和 3D 内容：具备选择合适模型、在投入前进行成本估算等技能的智能体，通过 Scenario MCP 保持角色与品牌的一致性，更有专家团队负责 Blender、Maya、ZBrush、Unreal 和 Unity 等工具。</p>
+<p><strong>#10</strong> · <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> · JavaScript · ★ 326,489 · +616 今日<br/>智能体效能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及以研究为先的开发支持。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-21 · GitHub Trending 中文榜</title>
