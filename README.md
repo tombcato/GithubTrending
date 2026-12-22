@@ -71,7 +71,7 @@ public/data/
 
 1. Settings → Pages → Source 选择 **GitHub Actions**
 2. 可选：在 Settings → Secrets 配置 `TRANSLATE_BASE_URL`、`TRANSLATE_API_KEY`、`TRANSLATE_MODEL` 覆盖默认翻译服务
-3. 每 3 小时自动采集、提交数据、构建并部署；也可在 Actions 页面手动触发
+3. 每 3 小时自动采集、提交数据、构建并部署；推送代码到 `main` 也会自动部署；也可在 Actions 页面手动触发
 
 ## 数据来源与声明
 

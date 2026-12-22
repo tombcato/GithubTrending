@@ -31,7 +31,7 @@
 **一个公开 GitHub 仓库 = 代码 + 数据 + 历史归档，三合一。**
 
 - **前端**：纯静态 SPA，托管在 GitHub Pages（`*.github.io`，零成本、无需续费）。
-- **采集**：GitHub Actions 定时任务（`schedule: cron` 每 3 小时），抓取 trending → 翻译 → 写 JSON → 提交回仓库 → 自动重新构建并部署。
+- **采集**：GitHub Actions 定时任务（`schedule: cron` 每 3 小时）+ 推送代码到 `main` 时自动触发，抓取 trending → 翻译 → 写 JSON → 提交回仓库 → 自动重新构建并部署。
 - **存储**：`public/data/` 目录下的 JSON 文件，直接提交进 git。**git 历史天然就是「历史归档」**，每个 fork 的人都带全量数据。
 - **翻译**：Index-Translate 免费 API，结果随数据一起写进 git，API 将来消失历史翻译仍在。
 
