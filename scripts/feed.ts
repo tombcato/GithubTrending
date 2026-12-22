@@ -45,9 +45,9 @@ function escapeXml(s: string): string {
     .replace(/'/g, "&apos;");
 }
 
-// 固定用当天 00:00 UTC，保证同一天重复生成的时间戳一致（幂等）
+// 固定用北京时间当天 00:00，保证同一天重复生成的时间戳一致（幂等）
 function rfc822(date: string): string {
-  return new Date(`${date}T00:00:00Z`).toUTCString();
+  return new Date(`${date}T00:00:00+08:00`).toUTCString();
 }
 
 function renderItemBody(date: string, items: SnapshotItem[], repos: Record<string, RepoMeta>): string {

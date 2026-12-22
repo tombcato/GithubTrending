@@ -6,13 +6,13 @@
     <description>每日 GitHub Trending 榜单，附机器翻译的中文简介</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>2026-12-22 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. sickn33/agentic-awesome-skills — 3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
 2. Leonxlnx/cinetic — 由代码生成的电影级发布影片与动态设计，由您的编码代理执导。
 3. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
@@ -38,7 +38,7 @@
       <title>2026-12-21 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. Leonxlnx/cinetic — 由代码生成的电影级发布影片与动态设计，由您的编码代理执导。
 2. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
 3. openhackai/OpenHack — 排名第一的开源渗透测试框架
@@ -64,7 +64,7 @@
       <title>2026-12-20 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
 2. HiveForensics-AI/knolo-core — AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，…
 3. Leonxlnx/cinetic — 由代码生成的电影级发布影片与动态设计，由您的编码代理执导。
@@ -90,7 +90,7 @@
       <title>2026-12-19 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
 2. Leonxlnx/cinetic — 由代码生成的电影级发布影片与动态设计，由您的编码代理执导。
 3. sickn33/agentic-awesome-skills — 3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
@@ -116,7 +116,7 @@
       <title>2026-12-18 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
 2. Leonxlnx/cinetic — 由代码生成的电影级发布影片与动态设计，由您的编码代理执导。
 3. openai/plugins — OpenAI 插件
@@ -142,7 +142,7 @@
       <title>2026-12-17 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. openai/plugins — OpenAI 插件
 2. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
 3. shanraisshan/claude-code-best-practice — 从氛围编码到智能体工程——实践让 Claude 趋于完美
@@ -168,7 +168,7 @@
       <title>2026-12-16 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. openai/plugins — OpenAI 插件
 2. danieldaeschle/rusty-teams — 一款快速、原生的 Microsoft Teams 聊天客户端。
 3. heygen-com/hyperframes — 开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用编辑素材…
@@ -194,7 +194,7 @@
       <title>2026-12-15 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. heygen-com/hyperframes — 开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用编辑素材…
 2. mksglu/context-mode — 一款免费的本机插件，可将工具输出从编码智能体的上下文窗口中隔离。支持沙箱与 SQLite FTS5 搜索，减少 99% …
 3. abhinavxd/libredesk — 开源、可自托管的单二进制文件客户支持工作台。Intercom、Zendesk、Chatwoot 的轻量级替代方案。
@@ -220,7 +220,7 @@
       <title>2026-12-14 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. mksglu/context-mode — 一款免费的本机插件，可将工具输出从编码智能体的上下文窗口中隔离。支持沙箱与 SQLite FTS5 搜索，减少 99% …
 2. DietrichGebert/ponytail — 让您的 AI 智能体像团队中最懒的资深开发者那样思考。最好的代码，是您从未写过的代码。
 3. cloudflare/security-audit-skill — 专为多阶段安全审计设计的编码智能体技能，可提供经独立验证、机器可读的审计结果。
@@ -246,7 +246,7 @@
       <title>2026-12-13 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. mksglu/context-mode — 一款免费的本机插件，可将工具输出从编码智能体的上下文窗口中隔离。支持沙箱与 SQLite FTS5 搜索，减少 99% …
 2. DietrichGebert/ponytail — 让您的 AI 智能体像团队中最懒的资深开发者那样思考。最好的代码，是您从未写过的代码。
 3. cloudflare/security-audit-skill — 专为多阶段安全审计设计的编码智能体技能，可提供经独立验证、机器可读的审计结果。

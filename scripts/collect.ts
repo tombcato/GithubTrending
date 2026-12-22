@@ -171,7 +171,8 @@ function computeStats(): Record<string, RepoStat> {
 
 async function main(): Promise<void> {
   const now = new Date();
-  const today = now.toISOString().slice(0, 10);
+  // 快照日期按北京时间（UTC+8）计算，避免国内用户在凌晨看到「昨天」
+  const today = new Date(now.getTime() + 8 * 60 * 60 * 1000).toISOString().slice(0, 10);
   const capturedAt = now.toISOString();
 
   const reposPath = join(DATA_DIR, "repos.json");
