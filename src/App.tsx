@@ -16,9 +16,9 @@ import LanguageFilter from "./components/LanguageFilter";
 const REPO_URL = "https://github.com/tombcato/GithubTrending";
 
 const PERIODS: { key: Period; label: string }[] = [
-  { key: "daily", label: "今日" },
-  { key: "weekly", label: "本周" },
-  { key: "monthly", label: "本月" },
+  { key: "daily", label: "日榜" },
+  { key: "weekly", label: "周榜" },
+  { key: "monthly", label: "月榜" },
 ];
 
 type SortKey = "default" | "total" | "period";
@@ -28,13 +28,6 @@ const SORTS: { key: SortKey; label: string }[] = [
   { key: "total", label: "总 Star" },
   { key: "period", label: "新增 Star" },
 ];
-
-// 各周期「新增星数」的展示文案
-const STAR_LABEL: Record<Period, string> = {
-  daily: "今日",
-  weekly: "本周",
-  monthly: "本月",
-};
 
 type Theme = "light" | "dark";
 
@@ -51,6 +44,7 @@ export default function App() {
   const [stars, setStars] = useState<Record<string, StarReading[]>>({});
   const [stats, setStats] = useState<Record<string, RepoStat>>({});
   const [dates, setDates] = useState<string[]>([]);
+  const [latest, setLatest] = useState("");
   const [date, setDate] = useState("");
   const [snapshot, setSnapshot] = useState<Snapshot | null>(null);
   const [capturedAt, setCapturedAt] = useState("");
@@ -78,6 +72,7 @@ export default function App() {
           fetchJSON<Record<string, RepoStat>>("./data/stats.json").catch(() => ({})),
         ]);
         setDates(index.dates);
+        setLatest(index.latest);
         setDate(index.latest);
         setRepos(meta);
         setStars(starData);
@@ -149,7 +144,7 @@ export default function App() {
                 >
                   {[...dates].reverse().map((d) => (
                     <option key={d} value={d}>
-                      {d}
+                      {d === latest ? `${d}（最新）` : d}
                     </option>
                   ))}
                 </select>
@@ -229,6 +224,22 @@ export default function App() {
 
         {error && <div className="mb-4 text-red-500 dark:text-red-400">{error}</div>}
 
+        {latest && date && date !== latest && (
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-200">
+            <span>正在查看 {date} 的历史快照</span>
+            <button
+              type="button"
+              onClick={() => {
+                setDate(latest);
+                setLanguage("all");
+              }}
+              className="rounded-md border border-amber-300 bg-white px-2 py-0.5 text-xs font-medium text-amber-800 hover:bg-amber-100 dark:border-amber-500/40 dark:bg-transparent dark:text-amber-200 dark:hover:bg-amber-500/20"
+            >
+              回到最新
+            </button>
+          </div>
+        )}
+
         <div className="mb-2 flex flex-wrap gap-2">
           {PERIODS.map((p) => (
             <button
@@ -270,7 +281,6 @@ export default function App() {
                 meta={repos[item.repo]}
                 stat={stats[item.repo]}
                 readings={stars[item.repo]}
-                starLabel={STAR_LABEL[period]}
               />
             ))}
           </ol>

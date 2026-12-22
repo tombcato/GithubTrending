@@ -8,10 +8,9 @@ interface Props {
   meta?: RepoMeta;
   stat?: RepoStat;
   readings?: StarReading[];
-  starLabel: string;
 }
 
-export default function RepoRow({ item, meta, stat, readings, starLabel }: Props) {
+export default function RepoRow({ item, meta, stat, readings }: Props) {
   const [showOriginal, setShowOriginal] = useState(false);
 
   const original = meta?.description ?? "";
@@ -75,8 +74,11 @@ export default function RepoRow({ item, meta, stat, readings, starLabel }: Props
             </span>
           )}
           <span>★ {item.totalStars.toLocaleString()}</span>
-          <span className="font-medium text-green-600 dark:text-green-400">
-            +{item.starsToday.toLocaleString()} {starLabel}
+          <span
+            className="font-medium text-green-600 dark:text-green-400"
+            title="该榜单周期内新增 Star"
+          >
+            +{item.starsToday.toLocaleString()}
           </span>
 
           {stat && stat.days >= 2 && (
