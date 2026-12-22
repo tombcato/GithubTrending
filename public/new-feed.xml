@@ -6,8 +6,36 @@
     <description>每日 GitHub Trending 今日新上榜项目（昨日日榜未出现、今日新进入）</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/new-feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-23 · 今日新上榜</title>
+      <link>https://tombcato.github.io/GithubTrending/?new=1</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-23</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. NVIDIA/NOCA — NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命…
+2. kalil0321/reverse-api-engineer — 将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenC…
+3. google/skills — 适用于 Google 产品与技术的智能体技能
+4. google-research/harness2
+5. alibaba/open-code-review — 安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，…
+6. twbs/bootstrap — 最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。
+7. nextlevelbuilder/ui-ux-pro-max-skill — 一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。
+8. earendil-works/pi — AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI
+9. Jakubantalik/transitions.dev — UI 动效智能体，一个包含 43 多种精心设计的过渡效果的库，是一项能融入您工作流程的技能。
+10. vitejs/vite — 新一代前端工具链。速度极快！
+11. hacksider/Deep-Live-Cam — 仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 7,915 · +2,494 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
+<p><strong>#4</strong> · <a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> · Python · ★ 7,322 · +457 今日<br/>将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。</p>
+<p><strong>#5</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 26,607 · +109 今日<br/>适用于 Google 产品与技术的智能体技能</p>
+<p><strong>#9</strong> · <a href="https://github.com/google-research/harness2">google-research/harness2</a> · Python · ★ 32,130 · +516 今日</p>
+<p><strong>#10</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 59,882 · +55 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>
+<p><strong>#14</strong> · <a href="https://github.com/twbs/bootstrap">twbs/bootstrap</a> · JavaScript · ★ 175,305 · +16 今日<br/>最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。</p>
+<p><strong>#15</strong> · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> · Python · ★ 166,970 · +415 今日<br/>一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。</p>
+<p><strong>#17</strong> · <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> · TypeScript · ★ 128,406 · +310 今日<br/>AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI</p>
+<p><strong>#18</strong> · <a href="https://github.com/Jakubantalik/transitions.dev">Jakubantalik/transitions.dev</a> · HTML · ★ 7,322 · +110 今日<br/>UI 动效智能体，一个包含 43 多种精心设计的过渡效果的库，是一项能融入您工作流程的技能。</p>
+<p><strong>#19</strong> · <a href="https://github.com/vitejs/vite">vitejs/vite</a> · TypeScript · ★ 84,704 · +32 今日<br/>新一代前端工具链。速度极快！</p>
+<p><strong>#21</strong> · <a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a> · Python · ★ 100,470 · +412 今日<br/>仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-22 · 今日新上榜</title>
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
@@ -15,8 +43,8 @@
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. sickn33/agentic-awesome-skills — 3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
 2. anomalyco/rune — Rune：原生 UI 框架</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,687 · +753 今日<br/>3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
-<p><strong>#14</strong> · <a href="https://github.com/anomalyco/rune">anomalyco/rune</a> · Rust · ★ 13,673 · +221 今日<br/>Rune：原生 UI 框架</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#14</strong> · <a href="https://github.com/anomalyco/rune">anomalyco/rune</a> · Rust · ★ 13,754 · +221 今日<br/>Rune：原生 UI 框架</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-21 · 今日新上榜</title>
@@ -27,7 +55,7 @@
 2. NVIDIA/garak — LLM 漏洞扫描仪
 3. scenario-labs/skills — 从任意 AI 智能体获取可直接投入生产的高质量图像、视频、音频和 3D 内容：具备选择合适模型、在投入前进行成本估算等技…
 4. affaan-m/ECC — 智能体效能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全…
-5. HuskerMinion/techo5 — 适用于 Echo Show 5 第一及第二代产品的开源固件：采用 Alpine Linux 而非 Android，不含 …
+5. HuskerMinion/techo5 — 适用于 Amazon Echo Show、Echo Spot 及其他智能显示屏的开源固件：采用 Alpine Linux…
 6. deepseek-ai/3FS — 一款高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。
 7. ZhuLinsen/daily_stock_analysis — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powere…
 8. MengTo/Skills — 为设计师和构建者提供的 Agent 技能，适用于 Codex、Claude、Cursor 及其他 AI 编码 Agent…</description>
@@ -35,7 +63,7 @@
 <p><strong>#7</strong> · <a href="https://github.com/NVIDIA/garak">NVIDIA/garak</a> · Python · ★ 11,819 · +647 今日<br/>LLM 漏洞扫描仪</p>
 <p><strong>#8</strong> · <a href="https://github.com/scenario-labs/skills">scenario-labs/skills</a> · Python · ★ 5,622 · +102 今日<br/>从任意 AI 智能体获取可直接投入生产的高质量图像、视频、音频和 3D 内容：具备选择合适模型、在投入前进行成本估算等技能的智能体，通过 Scenario MCP 保持角色与品牌的一致性，更有专家团队负责 Blender、Maya、ZBrush、Unreal 和 Unity 等工具。</p>
 <p><strong>#9</strong> · <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> · JavaScript · ★ 326,263 · +605 今日<br/>智能体效能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全及以研究为先的开发支持。</p>
-<p><strong>#11</strong> · <a href="https://github.com/HuskerMinion/techo5">HuskerMinion/techo5</a> · Go · ★ 1,690 · +158 今日<br/>适用于 Echo Show 5 第一及第二代产品的开源固件：采用 Alpine Linux 而非 Android，不含 Alexa。它是一款支持本地 Home Assistant 语音卫星功能、自带触摸屏、设备端唤醒词、SSH 以及 A/B 空中更新的设备。</p>
+<p><strong>#11</strong> · <a href="https://github.com/HuskerMinion/techo5">HuskerMinion/techo5</a> · Go · ★ 1,690 · +158 今日<br/>适用于 Amazon Echo Show、Echo Spot 及其他智能显示屏的开源固件：采用 Alpine Linux 而非 Fire OS，不含 Alexa。一个具备独立触摸屏、设备端唤醒词及签名 A/B 更新的本地 Home Assistant 语音卫星。</p>
 <p><strong>#13</strong> · <a href="https://github.com/deepseek-ai/3FS">deepseek-ai/3FS</a> · C++ · ★ 11,559 · +482 今日<br/>一款高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。</p>
 <p><strong>#14</strong> · <a href="https://github.com/ZhuLinsen/daily_stock_analysis">ZhuLinsen/daily_stock_analysis</a> · Python · ★ 78,099 · +110 今日<br/>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</p>
 <p><strong>#15</strong> · <a href="https://github.com/MengTo/Skills">MengTo/Skills</a> · HTML · ★ 12,341 · +550 今日<br/>为设计师和构建者提供的 Agent 技能，适用于 Codex、Claude、Cursor 及其他 AI 编码 Agent。在 DesignCode，我教授使用 AI 工具构建应用和游戏的相关课程。</p>]]></content:encoded>
