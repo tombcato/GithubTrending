@@ -10,7 +10,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "collect": "tsx scripts/collect.ts",
-    "feed": "tsx scripts/feed.ts"
+    "feed": "tsx scripts/feed.ts",
+    "test": "node --import tsx --test tests/parse.test.ts tests/stats.test.ts tests/feed.test.ts"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

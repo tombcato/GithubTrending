@@ -3,3 +3,4 @@ dist
 .env
 *.local
 .screenshots
+.trae-html-share-packages/

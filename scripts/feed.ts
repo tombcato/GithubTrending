@@ -82,9 +82,9 @@ function renderSummary(items: SnapshotItem[], repos: Record<string, RepoMeta>): 
     .join("\n");
 }
 
-export function generateFeed(): string {
-  const index = readJSON<{ dates: string[] }>(join(DATA_DIR, "index.json"), { dates: [] });
-  const repos = readJSON<Record<string, RepoMeta>>(join(DATA_DIR, "repos.json"), {});
+export function generateFeed(dataDir: string = DATA_DIR): string {
+  const index = readJSON<{ dates: string[] }>(join(dataDir, "index.json"), { dates: [] });
+  const repos = readJSON<Record<string, RepoMeta>>(join(dataDir, "repos.json"), {});
 
   const dates = index.dates.slice(-MAX_DAYS);
 
@@ -92,7 +92,7 @@ export function generateFeed(): string {
     .reverse()
     .map((date) => {
       const snap = readJSON<{ lists: { daily: { all?: SnapshotItem[] } } } | null>(
-        join(DATA_DIR, "snapshots", `${date}.json`),
+        join(dataDir, "snapshots", `${date}.json`),
         null
       );
       const all = snap?.lists?.daily?.all ?? [];

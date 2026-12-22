@@ -21,12 +21,13 @@ const PERIODS: { key: Period; label: string }[] = [
   { key: "monthly", label: "月榜" },
 ];
 
-type SortKey = "default" | "total" | "period";
+type SortKey = "default" | "total" | "period" | "rankChange";
 
 const SORTS: { key: SortKey; label: string }[] = [
   { key: "default", label: "默认排序" },
   { key: "total", label: "总 Star" },
   { key: "period", label: "新增 Star" },
+  { key: "rankChange", label: "排名变动" },
 ];
 
 type Theme = "light" | "dark";
@@ -47,12 +48,14 @@ export default function App() {
   const [latest, setLatest] = useState("");
   const [date, setDate] = useState("");
   const [snapshot, setSnapshot] = useState<Snapshot | null>(null);
+  const [prevSnapshot, setPrevSnapshot] = useState<Snapshot | null>(null);
   const [capturedAt, setCapturedAt] = useState("");
   const [period, setPeriod] = useState<Period>("daily");
   const [language, setLanguage] = useState("all");
   const [sort, setSort] = useState<SortKey>("default");
   const [theme, setTheme] = useState<Theme>(getInitialTheme);
   const [error, setError] = useState("");
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -73,35 +76,66 @@ export default function App() {
         ]);
         setDates(index.dates);
         setLatest(index.latest);
-        setDate(index.latest);
+
+        // 从 URL 恢复筛选状态，支持分享链接与刷新保留
+        const q = new URLSearchParams(window.location.search);
+        const qDate = q.get("date");
+        setDate(qDate && index.dates.includes(qDate) ? qDate : index.latest);
+        const qPeriod = q.get("period");
+        const nextPeriod: Period =
+          qPeriod === "weekly" || qPeriod === "monthly" || qPeriod === "daily" ? qPeriod : "daily";
+        setPeriod(nextPeriod);
+        const qLanguage = q.get("language");
+        if (qLanguage) setLanguage(qLanguage);
+        const qSort = q.get("sort");
+        if (qSort === "default" || qSort === "total" || qSort === "period" || qSort === "rankChange") {
+          // 排名变动排序只在日榜可用
+          setSort(qSort === "rankChange" && nextPeriod !== "daily" ? "default" : qSort);
+        }
+
         setRepos(meta);
         setStars(starData);
         setStats(statData);
       } catch (e) {
+        setLoading(false);
         setError("数据加载失败，请先运行 pnpm collect 采集数据：" + (e as Error).message);
       }
     })();
   }, []);
 
-  // 切换日期时加载对应快照（历史归档）
+  // 切换日期时加载对应快照（历史归档），并顺带加载前一日快照用于计算排名变动
   useEffect(() => {
     if (!date) return;
     let cancelled = false;
+    setLoading(true);
+    // 只认严格的「前一天」：若该日快照缺失，则视为无昨日数据
+    const d = new Date(`${date}T00:00:00Z`);
+    d.setUTCDate(d.getUTCDate() - 1);
+    const prevDay = d.toISOString().slice(0, 10);
+    const prevDate = dates.includes(prevDay) ? prevDay : "";
     (async () => {
       try {
-        const snap = await fetchJSON<Snapshot>(`./data/snapshots/${date}.json`);
+        const [snap, prev] = await Promise.all([
+          fetchJSON<Snapshot>(`./data/snapshots/${date}.json`),
+          prevDate
+            ? fetchJSON<Snapshot>(`./data/snapshots/${prevDate}.json`).catch(() => null)
+            : Promise.resolve(null),
+        ]);
         if (cancelled) return;
         setSnapshot(snap);
+        setPrevSnapshot(prev);
         setCapturedAt(snap.captured_at);
         setError("");
       } catch (e) {
         if (!cancelled) setError(`加载 ${date} 的快照失败：` + (e as Error).message);
+      } finally {
+        if (!cancelled) setLoading(false);
       }
     })();
     return () => {
       cancelled = true;
     };
-  }, [date]);
+  }, [date, dates]);
 
   const languages = useMemo(() => {
     if (!snapshot) return ["all"];
@@ -111,15 +145,59 @@ export default function App() {
 
   const effectiveLanguage = languages.includes(language) ? language : "all";
 
+  // 把筛选状态同步到 URL，便于分享与刷新保留（默认值不写入，保持地址简洁）
+  useEffect(() => {
+    if (!date || !latest || !snapshot) return;
+    const q = new URLSearchParams();
+    if (date !== latest) q.set("date", date);
+    if (period !== "daily") q.set("period", period);
+    if (effectiveLanguage !== "all") q.set("language", effectiveLanguage);
+    if (sort !== "default") q.set("sort", sort);
+    const qs = q.toString();
+    window.history.replaceState(
+      null,
+      "",
+      `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash}`
+    );
+  }, [date, latest, snapshot, period, effectiveLanguage, sort]);
+
+  // 排名变动只对日榜有意义，且仅在默认排序 / 排名变动排序下展示
+  const showRankDelta = period === "daily" && (sort === "default" || sort === "rankChange");
+
+  // 各仓库相对昨日的排名变动（正数=上升，负数=下降，null=昨日未上榜的新项目）
+  const rankDeltaByRepo = useMemo(() => {
+    const base = snapshot?.lists?.[period]?.[effectiveLanguage] ?? [];
+    const prev = prevSnapshot?.lists?.[period]?.[effectiveLanguage] ?? [];
+    const prevRank = new Map(prev.map((it) => [it.repo, it.rank]));
+    const map = new Map<string, number | null>();
+    for (const it of base) {
+      const p = prevRank.get(it.repo);
+      map.set(it.repo, p === undefined ? null : p - it.rank);
+    }
+    return map;
+  }, [snapshot, prevSnapshot, period, effectiveLanguage]);
+
   const items: SnapshotItem[] = useMemo(() => {
     const base = snapshot?.lists?.[period]?.[effectiveLanguage] ?? [];
     if (sort === "default") return base;
     const arr = [...base];
     if (sort === "total") arr.sort((a, b) => b.totalStars - a.totalStars);
-    else arr.sort((a, b) => b.starsToday - a.starsToday);
+    else if (sort === "period") arr.sort((a, b) => b.starsToday - a.starsToday);
+    else {
+      // 按排名变动排序：升幅最大的在前，新项目排在最后
+      const delta = (it: SnapshotItem) => rankDeltaByRepo.get(it.repo) ?? null;
+      arr.sort((a, b) => {
+        const da = delta(a);
+        const db = delta(b);
+        if (da === null && db === null) return 0;
+        if (da === null) return 1;
+        if (db === null) return -1;
+        return db - da;
+      });
+    }
     // 排序后按当前顺序重新编号，排名与展示一致
     return arr.map((it, i) => ({ ...it, rank: i + 1 }));
-  }, [snapshot, period, effectiveLanguage, sort]);
+  }, [snapshot, period, effectiveLanguage, sort, rankDeltaByRepo]);
 
   const btnActive =
     "rounded-md bg-gray-900 px-3 py-1.5 text-sm font-medium text-white dark:bg-white dark:text-gray-900";
@@ -127,10 +205,21 @@ export default function App() {
     "rounded-md bg-gray-100 px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700";
   const iconBtn =
     "inline-flex items-center justify-center rounded-md border border-gray-200 p-1.5 text-gray-600 hover:bg-gray-100 dark:border-gray-800 dark:text-gray-300 dark:hover:bg-gray-800";
+  // 右上角三个图标统一为 18px 线性图标，保证线条粗细与圆角一致
+  const iconSvg = {
+    width: 18,
+    height: 18,
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: 2,
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+  } as const;
 
   return (
     <div className="min-h-screen bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100">
-      <div className="mx-auto max-w-3xl px-4 py-8">
+      <div className="mx-auto max-w-5xl px-4 py-8">
         <header className="mb-6 flex items-start justify-between gap-4">
           <div className="min-w-0">
             <h1 className="text-2xl font-bold">GitHub Trending</h1>
@@ -140,6 +229,7 @@ export default function App() {
                   value={date}
                   onChange={(e) => setDate(e.target.value)}
                   aria-label="选择榜单日期"
+                  title="榜单日期按北京时间（UTC+8）归档"
                   className="rounded border border-gray-300 bg-white px-1.5 py-0.5 text-sm text-gray-700 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200"
                 >
                   {[...dates].reverse().map((d) => (
@@ -150,9 +240,11 @@ export default function App() {
                 </select>
               )}
               <span>
-                {capturedAt
-                  ? `采集于 ${new Date(capturedAt).toLocaleString("zh-CN")}`
-                  : "加载中…"}
+                {loading
+                  ? "加载中…"
+                  : capturedAt
+                    ? `采集于 ${new Date(capturedAt).toLocaleString("zh-CN")}`
+                    : ""}
               </span>
             </div>
           </div>
@@ -166,29 +258,12 @@ export default function App() {
               className={iconBtn}
             >
               {theme === "dark" ? (
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                >
+                <svg {...iconSvg}>
                   <circle cx="12" cy="12" r="4" />
                   <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
                 </svg>
               ) : (
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
+                <svg {...iconSvg}>
                   <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
                 </svg>
               )}
@@ -202,8 +277,10 @@ export default function App() {
               title="RSS 订阅"
               className={iconBtn}
             >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M19.199 24C19.199 13.467 10.533 4.8 0 4.8V0c13.165 0 24 10.835 24 24h-4.801zM3.291 17.415c1.814 0 3.293 1.479 3.293 3.295 0 1.813-1.485 3.29-3.301 3.29C1.47 24 0 22.526 0 20.71s1.475-3.294 3.291-3.295zM15.909 24h-4.665c0-6.169-5.075-11.245-11.244-11.245V8.09c8.727 0 15.909 7.184 15.909 15.91z" />
+              <svg {...iconSvg}>
+                <path d="M4 11a9 9 0 0 1 9 9" />
+                <path d="M4 4a16 16 0 0 1 16 16" />
+                <circle cx="5" cy="19" r="1" />
               </svg>
             </a>
 
@@ -215,8 +292,9 @@ export default function App() {
               title="访问项目 GitHub 仓库"
               className={iconBtn}
             >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+              <svg {...iconSvg}>
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                <path d="M9 18c-4.51 2-5-2-7-2" />
               </svg>
             </a>
           </div>
@@ -244,7 +322,11 @@ export default function App() {
           {PERIODS.map((p) => (
             <button
               key={p.key}
-              onClick={() => setPeriod(p.key)}
+              onClick={() => {
+                setPeriod(p.key);
+                // 排名变动排序只在日榜可用，切到周/月榜时回到默认排序
+                if (p.key !== "daily" && sort === "rankChange") setSort("default");
+              }}
               className={period === p.key ? btnActive : btnIdle}
             >
               {p.label}
@@ -253,7 +335,7 @@ export default function App() {
         </div>
 
         <div className="mb-2 flex flex-wrap gap-2">
-          {SORTS.map((s) => (
+          {SORTS.filter((s) => s.key !== "rankChange" || period === "daily").map((s) => (
             <button
               key={s.key}
               onClick={() => setSort(s.key)}
@@ -273,7 +355,11 @@ export default function App() {
         </div>
 
         {items.length > 0 ? (
-          <ol className="divide-y divide-gray-200 rounded-lg border border-gray-200 dark:divide-gray-800 dark:border-gray-800">
+          <ol
+            className={`divide-y divide-gray-200 rounded-lg border border-gray-200 transition-opacity dark:divide-gray-800 dark:border-gray-800 ${
+              loading ? "pointer-events-none opacity-50" : ""
+            }`}
+          >
             {items.map((item) => (
               <RepoRow
                 key={item.repo}
@@ -281,12 +367,46 @@ export default function App() {
                 meta={repos[item.repo]}
                 stat={stats[item.repo]}
                 readings={stars[item.repo]}
+                rankDelta={showRankDelta ? rankDeltaByRepo.get(item.repo) ?? null : null}
+                isDaily={period === "daily"}
               />
             ))}
           </ol>
         ) : (
-          !error && <p className="text-gray-500 dark:text-gray-400">暂无数据</p>
+          !error && (
+            <p className="text-gray-500 dark:text-gray-400">{loading ? "加载中…" : "暂无数据"}</p>
+          )
         )}
+
+        <footer className="mt-10 border-t border-gray-200 pt-4 text-xs leading-relaxed text-gray-500 dark:border-gray-800 dark:text-gray-400">
+          <p>
+            数据抓取自 GitHub Trending 公开页面，每 3 小时自动更新；中文简介由机器翻译生成，仅供参考。本项目与
+            GitHub 官方无隶属关系。
+          </p>
+          <p className="mt-1">
+            日期按北京时间（UTC+8）归档；GitHub Trending 的「今日」按 UTC 日界统计，北京时间凌晨时段的日榜为
+            UTC 前一天的榜单。
+          </p>
+          <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1">
+            <a
+              href="./feed.xml"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-gray-700 hover:underline dark:hover:text-gray-200"
+            >
+              RSS 订阅
+            </a>
+            <a
+              href={REPO_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-gray-700 hover:underline dark:hover:text-gray-200"
+            >
+              GitHub 仓库
+            </a>
+            <span>历史数据以 JSON 形式永久保存在 git 仓库中</span>
+          </p>
+        </footer>
       </div>
     </div>
   );
