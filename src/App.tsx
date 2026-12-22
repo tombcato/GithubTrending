@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import type {
   IndexFile,
   Period,
@@ -11,6 +11,7 @@ import type {
 import { fetchJSON } from "./lib/fetchData";
 import RepoRow from "./components/RepoRow";
 import LanguageFilter from "./components/LanguageFilter";
+import SubscribeModal from "./components/SubscribeModal";
 
 // 项目仓库地址（仓库创建后按实际地址修改）
 const REPO_URL = "https://github.com/tombcato/GithubTrending";
@@ -53,6 +54,8 @@ export default function App() {
   const [period, setPeriod] = useState<Period>("daily");
   const [language, setLanguage] = useState("all");
   const [sort, setSort] = useState<SortKey>("default");
+  const [onlyNew, setOnlyNew] = useState(false);
+  const [subscribeOpen, setSubscribeOpen] = useState(false);
   const [theme, setTheme] = useState<Theme>(getInitialTheme);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
@@ -92,6 +95,8 @@ export default function App() {
           // 排名变动排序只在日榜可用
           setSort(qSort === "rankChange" && nextPeriod !== "daily" ? "default" : qSort);
         }
+        // 「仅看今日新上榜」只在日榜可用
+        if (q.get("new") === "1" && nextPeriod === "daily") setOnlyNew(true);
 
         setRepos(meta);
         setStars(starData);
@@ -145,6 +150,17 @@ export default function App() {
 
   const effectiveLanguage = languages.includes(language) ? language : "all";
 
+  // 昨日日榜同语言榜单是否存在（用于「日新榜」判断今日新上榜）
+  const dailyPrevList = prevSnapshot?.lists?.daily?.[effectiveLanguage] ?? [];
+  const canFilterNew = dailyPrevList.length > 0;
+  const onlyNewActive = period === "daily" && onlyNew && canFilterNew;
+
+  // 切到周/月榜或所选日期缺少昨日快照时，自动关闭日新榜
+  useEffect(() => {
+    if (!snapshot) return;
+    if (period !== "daily" || !canFilterNew) setOnlyNew(false);
+  }, [snapshot, period, canFilterNew]);
+
   // 把筛选状态同步到 URL，便于分享与刷新保留（默认值不写入，保持地址简洁）
   useEffect(() => {
     if (!date || !latest || !snapshot) return;
@@ -153,23 +169,27 @@ export default function App() {
     if (period !== "daily") q.set("period", period);
     if (effectiveLanguage !== "all") q.set("language", effectiveLanguage);
     if (sort !== "default") q.set("sort", sort);
+    if (onlyNewActive) q.set("new", "1");
     const qs = q.toString();
     window.history.replaceState(
       null,
       "",
       `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash}`
     );
-  }, [date, latest, snapshot, period, effectiveLanguage, sort]);
+  }, [date, latest, snapshot, period, effectiveLanguage, sort, onlyNewActive]);
 
-  // 排名变动只对日榜有意义，且仅在默认排序 / 排名变动排序下展示
-  const showRankDelta = period === "daily" && (sort === "default" || sort === "rankChange");
+  // 排名变动只对日榜有意义，且仅在默认排序 / 排名变动排序 / 仅看今日新上榜下展示
+  const showRankDelta =
+    period === "daily" && (sort === "default" || sort === "rankChange" || onlyNewActive);
 
   // 各仓库相对昨日的排名变动（正数=上升，负数=下降，null=昨日未上榜的新项目）
   const rankDeltaByRepo = useMemo(() => {
     const base = snapshot?.lists?.[period]?.[effectiveLanguage] ?? [];
     const prev = prevSnapshot?.lists?.[period]?.[effectiveLanguage] ?? [];
-    const prevRank = new Map(prev.map((it) => [it.repo, it.rank]));
     const map = new Map<string, number | null>();
+    // 缺少昨日榜单时不产生变动数据，避免全部被误判为新上榜
+    if (prev.length === 0) return map;
+    const prevRank = new Map(prev.map((it) => [it.repo, it.rank]));
     for (const it of base) {
       const p = prevRank.get(it.repo);
       map.set(it.repo, p === undefined ? null : p - it.rank);
@@ -178,8 +198,15 @@ export default function App() {
   }, [snapshot, prevSnapshot, period, effectiveLanguage]);
 
   const items: SnapshotItem[] = useMemo(() => {
-    const base = snapshot?.lists?.[period]?.[effectiveLanguage] ?? [];
-    if (sort === "default") return base;
+    let base = snapshot?.lists?.[period]?.[effectiveLanguage] ?? [];
+    // 仅看今日新上榜：昨日同周期同语言榜未出现的项目
+    if (onlyNewActive) {
+      base = base.filter((it) => rankDeltaByRepo.get(it.repo) === null);
+    }
+    if (sort === "default") {
+      // 筛选后按当前顺序重新编号，排名与展示一致
+      return onlyNewActive ? base.map((it, i) => ({ ...it, rank: i + 1 })) : base;
+    }
     const arr = [...base];
     if (sort === "total") arr.sort((a, b) => b.totalStars - a.totalStars);
     else if (sort === "period") arr.sort((a, b) => b.starsToday - a.starsToday);
@@ -197,7 +224,7 @@ export default function App() {
     }
     // 排序后按当前顺序重新编号，排名与展示一致
     return arr.map((it, i) => ({ ...it, rank: i + 1 }));
-  }, [snapshot, period, effectiveLanguage, sort, rankDeltaByRepo]);
+  }, [snapshot, period, effectiveLanguage, sort, rankDeltaByRepo, onlyNewActive]);
 
   const btnActive =
     "rounded-md bg-gray-900 px-3 py-1.5 text-sm font-medium text-white dark:bg-white dark:text-gray-900";
@@ -269,20 +296,18 @@ export default function App() {
               )}
             </button>
 
-            <a
-              href="./feed.xml"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="RSS 订阅"
-              title="RSS 订阅"
+            <button
+              type="button"
+              onClick={() => setSubscribeOpen(true)}
+              aria-label="订阅"
+              title="订阅"
               className={iconBtn}
             >
               <svg {...iconSvg}>
-                <path d="M4 11a9 9 0 0 1 9 9" />
-                <path d="M4 4a16 16 0 0 1 16 16" />
-                <circle cx="5" cy="19" r="1" />
+                <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+                <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
               </svg>
-            </a>
+            </button>
 
             <a
               href={REPO_URL}
@@ -320,17 +345,41 @@ export default function App() {
 
         <div className="mb-2 flex flex-wrap gap-2">
           {PERIODS.map((p) => (
-            <button
-              key={p.key}
-              onClick={() => {
-                setPeriod(p.key);
-                // 排名变动排序只在日榜可用，切到周/月榜时回到默认排序
-                if (p.key !== "daily" && sort === "rankChange") setSort("default");
-              }}
-              className={period === p.key ? btnActive : btnIdle}
-            >
-              {p.label}
-            </button>
+            <Fragment key={p.key}>
+              <button
+                onClick={() => {
+                  setPeriod(p.key);
+                  // 日榜：关闭日新榜
+                  if (p.key === "daily") setOnlyNew(false);
+                  // 排名变动排序只在日榜可用，切到周/月榜时回到默认排序
+                  if (p.key !== "daily") {
+                    if (sort === "rankChange") setSort("default");
+                    setOnlyNew(false);
+                  }
+                }}
+                className={period === p.key && !onlyNewActive ? btnActive : btnIdle}
+              >
+                {p.label}
+              </button>
+              {p.key === "daily" && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPeriod("daily");
+                    setOnlyNew(true);
+                  }}
+                  disabled={!canFilterNew}
+                  title={
+                    canFilterNew
+                      ? "只显示昨日未上榜、今日新进入的项目"
+                      : "缺少昨日快照，无法判断新上榜"
+                  }
+                  className={`${onlyNewActive ? btnActive : btnIdle} disabled:cursor-not-allowed disabled:opacity-50`}
+                >
+                  日新榜
+                </button>
+              )}
+            </Fragment>
           ))}
         </div>
 
@@ -367,14 +416,16 @@ export default function App() {
                 meta={repos[item.repo]}
                 stat={stats[item.repo]}
                 readings={stars[item.repo]}
-                rankDelta={showRankDelta ? rankDeltaByRepo.get(item.repo) ?? null : null}
+                rankDelta={showRankDelta ? rankDeltaByRepo.get(item.repo) : undefined}
                 isDaily={period === "daily"}
               />
             ))}
           </ol>
         ) : (
           !error && (
-            <p className="text-gray-500 dark:text-gray-400">{loading ? "加载中…" : "暂无数据"}</p>
+            <p className="text-gray-500 dark:text-gray-400">
+              {loading ? "加载中…" : onlyNewActive ? "今日暂无新上榜项目" : "暂无数据"}
+            </p>
           )
         )}
 
@@ -408,6 +459,7 @@ export default function App() {
           </p>
         </footer>
       </div>
+      <SubscribeModal open={subscribeOpen} onClose={() => setSubscribeOpen(false)} />
     </div>
   );
 }

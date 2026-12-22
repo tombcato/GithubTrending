@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { generateFeed } from "../scripts/feed";
+import { generateFeed, generateNewFeed } from "../scripts/feed";
 
 function makeData(dates: string[], desc = "工具 & <demo>") {
   const dir = mkdtempSync(join(tmpdir(), "gt-feed-"));
@@ -46,6 +46,43 @@ test("生成 RSS：每天一条、倒序、时间戳按北京时间、特殊字�
     assert.match(xml, /工具 &amp; &lt;demo&gt;/);
     // 同一份数据重复生成结果一致
     assert.equal(generateFeed(dir), xml);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("生成今日新上榜 RSS：只含新项目、链接指向日新榜、无新上榜不产生条目", () => {
+  const dir = makeData(["2026-12-21", "2026-12-22"]);
+  try {
+    // 12-22 与 12-21 完全相同 -> 无新上榜，不产生条目
+    assert.equal(generateNewFeed(dir).split("<item>").length - 1, 0);
+
+    // 12-22 新增 new/repo -> 产生一条
+    writeFileSync(
+      join(dir, "snapshots", "2026-12-22.json"),
+      JSON.stringify({
+        captured_at: "2026-12-22T00:00:00Z",
+        lists: {
+          daily: {
+            all: [
+              { rank: 1, repo: "owner/repo", starsToday: 10, totalStars: 1234 },
+              { rank: 2, repo: "new/repo", starsToday: 500, totalStars: 8888 },
+            ],
+          },
+          weekly: {},
+          monthly: {},
+        },
+      })
+    );
+    const xml = generateNewFeed(dir);
+    assert.equal(xml.split("<item>").length - 1, 1);
+    assert.match(xml, /2026-12-22 · 今日新上榜/);
+    assert.match(xml, /new\/repo/);
+    assert.ok(!xml.includes("owner/repo"));
+    assert.match(xml, /<link>https:\/\/tombcato\.github\.io\/GithubTrending\/\?new=1<\/link>/);
+    assert.match(xml, /<pubDate>Mon, 21 Dec 2026 16:00:00 GMT<\/pubDate>/);
+    // 同一份数据重复生成结果一致
+    assert.equal(generateNewFeed(dir), xml);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

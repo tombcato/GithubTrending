@@ -8,7 +8,7 @@ interface Props {
   meta?: RepoMeta;
   stat?: RepoStat;
   readings?: StarReading[];
-  /** 相对昨日排名变动：正数=上升，负数=下降，null=昨日未上榜 */
+  /** 相对昨日排名变动：正数=上升，负数=下降，null=今日新上榜，undefined=不展示 */
   rankDelta?: number | null;
   /** 当前是否为日榜（上榜天数统计基于全语言日榜，仅日榜展示） */
   isDaily: boolean;
@@ -50,24 +50,34 @@ export default function RepoRow({ item, meta, stat, readings, rankDelta, isDaily
         <span className="font-mono text-sm leading-none text-gray-400 dark:text-gray-500">
           {item.rank}
         </span>
-        {rankDelta !== null && rankDelta !== undefined && (
+        {rankDelta !== undefined && (
           <span
             className={`font-mono text-[10px] leading-none ${
-              rankDelta > 0
-                ? "text-emerald-600 dark:text-emerald-400"
-                : rankDelta < 0
-                  ? "text-red-500 dark:text-red-400"
-                  : "text-gray-400 dark:text-gray-500"
+              rankDelta === null
+                ? "font-semibold text-blue-600 dark:text-blue-400"
+                : rankDelta > 0
+                  ? "text-emerald-600 dark:text-emerald-400"
+                  : rankDelta < 0
+                    ? "text-red-500 dark:text-red-400"
+                    : "text-gray-400 dark:text-gray-500"
             }`}
             title={
-              rankDelta > 0
-                ? `较昨日上升 ${rankDelta} 位`
-                : rankDelta < 0
-                  ? `较昨日下降 ${-rankDelta} 位`
-                  : "较昨日排名持平"
+              rankDelta === null
+                ? "昨日未上榜，今日新上榜"
+                : rankDelta > 0
+                  ? `较昨日上升 ${rankDelta} 位`
+                  : rankDelta < 0
+                    ? `较昨日下降 ${-rankDelta} 位`
+                    : "较昨日排名持平"
             }
           >
-            {rankDelta > 0 ? `▲${rankDelta}` : rankDelta < 0 ? `▼${-rankDelta}` : "—"}
+            {rankDelta === null
+              ? "NEW"
+              : rankDelta > 0
+                ? `▲${rankDelta}`
+                : rankDelta < 0
+                  ? `▼${-rankDelta}`
+                  : "—"}
           </span>
         )}
       </div>

@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { translateBatch } from "./translate";
-import { writeFeed } from "./feed";
+import { writeFeeds } from "./feed";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(__dirname, "..", "public", "data");
@@ -360,11 +360,11 @@ async function main(): Promise<void> {
   }
   writeJSON(join(DATA_DIR, "stats.json"), stats);
 
-  // 8) 重新生成 RSS（日榜一条）
-  const feedCount = writeFeed();
+  // 8) 重新生成 RSS（日榜 Top 10 与今日新上榜）
+  const { daily: feedCount, fresh: newFeedCount } = writeFeeds();
 
   console.log(
-    `采集完成: ${today}，活跃仓库数 ${Object.keys(repos).length}（清理过期 ${pruned} 条），本次翻译 ${toTranslate.length} 条，RSS ${feedCount} 条`
+    `采集完成: ${today}，活跃仓库数 ${Object.keys(repos).length}（清理过期 ${pruned} 条），本次翻译 ${toTranslate.length} 条，RSS ${feedCount} 条，新上榜 RSS ${newFeedCount} 条`
   );
 }
 
