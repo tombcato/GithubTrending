@@ -23,16 +23,16 @@
 8. Jakubantalik/transitions.dev — UI 动效智能体，一个包含 43 多种精心设计的过渡效果的库，是一项能融入您工作流程的技能。
 9. vitejs/vite — 新一代前端工具链。速度极快！
 10. hacksider/Deep-Live-Cam — 仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 9,377 · +2,518 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
-<p><strong>#4</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 26,817 · +117 今日<br/>适用于 Google 产品与技术的智能体技能</p>
-<p><strong>#8</strong> · <a href="https://github.com/google-research/harness2">google-research/harness2</a> · Python · ★ 32,603 · +510 今日</p>
-<p><strong>#9</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 60,094 · +63 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>
-<p><strong>#13</strong> · <a href="https://github.com/twbs/bootstrap">twbs/bootstrap</a> · JavaScript · ★ 175,470 · +22 今日<br/>最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。</p>
-<p><strong>#14</strong> · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> · Python · ★ 167,600 · +432 今日<br/>一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。</p>
-<p><strong>#16</strong> · <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> · TypeScript · ★ 128,640 · +321 今日<br/>AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI</p>
-<p><strong>#17</strong> · <a href="https://github.com/Jakubantalik/transitions.dev">Jakubantalik/transitions.dev</a> · HTML · ★ 7,585 · +127 今日<br/>UI 动效智能体，一个包含 43 多种精心设计的过渡效果的库，是一项能融入您工作流程的技能。</p>
-<p><strong>#18</strong> · <a href="https://github.com/vitejs/vite">vitejs/vite</a> · TypeScript · ★ 84,856 · +42 今日<br/>新一代前端工具链。速度极快！</p>
-<p><strong>#20</strong> · <a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a> · Python · ★ 100,871 · +417 今日<br/>仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 10,250 · +2,976 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
+<p><strong>#4</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 26,986 · +430 今日<br/>适用于 Google 产品与技术的智能体技能</p>
+<p><strong>#8</strong> · <a href="https://github.com/google-research/harness2">google-research/harness2</a> · Python · ★ 32,818 · +839 今日</p>
+<p><strong>#9</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 60,221 · +419 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>
+<p><strong>#13</strong> · <a href="https://github.com/twbs/bootstrap">twbs/bootstrap</a> · JavaScript · ★ 175,549 · +310 今日<br/>最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。</p>
+<p><strong>#14</strong> · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> · Python · ★ 168,018 · +1,255 今日<br/>一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。</p>
+<p><strong>#16</strong> · <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> · TypeScript · ★ 128,813 · +534 今日<br/>AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI</p>
+<p><strong>#17</strong> · <a href="https://github.com/Jakubantalik/transitions.dev">Jakubantalik/transitions.dev</a> · HTML · ★ 7,729 · +495 今日<br/>UI 动效智能体，一个包含 43 多种精心设计的过渡效果的库，是一项能融入您工作流程的技能。</p>
+<p><strong>#18</strong> · <a href="https://github.com/vitejs/vite">vitejs/vite</a> · TypeScript · ★ 84,937 · +291 今日<br/>新一代前端工具链。速度极快！</p>
+<p><strong>#20</strong> · <a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a> · Python · ★ 101,215 · +858 今日<br/>仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-22 · 今日新上榜</title>
