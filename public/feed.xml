@@ -16,30 +16,30 @@
       <description>1. NVIDIA/NOCA — NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命…
 2. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
 3. deepseek-ai/3FS — 一款高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。
-4. kalil0321/reverse-api-engineer — 将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenC…
-5. google/skills — 适用于 Google 产品与技术的智能体技能
+4. google/skills — 适用于 Google 产品与技术的智能体技能
+5. sickn33/agentic-awesome-skills — 3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
 6. HKUDS/Vibe-Trading — Vibe-Trading：您的个人交易代理
 7. NVIDIA/garak — LLM 漏洞扫描仪
 8. google-research/harness2
 9. alibaba/open-code-review — 安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，…
 10. openhackai/OpenHack — 排名第一的开源渗透测试框架</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 8,569 · +2,494 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
-<p><strong>#2</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 8,157 · +2,300 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
-<p><strong>#3</strong> · <a href="https://github.com/deepseek-ai/3FS">deepseek-ai/3FS</a> · C++ · ★ 12,104 · +568 今日<br/>一款高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。</p>
-<p><strong>#4</strong> · <a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> · Python · ★ 7,712 · +457 今日<br/>将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。</p>
-<p><strong>#5</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 26,699 · +109 今日<br/>适用于 Google 产品与技术的智能体技能</p>
-<p><strong>#6</strong> · <a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a> · Python · ★ 42,369 · +829 今日<br/>Vibe-Trading：您的个人交易代理</p>
-<p><strong>#7</strong> · <a href="https://github.com/NVIDIA/garak">NVIDIA/garak</a> · Python · ★ 12,496 · +1,024 今日<br/>LLM 漏洞扫描仪</p>
-<p><strong>#8</strong> · <a href="https://github.com/google-research/harness2">google-research/harness2</a> · Python · ★ 32,360 · +516 今日</p>
-<p><strong>#9</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 59,966 · +55 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>
-<p><strong>#10</strong> · <a href="https://github.com/openhackai/OpenHack">openhackai/OpenHack</a> · TypeScript · ★ 4,919 · +1,088 今日<br/>排名第一的开源渗透测试框架</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 9,377 · +2,518 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
+<p><strong>#2</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 8,428 · +2,312 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
+<p><strong>#3</strong> · <a href="https://github.com/deepseek-ai/3FS">deepseek-ai/3FS</a> · C++ · ★ 12,251 · +568 今日<br/>一款高性能分布式文件系统，专为应对 AI 训练与推理工作负载的挑战而设计。</p>
+<p><strong>#4</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 26,817 · +117 今日<br/>适用于 Google 产品与技术的智能体技能</p>
+<p><strong>#5</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 54,315 · +828 今日<br/>3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#6</strong> · <a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a> · Python · ★ 42,609 · +838 今日<br/>Vibe-Trading：您的个人交易代理</p>
+<p><strong>#7</strong> · <a href="https://github.com/NVIDIA/garak">NVIDIA/garak</a> · Python · ★ 12,630 · +1,025 今日<br/>LLM 漏洞扫描仪</p>
+<p><strong>#8</strong> · <a href="https://github.com/google-research/harness2">google-research/harness2</a> · Python · ★ 32,603 · +510 今日</p>
+<p><strong>#9</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 60,094 · +63 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>
+<p><strong>#10</strong> · <a href="https://github.com/openhackai/OpenHack">openhackai/OpenHack</a> · TypeScript · ★ 5,177 · +1,089 今日<br/>排名第一的开源渗透测试框架</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-22 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-22</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. sickn33/agentic-awesome-skills — 3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
+      <description>1. sickn33/agentic-awesome-skills — 3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
 2. Leonxlnx/cinetic — 由代码生成的电影级发布影片与动态设计，由您的编码代理执导。
 3. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
 4. openhackai/OpenHack — 排名第一的开源渗透测试框架
@@ -49,7 +49,7 @@
 8. NVIDIA/garak — LLM 漏洞扫描仪
 9. scenario-labs/skills — 从任意 AI 智能体获取可直接投入生产的高质量图像、视频、音频和 3D 内容：具备选择合适模型、在投入前进行成本估算等技…
 10. affaan-m/ECC — 智能体效能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、本能、记忆、安全…</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#2</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 9,559 · +1,926 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
 <p><strong>#3</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 7,395 · +1,839 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
 <p><strong>#4</strong> · <a href="https://github.com/openhackai/OpenHack">openhackai/OpenHack</a> · TypeScript · ★ 4,438 · +1,134 今日<br/>排名第一的开源渗透测试框架</p>
@@ -97,7 +97,7 @@
 4. ag-ui-protocol/ag-ui — AG-UI：智能体-用户交互协议。将智能体引入前端应用。
 5. 1jehuang/jcode — 用 Rust 编写的高性能编码智能体框架，专为复杂的多智能体开发工作流而设计
 6. antirez/ds4 — DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎
-7. sickn33/agentic-awesome-skills — 3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
+7. sickn33/agentic-awesome-skills — 3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
 8. google-research/harness2
 9. SnailSploit/Claude-Red — claude-red 是一个为 Claude 技能系统精心打造的攻击性安全技能库。每个技能都是一个结构化的 SKILL.…
 10. fastrepl/anarlog — 一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的…</description>
@@ -107,7 +107,7 @@
 <p><strong>#4</strong> · <a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui-protocol/ag-ui</a> · TypeScript · ★ 23,288 · +91 今日<br/>AG-UI：智能体-用户交互协议。将智能体引入前端应用。</p>
 <p><strong>#5</strong> · <a href="https://github.com/1jehuang/jcode">1jehuang/jcode</a> · Rust · ★ 23,008 · +180 今日<br/>用 Rust 编写的高性能编码智能体框架，专为复杂的多智能体开发工作流而设计</p>
 <p><strong>#6</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 25,022 · +202 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
-<p><strong>#7</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,698 · +613 今日<br/>3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#7</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,698 · +613 今日<br/>3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#8</strong> · <a href="https://github.com/google-research/harness2">google-research/harness2</a> · Python · ★ 30,819 · +357 今日</p>
 <p><strong>#9</strong> · <a href="https://github.com/SnailSploit/Claude-Red">SnailSploit/Claude-Red</a> · Python · ★ 12,893 · +191 今日<br/>claude-red 是一个为 Claude 技能系统精心打造的攻击性安全技能库。每个技能都是一个结构化的 SKILL.md 文件，可为 Claude 提供针对特定攻击面的专家级方法论——从 SQL 注入到 Shellcode、从 EDR 规避到漏洞开发。</p>
 <p><strong>#10</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 11,666 · +532 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>]]></content:encoded>
@@ -119,7 +119,7 @@
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
 2. Leonxlnx/cinetic — 由代码生成的电影级发布影片与动态设计，由您的编码代理执导。
-3. sickn33/agentic-awesome-skills — 3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
+3. sickn33/agentic-awesome-skills — 3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
 4. HiveForensics-AI/knolo-core — AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，…
 5. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
 6. commaai/openpilot — openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。
@@ -129,7 +129,7 @@
 10. 0x4m4/hexstrike-ai — HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、…</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 2,813 · +329 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
 <p><strong>#2</strong> · <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a> · TypeScript · ★ 5,149 · +1,319 今日<br/>由代码生成的电影级发布影片与动态设计，由您的编码代理执导。</p>
-<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>3,899+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#4</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 418 · +12 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
 <p><strong>#5</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 352,949 · +1,170 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
 <p><strong>#6</strong> · <a href="https://github.com/commaai/openpilot">commaai/openpilot</a> · Python · ★ 66,156 · +383 今日<br/>openpilot 是一款用于机器人的操作系统。目前，它已为 300 多款受支持汽车的驾驶辅助系统提供了升级。</p>
