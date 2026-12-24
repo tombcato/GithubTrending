@@ -23,16 +23,16 @@
 8. vllm-project/vllm — 面向 LLM 的高吞吐量、内存高效推理与提供服务引擎
 9. n8n-io/n8n — 具备原生 AI 能力的公平代码工作流自动化平台。结合可视化构建与自定义代码，支持自托管或云端部署，提供 400 多种集成…
 10. electron/electron — 使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a> · Python · ★ 29,482 · +14 今日<br/>一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
-<p><strong>#2</strong> · <a href="https://github.com/pydantic/pydantic">pydantic/pydantic</a> · Python · ★ 30,149 · +34 今日<br/>使用 Python 类型提示进行数据验证</p>
-<p><strong>#3</strong> · <a href="https://github.com/apache/kafka">apache/kafka</a> · Java · ★ 34,451 · +17 今日<br/>Apache Kafka——分布式事件流媒体平台</p>
-<p><strong>#4</strong> · <a href="https://github.com/solidjs/solid">solidjs/solid</a> · TypeScript · ★ 37,190 · +1 今日<br/>一个用于构建用户界面的声明式、高效且灵活的 JavaScript 库。</p>
-<p><strong>#5</strong> · <a href="https://github.com/sveltejs/svelte">sveltejs/svelte</a> · JavaScript · ★ 90,236 · +24 今日<br/>为普通人打造的 Web 开发方案</p>
-<p><strong>#6</strong> · <a href="https://github.com/golang/go">golang/go</a> · Go · ★ 138,400 · +45 今日<br/>Go 编程语言</p>
-<p><strong>#7</strong> · <a href="https://github.com/dmlc/xgboost">dmlc/xgboost</a> · C++ · ★ 29,164 · +5 今日<br/>可扩展、可移植且分布式的梯度提升（GBDT、GBRT 或 GBM）库，支持 Python、R、Java、Scala、C 等多种语言。可在单机、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行。</p>
-<p><strong>#8</strong> · <a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a> · Python · ★ 99,422 · +55 今日<br/>面向 LLM 的高吞吐量、内存高效推理与提供服务引擎</p>
-<p><strong>#9</strong> · <a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a> · TypeScript · ★ 215,145 · +139 今日<br/>具备原生 AI 能力的公平代码工作流自动化平台。结合可视化构建与自定义代码，支持自托管或云端部署，提供 400 多种集成。</p>
-<p><strong>#10</strong> · <a href="https://github.com/electron/electron">electron/electron</a> · C++ · ★ 124,514 · +17 今日<br/>使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a> · Python · ★ 29,982 · +14 今日<br/>一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
+<p><strong>#2</strong> · <a href="https://github.com/pydantic/pydantic">pydantic/pydantic</a> · Python · ★ 30,394 · +34 今日<br/>使用 Python 类型提示进行数据验证</p>
+<p><strong>#3</strong> · <a href="https://github.com/apache/kafka">apache/kafka</a> · Java · ★ 34,529 · +17 今日<br/>Apache Kafka——分布式事件流媒体平台</p>
+<p><strong>#4</strong> · <a href="https://github.com/solidjs/solid">solidjs/solid</a> · TypeScript · ★ 37,271 · +1 今日<br/>一个用于构建用户界面的声明式、高效且灵活的 JavaScript 库。</p>
+<p><strong>#5</strong> · <a href="https://github.com/sveltejs/svelte">sveltejs/svelte</a> · JavaScript · ★ 90,306 · +24 今日<br/>为普通人打造的 Web 开发方案</p>
+<p><strong>#6</strong> · <a href="https://github.com/golang/go">golang/go</a> · Go · ★ 138,485 · +45 今日<br/>Go 编程语言</p>
+<p><strong>#7</strong> · <a href="https://github.com/dmlc/xgboost">dmlc/xgboost</a> · C++ · ★ 29,226 · +5 今日<br/>可扩展、可移植且分布式的梯度提升（GBDT、GBRT 或 GBM）库，支持 Python、R、Java、Scala、C 等多种语言。可在单机、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行。</p>
+<p><strong>#8</strong> · <a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a> · Python · ★ 99,504 · +55 今日<br/>面向 LLM 的高吞吐量、内存高效推理与提供服务引擎</p>
+<p><strong>#9</strong> · <a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a> · TypeScript · ★ 215,319 · +139 今日<br/>具备原生 AI 能力的公平代码工作流自动化平台。结合可视化构建与自定义代码，支持自托管或云端部署，提供 400 多种集成。</p>
+<p><strong>#10</strong> · <a href="https://github.com/electron/electron">electron/electron</a> · C++ · ★ 124,598 · +17 今日<br/>使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-23 · GitHub Trending 中文榜</title>
