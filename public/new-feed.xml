@@ -6,8 +6,52 @@
     <description>每日 GitHub Trending 今日新上榜项目（昨日日榜未出现、今日新进入）</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/new-feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-24 · 今日新上榜</title>
+      <link>https://tombcato.github.io/GithubTrending/?new=1</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-24</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. mlflow/mlflow — 一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 …
+2. pydantic/pydantic — 使用 Python 类型提示进行数据验证
+3. apache/kafka — Apache Kafka——分布式事件流媒体平台
+4. solidjs/solid — 一个用于构建用户界面的声明式、高效且灵活的 JavaScript 库。
+5. sveltejs/svelte — 为普通人打造的 Web 开发方案
+6. golang/go — Go 编程语言
+7. dmlc/xgboost — 可扩展、可移植且分布式的梯度提升（GBDT、GBRT 或 GBM）库，支持 Python、R、Java、Scala、C …
+8. vllm-project/vllm — 面向 LLM 的高吞吐量、内存高效推理与提供服务引擎
+9. n8n-io/n8n — 具备原生 AI 能力的公平代码工作流自动化平台。结合可视化构建与自定义代码，支持自托管或云端部署，提供 400 多种集成…
+10. electron/electron — 使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用
+11. eslint/eslint — 查找并修复 JavaScript 代码中的问题。
+12. ruvnet/RuView — π RuView 将普通 WiFi 信号转化为实时空间智能、生命体征监测与存在检测——全程无需任何视频像素。
+13. gohugoio/hugo — 全球构建网站速度最快的框架。
+14. mongodb/mongo — MongoDB 数据库
+15. keycloak/keycloak — 面向现代应用和服务的开源身份与访问管理解决方案
+16. kalil0321/reverse-api-engineer — 将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenC…
+17. appwrite/appwrite — 面向智能体与开发者的开源云平台。涵盖身份验证、数据库、存储、函数、消息传递、托管、实时通信、WAF 等功能。
+18. mrdoob/three.js — JavaScript 3D 库。
+19. evanw/esbuild — 一款极快的 Web 打包工具</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a> · Python · ★ 29,482 · +14 今日<br/>一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
+<p><strong>#2</strong> · <a href="https://github.com/pydantic/pydantic">pydantic/pydantic</a> · Python · ★ 30,149 · +34 今日<br/>使用 Python 类型提示进行数据验证</p>
+<p><strong>#3</strong> · <a href="https://github.com/apache/kafka">apache/kafka</a> · Java · ★ 34,451 · +17 今日<br/>Apache Kafka——分布式事件流媒体平台</p>
+<p><strong>#4</strong> · <a href="https://github.com/solidjs/solid">solidjs/solid</a> · TypeScript · ★ 37,190 · +1 今日<br/>一个用于构建用户界面的声明式、高效且灵活的 JavaScript 库。</p>
+<p><strong>#5</strong> · <a href="https://github.com/sveltejs/svelte">sveltejs/svelte</a> · JavaScript · ★ 90,236 · +24 今日<br/>为普通人打造的 Web 开发方案</p>
+<p><strong>#6</strong> · <a href="https://github.com/golang/go">golang/go</a> · Go · ★ 138,400 · +45 今日<br/>Go 编程语言</p>
+<p><strong>#7</strong> · <a href="https://github.com/dmlc/xgboost">dmlc/xgboost</a> · C++ · ★ 29,164 · +5 今日<br/>可扩展、可移植且分布式的梯度提升（GBDT、GBRT 或 GBM）库，支持 Python、R、Java、Scala、C 等多种语言。可在单机、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行。</p>
+<p><strong>#8</strong> · <a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a> · Python · ★ 99,422 · +55 今日<br/>面向 LLM 的高吞吐量、内存高效推理与提供服务引擎</p>
+<p><strong>#9</strong> · <a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a> · TypeScript · ★ 215,145 · +139 今日<br/>具备原生 AI 能力的公平代码工作流自动化平台。结合可视化构建与自定义代码，支持自托管或云端部署，提供 400 多种集成。</p>
+<p><strong>#10</strong> · <a href="https://github.com/electron/electron">electron/electron</a> · C++ · ★ 124,514 · +17 今日<br/>使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用</p>
+<p><strong>#11</strong> · <a href="https://github.com/eslint/eslint">eslint/eslint</a> · JavaScript · ★ 27,776 · +4 今日<br/>查找并修复 JavaScript 代码中的问题。</p>
+<p><strong>#12</strong> · <a href="https://github.com/ruvnet/RuView">ruvnet/RuView</a> · Rust · ★ 110,066 · +649 今日<br/>π RuView 将普通 WiFi 信号转化为实时空间智能、生命体征监测与存在检测——全程无需任何视频像素。</p>
+<p><strong>#13</strong> · <a href="https://github.com/gohugoio/hugo">gohugoio/hugo</a> · Go · ★ 90,874 · +14 今日<br/>全球构建网站速度最快的框架。</p>
+<p><strong>#15</strong> · <a href="https://github.com/mongodb/mongo">mongodb/mongo</a> · C++ · ★ 28,781 · +7 今日<br/>MongoDB 数据库</p>
+<p><strong>#16</strong> · <a href="https://github.com/keycloak/keycloak">keycloak/keycloak</a> · Java · ★ 38,584 · +23 今日<br/>面向现代应用和服务的开源身份与访问管理解决方案</p>
+<p><strong>#17</strong> · <a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> · Python · ★ 8,641 · +851 今日<br/>将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。</p>
+<p><strong>#20</strong> · <a href="https://github.com/appwrite/appwrite">appwrite/appwrite</a> · TypeScript · ★ 59,222 · +34 今日<br/>面向智能体与开发者的开源云平台。涵盖身份验证、数据库、存储、函数、消息传递、托管、实时通信、WAF 等功能。</p>
+<p><strong>#22</strong> · <a href="https://github.com/mrdoob/three.js">mrdoob/three.js</a> · JavaScript · ★ 122,287 · +150 今日<br/>JavaScript 3D 库。</p>
+<p><strong>#23</strong> · <a href="https://github.com/evanw/esbuild">evanw/esbuild</a> · Go · ★ 40,315 · +4 今日<br/>一款极快的 Web 打包工具</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-23 · 今日新上榜</title>
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
@@ -39,9 +83,9 @@
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-22</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. sickn33/agentic-awesome-skills — 3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
+      <description>1. sickn33/agentic-awesome-skills — 3,925+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini C…
 2. anomalyco/rune — Rune：原生 UI 框架</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,925+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#14</strong> · <a href="https://github.com/anomalyco/rune">anomalyco/rune</a> · Rust · ★ 13,754 · +221 今日<br/>Rune：原生 UI 框架</p>]]></content:encoded>
     </item>
     <item>
@@ -90,7 +134,7 @@
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-19</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
-2. sickn33/agentic-awesome-skills — 3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
+2. sickn33/agentic-awesome-skills — 3,925+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini C…
 3. HiveForensics-AI/knolo-core — AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，…
 4. antirez/ds4 — DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎
 5. 0x4m4/hexstrike-ai — HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、…
@@ -98,7 +142,7 @@
 7. immich-app/immich — 高性能、可自托管的照片与视频管理解决方案。
 8. HKUDS/Vibe-Trading — Vibe-Trading：您的个人交易代理</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 2,813 · +329 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
-<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>3,913+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>3,925+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#4</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 418 · +12 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
 <p><strong>#9</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 24,830 · +95 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
 <p><strong>#10</strong> · <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> · Python · ★ 15,670 · +334 今日<br/>HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，实现自动化渗透测试、漏洞发现、赏金漏洞自动化及安全研究。它无缝连接了 LLM 与现实世界中的攻击性安全能力。</p>
@@ -168,14 +212,14 @@
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-15</guid>
       <pubDate>Mon, 14 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. heygen-com/hyperframes — 开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用编辑素材…
-2. horizon-rust/horizon — 用 Rust 重写的 Minecraft 26.3。
+2. horizon-rust/horizon — Minecraft 26.4 的 Rust 重写版本。
 3. openai/skills — Codex 技能目录
 4. Alishahryar1/free-claude-code — 通过终端、应用、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi …
 5. qbittorrent/qBittorrent — qBittorrent BitTorrent 客户端
 6. openai/openai-cookbook — OpenAI API 使用示例与指南
 7. Genymobile/scrcpy — 显示并控制您的 Android 设备</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a> · TypeScript · ★ 105,518 · +1,514 今日<br/>开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用编辑素材、创建和重制任意视频。编写 HTML，渲染 MP4。由 HeyGen 打造。</p>
-<p><strong>#4</strong> · <a href="https://github.com/horizon-rust/horizon">horizon-rust/horizon</a> · Rust · ★ 13,376 · +85 今日<br/>用 Rust 重写的 Minecraft 26.3。</p>
+<p><strong>#4</strong> · <a href="https://github.com/horizon-rust/horizon">horizon-rust/horizon</a> · Rust · ★ 13,376 · +85 今日<br/>Minecraft 26.4 的 Rust 重写版本。</p>
 <p><strong>#5</strong> · <a href="https://github.com/openai/skills">openai/skills</a> · Python · ★ 30,094 · +95 今日<br/>Codex 技能目录</p>
 <p><strong>#6</strong> · <a href="https://github.com/Alishahryar1/free-claude-code">Alishahryar1/free-claude-code</a> · Python · ★ 80,297 · +496 今日<br/>通过终端、应用、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（及其他 6 种框架）（13 亿+ 免费令牌），现在还支持通过浏览器使用原生浏览器会话（多框架 + 多模型），功能类似 OpenClaw（支持语音 + 符合服务条款）。</p>
 <p><strong>#11</strong> · <a href="https://github.com/qbittorrent/qBittorrent">qbittorrent/qBittorrent</a> · C++ · ★ 42,727 · +45 今日<br/>qBittorrent BitTorrent 客户端</p>

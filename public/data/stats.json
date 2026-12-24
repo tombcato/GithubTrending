@@ -192,10 +192,10 @@
     "lastDate": "2026-12-18"
   },
   "Leonxlnx/cinetic": {
-    "days": 7,
-    "streak": 7,
+    "days": 6,
+    "streak": 0,
     "bestRank": 1,
-    "lastDate": "2026-12-24"
+    "lastDate": "2026-12-23"
   },
   "php/php-src": {
     "days": 1,
@@ -210,10 +210,10 @@
     "lastDate": "2026-12-18"
   },
   "fastrepl/anarlog": {
-    "days": 7,
-    "streak": 7,
+    "days": 6,
+    "streak": 0,
     "bestRank": 5,
-    "lastDate": "2026-12-24"
+    "lastDate": "2026-12-23"
   },
   "NVIDIA/physicsnemo": {
     "days": 2,
@@ -222,10 +222,10 @@
     "lastDate": "2026-12-19"
   },
   "google/GNM": {
-    "days": 6,
-    "streak": 6,
+    "days": 5,
+    "streak": 0,
     "bestRank": 1,
-    "lastDate": "2026-12-24"
+    "lastDate": "2026-12-23"
   },
   "sickn33/agentic-awesome-skills": {
     "days": 4,
@@ -264,10 +264,10 @@
     "lastDate": "2026-12-20"
   },
   "HKUDS/Vibe-Trading": {
-    "days": 5,
-    "streak": 4,
-    "bestRank": 5,
-    "lastDate": "2026-12-24"
+    "days": 4,
+    "streak": 0,
+    "bestRank": 6,
+    "lastDate": "2026-12-23"
   },
   "ag-ui-protocol/ag-ui": {
     "days": 1,
@@ -276,16 +276,16 @@
     "lastDate": "2026-12-20"
   },
   "1jehuang/jcode": {
-    "days": 5,
-    "streak": 5,
+    "days": 4,
+    "streak": 0,
     "bestRank": 5,
-    "lastDate": "2026-12-24"
+    "lastDate": "2026-12-23"
   },
   "google-research/harness2": {
-    "days": 3,
-    "streak": 2,
-    "bestRank": 7,
-    "lastDate": "2026-12-24"
+    "days": 2,
+    "streak": 0,
+    "bestRank": 8,
+    "lastDate": "2026-12-23"
   },
   "SnailSploit/Claude-Red": {
     "days": 1,
@@ -294,10 +294,10 @@
     "lastDate": "2026-12-20"
   },
   "openhackai/OpenHack": {
-    "days": 5,
-    "streak": 5,
+    "days": 4,
+    "streak": 0,
     "bestRank": 3,
-    "lastDate": "2026-12-24"
+    "lastDate": "2026-12-23"
   },
   "debpalash/VoiceStudio": {
     "days": 3,
@@ -306,10 +306,10 @@
     "lastDate": "2026-12-22"
   },
   "NVIDIA/garak": {
-    "days": 4,
-    "streak": 4,
-    "bestRank": 6,
-    "lastDate": "2026-12-24"
+    "days": 3,
+    "streak": 0,
+    "bestRank": 7,
+    "lastDate": "2026-12-23"
   },
   "scenario-labs/skills": {
     "days": 2,
@@ -330,10 +330,10 @@
     "lastDate": "2026-12-22"
   },
   "deepseek-ai/3FS": {
-    "days": 4,
-    "streak": 4,
+    "days": 3,
+    "streak": 0,
     "bestRank": 3,
-    "lastDate": "2026-12-24"
+    "lastDate": "2026-12-23"
   },
   "ZhuLinsen/daily_stock_analysis": {
     "days": 2,
@@ -342,10 +342,10 @@
     "lastDate": "2026-12-22"
   },
   "MengTo/Skills": {
-    "days": 4,
-    "streak": 4,
-    "bestRank": 10,
-    "lastDate": "2026-12-24"
+    "days": 3,
+    "streak": 0,
+    "bestRank": 11,
+    "lastDate": "2026-12-23"
   },
   "anomalyco/rune": {
     "days": 1,
@@ -360,51 +360,165 @@
     "lastDate": "2026-12-24"
   },
   "google/skills": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 4,
-    "lastDate": "2026-12-24"
+    "lastDate": "2026-12-23"
   },
   "alibaba/open-code-review": {
     "days": 2,
     "streak": 2,
-    "bestRank": 8,
+    "bestRank": 9,
     "lastDate": "2026-12-24"
   },
   "twbs/bootstrap": {
-    "days": 2,
-    "streak": 2,
-    "bestRank": 12,
-    "lastDate": "2026-12-24"
+    "days": 1,
+    "streak": 0,
+    "bestRank": 13,
+    "lastDate": "2026-12-23"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "days": 2,
     "streak": 2,
-    "bestRank": 13,
+    "bestRank": 14,
     "lastDate": "2026-12-24"
   },
   "earendil-works/pi": {
     "days": 2,
     "streak": 2,
-    "bestRank": 15,
-    "lastDate": "2026-12-24"
-  },
-  "Jakubantalik/transitions.dev": {
-    "days": 2,
-    "streak": 2,
     "bestRank": 16,
     "lastDate": "2026-12-24"
   },
+  "Jakubantalik/transitions.dev": {
+    "days": 1,
+    "streak": 0,
+    "bestRank": 17,
+    "lastDate": "2026-12-23"
+  },
   "vitejs/vite": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
+    "bestRank": 18,
+    "lastDate": "2026-12-23"
+  },
+  "hacksider/Deep-Live-Cam": {
+    "days": 1,
+    "streak": 0,
+    "bestRank": 20,
+    "lastDate": "2026-12-23"
+  },
+  "mlflow/mlflow": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 1,
+    "lastDate": "2026-12-24"
+  },
+  "pydantic/pydantic": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 2,
+    "lastDate": "2026-12-24"
+  },
+  "apache/kafka": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 3,
+    "lastDate": "2026-12-24"
+  },
+  "solidjs/solid": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 4,
+    "lastDate": "2026-12-24"
+  },
+  "sveltejs/svelte": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 5,
+    "lastDate": "2026-12-24"
+  },
+  "golang/go": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 6,
+    "lastDate": "2026-12-24"
+  },
+  "dmlc/xgboost": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 7,
+    "lastDate": "2026-12-24"
+  },
+  "vllm-project/vllm": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 8,
+    "lastDate": "2026-12-24"
+  },
+  "n8n-io/n8n": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 9,
+    "lastDate": "2026-12-24"
+  },
+  "electron/electron": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 10,
+    "lastDate": "2026-12-24"
+  },
+  "eslint/eslint": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 11,
+    "lastDate": "2026-12-24"
+  },
+  "ruvnet/RuView": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 12,
+    "lastDate": "2026-12-24"
+  },
+  "gohugoio/hugo": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 13,
+    "lastDate": "2026-12-24"
+  },
+  "mongodb/mongo": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 15,
+    "lastDate": "2026-12-24"
+  },
+  "keycloak/keycloak": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 16,
+    "lastDate": "2026-12-24"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "days": 1,
+    "streak": 1,
     "bestRank": 17,
     "lastDate": "2026-12-24"
   },
-  "hacksider/Deep-Live-Cam": {
-    "days": 2,
-    "streak": 2,
-    "bestRank": 19,
+  "appwrite/appwrite": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 20,
+    "lastDate": "2026-12-24"
+  },
+  "mrdoob/three.js": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 22,
+    "lastDate": "2026-12-24"
+  },
+  "evanw/esbuild": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 23,
     "lastDate": "2026-12-24"
   }
 }
