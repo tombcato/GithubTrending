@@ -551,34 +551,40 @@
     "bestRank": 13,
     "lastDate": "2026-12-25"
   },
-  "pingdotgg/t3code": {
+  "DenisSergeevitch/ex-ussr-kinship-research": {
     "days": 1,
     "streak": 1,
     "bestRank": 14,
     "lastDate": "2026-12-25"
   },
-  "anthropics/sandbox-runtime": {
+  "pingdotgg/t3code": {
     "days": 1,
     "streak": 1,
     "bestRank": 15,
     "lastDate": "2026-12-25"
   },
-  "pydantic/monty": {
+  "anthropics/sandbox-runtime": {
     "days": 1,
     "streak": 1,
     "bestRank": 16,
     "lastDate": "2026-12-25"
   },
-  "Thysrael/Horizon": {
+  "pydantic/monty": {
     "days": 1,
     "streak": 1,
     "bestRank": 17,
     "lastDate": "2026-12-25"
   },
-  "x119/OpenIHU": {
+  "Thysrael/Horizon": {
     "days": 1,
     "streak": 1,
     "bestRank": 18,
+    "lastDate": "2026-12-25"
+  },
+  "x119/OpenIHU": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 19,
     "lastDate": "2026-12-25"
   }
 }
