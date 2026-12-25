@@ -6,8 +6,34 @@
     <description>每日 GitHub Trending 榜单，附机器翻译的中文简介</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Thu, 24 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-26 · GitHub Trending 中文榜</title>
+      <link>https://tombcato.github.io/GithubTrending/</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-26</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agen…
+2. google-gemini/demolab — 用于构建和复现 Gemini 模型演示所需的技能、提示和脚本
+3. alibaba/open-code-review — 安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，…
+4. mlflow/mlflow — 一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 …
+5. nextlevelbuilder/ui-ux-pro-max-skill — 一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。
+6. kalil0321/reverse-api-engineer — 将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenC…
+7. Gamer92000/echo-dot-assist — 将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assista…
+8. ccch1mneyyy/dsh-TUI — DSH&apos;s officially top-recommended TUI plugin — high performan…
+9. pydantic/monty — 一个用 Rust 编写的、用于运行 AI 生成代码的安全 Python 沙箱。
+10. armanlife/arman-vpn-client — 适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 …</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a> · Dart · ★ 77,349 · +2,386 今日<br/>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p>
+<p><strong>#2</strong> · <a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a> · JavaScript · ★ 10,039 · +882 今日<br/>用于构建和复现 Gemini 模型演示所需的技能、提示和脚本</p>
+<p><strong>#3</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 61,189 · +455 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>
+<p><strong>#4</strong> · <a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a> · Python · ★ 30,238 · +95 今日<br/>一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
+<p><strong>#5</strong> · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> · Python · ★ 171,475 · +1,963 今日<br/>一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。</p>
+<p><strong>#6</strong> · <a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> · Python · ★ 11,221 · +1,522 今日<br/>将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。</p>
+<p><strong>#7</strong> · <a href="https://github.com/Gamer92000/echo-dot-assist">Gamer92000/echo-dot-assist</a> · C · ★ 3,652 · +293 今日<br/>将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小巧的 C 守护进程取代 Alexa，该进程通过 ESPHome 或 Wyoming 进行通信。借助 Music Assistant 实现多房间音乐播放，支持蓝牙音箱与代理，无需云端。</p>
+<p><strong>#8</strong> · <a href="https://github.com/ccch1mneyyy/dsh-TUI">ccch1mneyyy/dsh-TUI</a> · TypeScript · ★ 9,601 · +55 今日<br/>DSH&#39;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p>
+<p><strong>#9</strong> · <a href="https://github.com/pydantic/monty">pydantic/monty</a> · Rust · ★ 10,136 · +281 今日<br/>一个用 Rust 编写的、用于运行 AI 生成代码的安全 Python 沙箱。</p>
+<p><strong>#10</strong> · <a href="https://github.com/armanlife/arman-vpn-client">armanlife/arman-vpn-client</a> · Go · ★ 2,369 · +396 今日<br/>适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-25 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>

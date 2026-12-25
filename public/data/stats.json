@@ -211,7 +211,7 @@
   },
   "fastrepl/anarlog": {
     "days": 7,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 5,
     "lastDate": "2026-12-25"
   },
@@ -355,21 +355,21 @@
   },
   "NVIDIA/NOCA": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 1,
     "lastDate": "2026-12-25"
   },
   "google/skills": {
     "days": 2,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 3,
     "lastDate": "2026-12-25"
   },
   "alibaba/open-code-review": {
-    "days": 3,
-    "streak": 3,
-    "bestRank": 9,
-    "lastDate": "2026-12-25"
+    "days": 4,
+    "streak": 4,
+    "bestRank": 3,
+    "lastDate": "2026-12-26"
   },
   "twbs/bootstrap": {
     "days": 1,
@@ -378,14 +378,14 @@
     "lastDate": "2026-12-23"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "days": 3,
-    "streak": 3,
+    "days": 4,
+    "streak": 4,
     "bestRank": 1,
-    "lastDate": "2026-12-25"
+    "lastDate": "2026-12-26"
   },
   "earendil-works/pi": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 5,
     "lastDate": "2026-12-25"
   },
@@ -403,15 +403,15 @@
   },
   "hacksider/Deep-Live-Cam": {
     "days": 2,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 9,
     "lastDate": "2026-12-25"
   },
   "mlflow/mlflow": {
-    "days": 1,
-    "streak": 0,
+    "days": 2,
+    "streak": 1,
     "bestRank": 1,
-    "lastDate": "2026-12-24"
+    "lastDate": "2026-12-26"
   },
   "pydantic/pydantic": {
     "days": 1,
@@ -498,10 +498,10 @@
     "lastDate": "2026-12-24"
   },
   "kalil0321/reverse-api-engineer": {
-    "days": 2,
-    "streak": 2,
-    "bestRank": 7,
-    "lastDate": "2026-12-25"
+    "days": 3,
+    "streak": 3,
+    "bestRank": 6,
+    "lastDate": "2026-12-26"
   },
   "appwrite/appwrite": {
     "days": 1,
@@ -522,69 +522,105 @@
     "lastDate": "2026-12-24"
   },
   "google-gemini/demolab": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 2,
-    "lastDate": "2026-12-25"
+    "lastDate": "2026-12-26"
   },
   "stablyai/orca": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 6,
     "lastDate": "2026-12-25"
   },
   "f/prompts.chat": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 8,
     "lastDate": "2026-12-25"
   },
   "BerriAI/litellm": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 11,
-    "lastDate": "2026-12-25"
+    "lastDate": "2026-12-26"
   },
   "anthropics/skills": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 13,
     "lastDate": "2026-12-25"
   },
   "DenisSergeevitch/ex-ussr-kinship-research": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 14,
     "lastDate": "2026-12-25"
   },
   "pingdotgg/t3code": {
-    "days": 1,
-    "streak": 1,
-    "bestRank": 15,
-    "lastDate": "2026-12-25"
+    "days": 2,
+    "streak": 2,
+    "bestRank": 14,
+    "lastDate": "2026-12-26"
   },
   "anthropics/sandbox-runtime": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 16,
     "lastDate": "2026-12-25"
   },
   "pydantic/monty": {
-    "days": 1,
-    "streak": 1,
-    "bestRank": 17,
-    "lastDate": "2026-12-25"
+    "days": 2,
+    "streak": 2,
+    "bestRank": 9,
+    "lastDate": "2026-12-26"
   },
   "Thysrael/Horizon": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 18,
     "lastDate": "2026-12-25"
   },
   "x119/OpenIHU": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 19,
     "lastDate": "2026-12-25"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 1,
+    "lastDate": "2026-12-26"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 7,
+    "lastDate": "2026-12-26"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 8,
+    "lastDate": "2026-12-26"
+  },
+  "armanlife/arman-vpn-client": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 10,
+    "lastDate": "2026-12-26"
+  },
+  "thesysdev/openui": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 11,
+    "lastDate": "2026-12-26"
+  },
+  "0x0funky/agent-sprite-forge": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 13,
+    "lastDate": "2026-12-26"
   }
 }

@@ -6,8 +6,28 @@
     <description>每日 GitHub Trending 今日新上榜项目（昨日日榜未出现、今日新进入）</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Thu, 24 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/new-feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-26 · 今日新上榜</title>
+      <link>https://tombcato.github.io/GithubTrending/?new=1</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-26</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agen…
+2. mlflow/mlflow — 一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 …
+3. Gamer92000/echo-dot-assist — 将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assista…
+4. ccch1mneyyy/dsh-TUI — DSH&apos;s officially top-recommended TUI plugin — high performan…
+5. armanlife/arman-vpn-client — 适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 …
+6. thesysdev/openui — 生成式 UI 开放标准
+7. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a> · Dart · ★ 77,349 · +2,386 今日<br/>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p>
+<p><strong>#4</strong> · <a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a> · Python · ★ 30,238 · +95 今日<br/>一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
+<p><strong>#7</strong> · <a href="https://github.com/Gamer92000/echo-dot-assist">Gamer92000/echo-dot-assist</a> · C · ★ 3,652 · +293 今日<br/>将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小巧的 C 守护进程取代 Alexa，该进程通过 ESPHome 或 Wyoming 进行通信。借助 Music Assistant 实现多房间音乐播放，支持蓝牙音箱与代理，无需云端。</p>
+<p><strong>#8</strong> · <a href="https://github.com/ccch1mneyyy/dsh-TUI">ccch1mneyyy/dsh-TUI</a> · TypeScript · ★ 9,601 · +55 今日<br/>DSH&#39;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p>
+<p><strong>#10</strong> · <a href="https://github.com/armanlife/arman-vpn-client">armanlife/arman-vpn-client</a> · Go · ★ 2,369 · +396 今日<br/>适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。</p>
+<p><strong>#11</strong> · <a href="https://github.com/thesysdev/openui">thesysdev/openui</a> · TypeScript · ★ 25,792 · +301 今日<br/>生成式 UI 开放标准</p>
+<p><strong>#13</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 7,317 · +127 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-25 · 今日新上榜</title>
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
@@ -98,7 +118,7 @@
 5. twbs/bootstrap — 最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。
 6. nextlevelbuilder/ui-ux-pro-max-skill — 一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。
 7. earendil-works/pi — AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI
-8. Jakubantalik/transitions.dev — UI 动效智能体，一个包含 43 多种精心设计的过渡效果的库，是一项能融入您工作流程的技能。
+8. Jakubantalik/transitions.dev — UI 动效智能体，一个包含 66 多个精心设计的转场和技能库，可适配您的工作流程。
 9. vitejs/vite — 新一代前端工具链。速度极快！
 10. hacksider/Deep-Live-Cam — 仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 10,250 · +2,976 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
@@ -108,7 +128,7 @@
 <p><strong>#13</strong> · <a href="https://github.com/twbs/bootstrap">twbs/bootstrap</a> · JavaScript · ★ 175,549 · +310 今日<br/>最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。</p>
 <p><strong>#14</strong> · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> · Python · ★ 168,018 · +1,255 今日<br/>一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。</p>
 <p><strong>#16</strong> · <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> · TypeScript · ★ 128,813 · +534 今日<br/>AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI</p>
-<p><strong>#17</strong> · <a href="https://github.com/Jakubantalik/transitions.dev">Jakubantalik/transitions.dev</a> · HTML · ★ 7,729 · +495 今日<br/>UI 动效智能体，一个包含 43 多种精心设计的过渡效果的库，是一项能融入您工作流程的技能。</p>
+<p><strong>#17</strong> · <a href="https://github.com/Jakubantalik/transitions.dev">Jakubantalik/transitions.dev</a> · HTML · ★ 7,729 · +495 今日<br/>UI 动效智能体，一个包含 66 多个精心设计的转场和技能库，可适配您的工作流程。</p>
 <p><strong>#18</strong> · <a href="https://github.com/vitejs/vite">vitejs/vite</a> · TypeScript · ★ 84,937 · +291 今日<br/>新一代前端工具链。速度极快！</p>
 <p><strong>#20</strong> · <a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a> · Python · ★ 101,215 · +858 今日<br/>仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</p>]]></content:encoded>
     </item>
