@@ -23,16 +23,16 @@
 8. f/prompts.chat — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect…
 9. hacksider/Deep-Live-Cam — 仅需单张图像即可实现实时人脸替换与一键式视频深度伪造
 10. alibaba/open-code-review — 安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，…</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> · Python · ★ 169,696 · +1,267 今日<br/>一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。</p>
-<p><strong>#2</strong> · <a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a> · JavaScript · ★ 9,230 · +550 今日<br/>用于构建和复现 Gemini 模型演示所需的技能、提示和脚本</p>
-<p><strong>#3</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 27,345 · +265 今日<br/>适用于 Google 产品与技术的智能体技能</p>
-<p><strong>#4</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 12,069 · +1,654 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
-<p><strong>#5</strong> · <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> · TypeScript · ★ 129,320 · +424 今日<br/>AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI</p>
-<p><strong>#6</strong> · <a href="https://github.com/stablyai/orca">stablyai/orca</a> · TypeScript · ★ 210,429 · +3,015 今日<br/>Orca 让你可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一整套机器人。支持桌面端、移动端和远程运行时。</p>
-<p><strong>#7</strong> · <a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> · Python · ★ 9,704 · +851 今日<br/>将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。</p>
-<p><strong>#8</strong> · <a href="https://github.com/f/prompts.chat">f/prompts.chat</a> · MDX · ★ 180,965 · +146 今日<br/>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p>
-<p><strong>#9</strong> · <a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a> · Python · ★ 101,775 · +447 今日<br/>仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</p>
-<p><strong>#10</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 60,763 · +440 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> · Python · ★ 170,061 · +1,251 今日<br/>一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。</p>
+<p><strong>#2</strong> · <a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a> · JavaScript · ★ 9,404 · +560 今日<br/>用于构建和复现 Gemini 模型演示所需的技能、提示和脚本</p>
+<p><strong>#3</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 27,455 · +267 今日<br/>适用于 Google 产品与技术的智能体技能</p>
+<p><strong>#4</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 12,318 · +1,669 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
+<p><strong>#5</strong> · <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> · TypeScript · ★ 129,401 · +422 今日<br/>AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI</p>
+<p><strong>#6</strong> · <a href="https://github.com/stablyai/orca">stablyai/orca</a> · TypeScript · ★ 210,827 · +3,035 今日<br/>Orca 让你可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一整套机器人。支持桌面端、移动端和远程运行时。</p>
+<p><strong>#7</strong> · <a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> · Python · ★ 10,019 · +986 今日<br/>将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。</p>
+<p><strong>#8</strong> · <a href="https://github.com/f/prompts.chat">f/prompts.chat</a> · MDX · ★ 181,123 · +127 今日<br/>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p>
+<p><strong>#9</strong> · <a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a> · Python · ★ 101,917 · +450 今日<br/>仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</p>
+<p><strong>#10</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 60,855 · +444 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-24 · GitHub Trending 中文榜</title>

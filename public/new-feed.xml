@@ -26,19 +26,19 @@
 11. pydantic/monty — 一个用 Rust 编写的、用于运行 AI 生成代码的安全 Python 沙箱。
 12. Thysrael/Horizon — 📡 Your own AI-powered news radar. Generates daily briefings…
 13. x119/OpenIHU — Take control of your Volvo.</description>
-      <content:encoded><![CDATA[<p><strong>#2</strong> · <a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a> · JavaScript · ★ 9,230 · +550 今日<br/>用于构建和复现 Gemini 模型演示所需的技能、提示和脚本</p>
-<p><strong>#3</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 27,345 · +265 今日<br/>适用于 Google 产品与技术的智能体技能</p>
-<p><strong>#6</strong> · <a href="https://github.com/stablyai/orca">stablyai/orca</a> · TypeScript · ★ 210,429 · +3,015 今日<br/>Orca 让你可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一整套机器人。支持桌面端、移动端和远程运行时。</p>
-<p><strong>#8</strong> · <a href="https://github.com/f/prompts.chat">f/prompts.chat</a> · MDX · ★ 180,965 · +146 今日<br/>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p>
-<p><strong>#9</strong> · <a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a> · Python · ★ 101,775 · +447 今日<br/>仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</p>
-<p><strong>#11</strong> · <a href="https://github.com/BerriAI/litellm">BerriAI/litellm</a> · Python · ★ 65,741 · +80 今日<br/>速度最快、体积最轻的 AI 网关。Rust 核心 + Python SDK。以 OpenAI（或原生）格式调用 100+ 个 LLM API，支持成本追踪、防护机制、负载均衡与日志记录 [Bedrock、Azure、OpenAI、Anthropic、VertexAI、vLLM、Nvidia NIM]</p>
-<p><strong>#12</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 14,051 · +378 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>
-<p><strong>#13</strong> · <a href="https://github.com/anthropics/skills">anthropics/skills</a> · Python · ★ 211,742 · +417 今日<br/>智能体技能的公共代码库。</p>
-<p><strong>#14</strong> · <a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> · TypeScript · ★ 110,718 · +1,050 今日<br/>从任意电脑或手机控制 Claude Code、Codex 等的最佳方式。</p>
-<p><strong>#15</strong> · <a href="https://github.com/anthropics/sandbox-runtime">anthropics/sandbox-runtime</a> · TypeScript · ★ 8,279 · +429 今日<br/>一款轻量级沙箱化工具，可在操作系统层面为任意进程强制执行文件系统和网络限制，且无需使用容器。</p>
-<p><strong>#16</strong> · <a href="https://github.com/pydantic/monty">pydantic/monty</a> · Rust · ★ 9,811 · +124 今日<br/>一个用 Rust 编写的、用于运行 AI 生成代码的安全 Python 沙箱。</p>
-<p><strong>#17</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 16,807 · +360 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
-<p><strong>#18</strong> · <a href="https://github.com/x119/OpenIHU">x119/OpenIHU</a> · Python · ★ 208 · +37 今日<br/>Take control of your Volvo.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#2</strong> · <a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a> · JavaScript · ★ 9,404 · +560 今日<br/>用于构建和复现 Gemini 模型演示所需的技能、提示和脚本</p>
+<p><strong>#3</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 27,455 · +267 今日<br/>适用于 Google 产品与技术的智能体技能</p>
+<p><strong>#6</strong> · <a href="https://github.com/stablyai/orca">stablyai/orca</a> · TypeScript · ★ 210,827 · +3,035 今日<br/>Orca 让你可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一整套机器人。支持桌面端、移动端和远程运行时。</p>
+<p><strong>#8</strong> · <a href="https://github.com/f/prompts.chat">f/prompts.chat</a> · MDX · ★ 181,123 · +127 今日<br/>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p>
+<p><strong>#9</strong> · <a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a> · Python · ★ 101,917 · +450 今日<br/>仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</p>
+<p><strong>#11</strong> · <a href="https://github.com/BerriAI/litellm">BerriAI/litellm</a> · Python · ★ 65,781 · +75 今日<br/>速度最快、体积最轻的 AI 网关。Rust 核心 + Python SDK。以 OpenAI（或原生）格式调用 100+ 个 LLM API，支持成本追踪、防护机制、负载均衡与日志记录 [Bedrock、Azure、OpenAI、Anthropic、VertexAI、vLLM、Nvidia NIM]</p>
+<p><strong>#12</strong> · <a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a> · Rust · ★ 14,185 · +373 今日<br/>一款开源、本地优先的私密会议 AI 记事本。无机器人介入，采用本地 SQLite，支持 BYOK，是 Granola 的 Rust/GPUI 原生替代方案。</p>
+<p><strong>#13</strong> · <a href="https://github.com/anthropics/skills">anthropics/skills</a> · Python · ★ 211,897 · +414 今日<br/>智能体技能的公共代码库。</p>
+<p><strong>#14</strong> · <a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> · TypeScript · ★ 111,022 · +1,051 今日<br/>从任意电脑或手机控制 Claude Code、Codex 等的最佳方式。</p>
+<p><strong>#15</strong> · <a href="https://github.com/anthropics/sandbox-runtime">anthropics/sandbox-runtime</a> · TypeScript · ★ 8,372 · +435 今日<br/>一款轻量级沙箱化工具，可在操作系统层面为任意进程强制执行文件系统和网络限制，且无需使用容器。</p>
+<p><strong>#16</strong> · <a href="https://github.com/pydantic/monty">pydantic/monty</a> · Rust · ★ 9,863 · +118 今日<br/>一个用 Rust 编写的、用于运行 AI 生成代码的安全 Python 沙箱。</p>
+<p><strong>#17</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 16,957 · +361 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
+<p><strong>#18</strong> · <a href="https://github.com/x119/OpenIHU">x119/OpenIHU</a> · Python · ★ 232 · +37 今日<br/>Take control of your Volvo.</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-24 · 今日新上榜</title>
