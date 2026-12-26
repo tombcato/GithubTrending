@@ -20,13 +20,13 @@
 5. armanlife/arman-vpn-client — 适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 …
 6. thesysdev/openui — 生成式 UI 开放标准
 7. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</description>
-      <content:encoded><![CDATA[<p><strong>#2</strong> · <a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a> · Dart · ★ 77,659 · +2,375 今日<br/>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p>
-<p><strong>#5</strong> · <a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a> · Python · ★ 30,310 · +69 今日<br/>一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
-<p><strong>#8</strong> · <a href="https://github.com/Gamer92000/echo-dot-assist">Gamer92000/echo-dot-assist</a> · C · ★ 3,766 · +281 今日<br/>将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小巧的 C 守护进程取代 Alexa，该进程通过 ESPHome 或 Wyoming 进行通信。借助 Music Assistant 实现多房间音乐播放，支持蓝牙音箱与代理，无需云端。</p>
-<p><strong>#9</strong> · <a href="https://github.com/ccch1mneyyy/dsh-TUI">ccch1mneyyy/dsh-TUI</a> · TypeScript · ★ 9,666 · +83 今日<br/>DSH&#39;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p>
-<p><strong>#11</strong> · <a href="https://github.com/armanlife/arman-vpn-client">armanlife/arman-vpn-client</a> · Go · ★ 2,488 · +340 今日<br/>适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。</p>
-<p><strong>#12</strong> · <a href="https://github.com/thesysdev/openui">thesysdev/openui</a> · TypeScript · ★ 26,017 · +354 今日<br/>生成式 UI 开放标准</p>
-<p><strong>#14</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 7,414 · +142 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a> · Dart · ★ 78,770 · +2,375 今日<br/>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p>
+<p><strong>#4</strong> · <a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a> · Python · ★ 30,439 · +69 今日<br/>一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
+<p><strong>#7</strong> · <a href="https://github.com/Gamer92000/echo-dot-assist">Gamer92000/echo-dot-assist</a> · C · ★ 3,884 · +281 今日<br/>将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小巧的 C 守护进程取代 Alexa，该进程通过 ESPHome 或 Wyoming 进行通信。借助 Music Assistant 实现多房间音乐播放，支持蓝牙音箱与代理，无需云端。</p>
+<p><strong>#8</strong> · <a href="https://github.com/ccch1mneyyy/dsh-TUI">ccch1mneyyy/dsh-TUI</a> · TypeScript · ★ 9,770 · +83 今日<br/>DSH&#39;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p>
+<p><strong>#10</strong> · <a href="https://github.com/armanlife/arman-vpn-client">armanlife/arman-vpn-client</a> · Go · ★ 2,673 · +340 今日<br/>适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。</p>
+<p><strong>#11</strong> · <a href="https://github.com/thesysdev/openui">thesysdev/openui</a> · TypeScript · ★ 26,324 · +354 今日<br/>生成式 UI 开放标准</p>
+<p><strong>#13</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 7,623 · +142 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-25 · 今日新上榜</title>
@@ -137,9 +137,9 @@
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-22</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. sickn33/agentic-awesome-skills — 3,946+ reusable AI agent skills for Claude Code, Codex, Curs…
+      <description>1. sickn33/agentic-awesome-skills — 3,967+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
 2. anomalyco/rune — Rune：原生 UI 框架</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,967+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择与计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#14</strong> · <a href="https://github.com/anomalyco/rune">anomalyco/rune</a> · Rust · ★ 13,754 · +221 今日<br/>Rune：原生 UI 框架</p>]]></content:encoded>
     </item>
     <item>
@@ -188,7 +188,7 @@
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-19</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
-2. sickn33/agentic-awesome-skills — 3,946+ reusable AI agent skills for Claude Code, Codex, Curs…
+2. sickn33/agentic-awesome-skills — 3,967+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
 3. HiveForensics-AI/knolo-core — AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，…
 4. antirez/ds4 — DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎
 5. 0x4m4/hexstrike-ai — HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、…
@@ -196,7 +196,7 @@
 7. immich-app/immich — 高性能、可自托管的照片与视频管理解决方案。
 8. HKUDS/Vibe-Trading — Vibe-Trading：您的个人交易代理</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 2,813 · +329 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
-<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
+<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>3,967+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择与计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#4</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 418 · +12 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
 <p><strong>#9</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 24,830 · +95 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
 <p><strong>#10</strong> · <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> · Python · ★ 15,670 · +334 今日<br/>HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，实现自动化渗透测试、漏洞发现、赏金漏洞自动化及安全研究。它无缝连接了 LLM 与现实世界中的攻击性安全能力。</p>
