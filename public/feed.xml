@@ -6,8 +6,34 @@
     <description>每日 GitHub Trending 榜单，附机器翻译的中文简介</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-27 · GitHub Trending 中文榜</title>
+      <link>https://tombcato.github.io/GithubTrending/</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-27</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. Thysrael/Horizon — 📡 Your own AI-powered news radar. Generates daily briefings…
+2. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。
+3. nextlevelbuilder/ui-ux-pro-max-skill — 一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。
+4. google/or-tools — 谷歌的运筹学工具：
+5. kalil0321/reverse-api-engineer — 将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenC…
+6. anthropics/claude-code-action
+7. thesysdev/openui — 生成式 UI 开放标准
+8. alibaba/open-code-review — 安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，…
+9. google-gemini/demolab — 用于构建和复现 Gemini 模型演示所需的技能、提示和脚本
+10. future-agi/future-agi — 用于评估、观测和改进 LLM 与 AI 智能体应用的开源端到端平台。追踪 · 评估 · 模拟 · 数据集 · 网关 · …</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 19,272 · +1,295 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
+<p><strong>#2</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 7,880 · +519 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+<p><strong>#3</strong> · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> · Python · ★ 172,686 · +1,280 今日<br/>一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。</p>
+<p><strong>#4</strong> · <a href="https://github.com/google/or-tools">google/or-tools</a> · C++ · ★ 15,135 · +247 今日<br/>谷歌的运筹学工具：</p>
+<p><strong>#5</strong> · <a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> · Python · ★ 12,515 · +1,377 今日<br/>将任意网站逆向工程为带类型定义的 API 客户端。兼容 Claude Code、Codex、Cursor 和 OpenCode。</p>
+<p><strong>#6</strong> · <a href="https://github.com/anthropics/claude-code-action">anthropics/claude-code-action</a> · TypeScript · ★ 10,935 · +251 今日</p>
+<p><strong>#7</strong> · <a href="https://github.com/thesysdev/openui">thesysdev/openui</a> · TypeScript · ★ 26,592 · +910 今日<br/>生成式 UI 开放标准</p>
+<p><strong>#8</strong> · <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · Go · ★ 61,737 · +437 今日<br/>安全、快速、高效，经阿里巴巴大规模场景实战检验。混合架构代码审查工具：确定性流水线 + LLM 智能体，精准的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。</p>
+<p><strong>#9</strong> · <a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a> · JavaScript · ★ 10,659 · +736 今日<br/>用于构建和复现 Gemini 模型演示所需的技能、提示和脚本</p>
+<p><strong>#10</strong> · <a href="https://github.com/future-agi/future-agi">future-agi/future-agi</a> · Python · ★ 6,324 · +698 今日<br/>用于评估、观测和改进 LLM 与 AI 智能体应用的开源端到端平台。追踪 · 评估 · 模拟 · 数据集 · 网关 · 护栏。可自托管。Apache 2.0。</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-26 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>

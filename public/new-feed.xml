@@ -6,8 +6,32 @@
     <description>每日 GitHub Trending 今日新上榜项目（昨日日榜未出现、今日新进入）</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/new-feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-27 · 今日新上榜</title>
+      <link>https://tombcato.github.io/GithubTrending/?new=1</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-27</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. Thysrael/Horizon — 📡 Your own AI-powered news radar. Generates daily briefings…
+2. google/or-tools — 谷歌的运筹学工具：
+3. anthropics/claude-code-action
+4. future-agi/future-agi — 用于评估、观测和改进 LLM 与 AI 智能体应用的开源端到端平台。追踪 · 评估 · 模拟 · 数据集 · 网关 · …
+5. sergebulaev/linkedin-skills — 适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英…
+6. meta/astryx — 一个完全可定制且支持智能体的开源设计系统
+7. RxinnotRstar/Rxinns-video-museum — 收录某些奇怪的视频。
+8. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…
+9. agegr/pi-web — pi coding agent 的 Web UI</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 19,272 · +1,295 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
+<p><strong>#4</strong> · <a href="https://github.com/google/or-tools">google/or-tools</a> · C++ · ★ 15,135 · +247 今日<br/>谷歌的运筹学工具：</p>
+<p><strong>#6</strong> · <a href="https://github.com/anthropics/claude-code-action">anthropics/claude-code-action</a> · TypeScript · ★ 10,935 · +251 今日</p>
+<p><strong>#10</strong> · <a href="https://github.com/future-agi/future-agi">future-agi/future-agi</a> · Python · ★ 6,324 · +698 今日<br/>用于评估、观测和改进 LLM 与 AI 智能体应用的开源端到端平台。追踪 · 评估 · 模拟 · 数据集 · 网关 · 护栏。可自托管。Apache 2.0。</p>
+<p><strong>#11</strong> · <a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a> · Python · ★ 7,091 · +214 今日<br/>适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英帖子、创作引人注目的评论、分析你的信息流并制定发布节奏。内容由 Creative Content Crafts 进行内容工程化处理。MIT 授权。</p>
+<p><strong>#12</strong> · <a href="https://github.com/meta/astryx">meta/astryx</a> · TypeScript · ★ 37,729 · +230 今日<br/>一个完全可定制且支持智能体的开源设计系统</p>
+<p><strong>#13</strong> · <a href="https://github.com/RxinnotRstar/Rxinns-video-museum">RxinnotRstar/Rxinns-video-museum</a> · JavaScript · ★ 6,251 · +1,526 今日<br/>收录某些奇怪的视频。</p>
+<p><strong>#14</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 86,066 · +51 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>
+<p><strong>#15</strong> · <a href="https://github.com/agegr/pi-web">agegr/pi-web</a> · TypeScript · ★ 9,266 · +126 今日<br/>pi coding agent 的 Web UI</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-26 · 今日新上榜</title>
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
