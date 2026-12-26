@@ -20,13 +20,13 @@
 5. armanlife/arman-vpn-client — 适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 …
 6. thesysdev/openui — 生成式 UI 开放标准
 7. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a> · Dart · ★ 77,349 · +2,386 今日<br/>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p>
-<p><strong>#4</strong> · <a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a> · Python · ★ 30,238 · +95 今日<br/>一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
-<p><strong>#7</strong> · <a href="https://github.com/Gamer92000/echo-dot-assist">Gamer92000/echo-dot-assist</a> · C · ★ 3,652 · +293 今日<br/>将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小巧的 C 守护进程取代 Alexa，该进程通过 ESPHome 或 Wyoming 进行通信。借助 Music Assistant 实现多房间音乐播放，支持蓝牙音箱与代理，无需云端。</p>
-<p><strong>#8</strong> · <a href="https://github.com/ccch1mneyyy/dsh-TUI">ccch1mneyyy/dsh-TUI</a> · TypeScript · ★ 9,601 · +55 今日<br/>DSH&#39;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p>
-<p><strong>#10</strong> · <a href="https://github.com/armanlife/arman-vpn-client">armanlife/arman-vpn-client</a> · Go · ★ 2,369 · +396 今日<br/>适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。</p>
-<p><strong>#11</strong> · <a href="https://github.com/thesysdev/openui">thesysdev/openui</a> · TypeScript · ★ 25,792 · +301 今日<br/>生成式 UI 开放标准</p>
-<p><strong>#13</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 7,317 · +127 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#2</strong> · <a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a> · Dart · ★ 77,659 · +2,375 今日<br/>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p>
+<p><strong>#5</strong> · <a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a> · Python · ★ 30,310 · +69 今日<br/>一个面向智能体、LLM 和 ML 模型的开源 AI 工程平台。MLflow 使各类团队能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
+<p><strong>#8</strong> · <a href="https://github.com/Gamer92000/echo-dot-assist">Gamer92000/echo-dot-assist</a> · C · ★ 3,766 · +281 今日<br/>将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小巧的 C 守护进程取代 Alexa，该进程通过 ESPHome 或 Wyoming 进行通信。借助 Music Assistant 实现多房间音乐播放，支持蓝牙音箱与代理，无需云端。</p>
+<p><strong>#9</strong> · <a href="https://github.com/ccch1mneyyy/dsh-TUI">ccch1mneyyy/dsh-TUI</a> · TypeScript · ★ 9,666 · +83 今日<br/>DSH&#39;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p>
+<p><strong>#11</strong> · <a href="https://github.com/armanlife/arman-vpn-client">armanlife/arman-vpn-client</a> · Go · ★ 2,488 · +340 今日<br/>适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。</p>
+<p><strong>#12</strong> · <a href="https://github.com/thesysdev/openui">thesysdev/openui</a> · TypeScript · ★ 26,017 · +354 今日<br/>生成式 UI 开放标准</p>
+<p><strong>#14</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 7,414 · +142 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-25 · 今日新上榜</title>
