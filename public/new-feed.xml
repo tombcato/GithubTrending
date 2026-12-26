@@ -22,15 +22,15 @@
 7. RxinnotRstar/Rxinns-video-museum — 收录某些奇怪的视频。
 8. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…
 9. agegr/pi-web — pi coding agent 的 Web UI</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 19,272 · +1,295 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
-<p><strong>#4</strong> · <a href="https://github.com/google/or-tools">google/or-tools</a> · C++ · ★ 15,135 · +247 今日<br/>谷歌的运筹学工具：</p>
-<p><strong>#6</strong> · <a href="https://github.com/anthropics/claude-code-action">anthropics/claude-code-action</a> · TypeScript · ★ 10,935 · +251 今日</p>
-<p><strong>#10</strong> · <a href="https://github.com/future-agi/future-agi">future-agi/future-agi</a> · Python · ★ 6,324 · +698 今日<br/>用于评估、观测和改进 LLM 与 AI 智能体应用的开源端到端平台。追踪 · 评估 · 模拟 · 数据集 · 网关 · 护栏。可自托管。Apache 2.0。</p>
-<p><strong>#11</strong> · <a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a> · Python · ★ 7,091 · +214 今日<br/>适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英帖子、创作引人注目的评论、分析你的信息流并制定发布节奏。内容由 Creative Content Crafts 进行内容工程化处理。MIT 授权。</p>
-<p><strong>#12</strong> · <a href="https://github.com/meta/astryx">meta/astryx</a> · TypeScript · ★ 37,729 · +230 今日<br/>一个完全可定制且支持智能体的开源设计系统</p>
-<p><strong>#13</strong> · <a href="https://github.com/RxinnotRstar/Rxinns-video-museum">RxinnotRstar/Rxinns-video-museum</a> · JavaScript · ★ 6,251 · +1,526 今日<br/>收录某些奇怪的视频。</p>
-<p><strong>#14</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 86,066 · +51 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>
-<p><strong>#15</strong> · <a href="https://github.com/agegr/pi-web">agegr/pi-web</a> · TypeScript · ★ 9,266 · +126 今日<br/>pi coding agent 的 Web UI</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 19,473 · +1,295 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
+<p><strong>#4</strong> · <a href="https://github.com/google/or-tools">google/or-tools</a> · C++ · ★ 15,229 · +247 今日<br/>谷歌的运筹学工具：</p>
+<p><strong>#6</strong> · <a href="https://github.com/anthropics/claude-code-action">anthropics/claude-code-action</a> · TypeScript · ★ 10,981 · +251 今日</p>
+<p><strong>#10</strong> · <a href="https://github.com/future-agi/future-agi">future-agi/future-agi</a> · Python · ★ 6,423 · +698 今日<br/>用于评估、观测和改进 LLM 与 AI 智能体应用的开源端到端平台。追踪 · 评估 · 模拟 · 数据集 · 网关 · 护栏。可自托管。Apache 2.0。</p>
+<p><strong>#11</strong> · <a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a> · Python · ★ 7,203 · +214 今日<br/>适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英帖子、创作引人注目的评论、分析你的信息流并制定发布节奏。内容由 Creative Content Crafts 进行内容工程化处理。MIT 授权。</p>
+<p><strong>#12</strong> · <a href="https://github.com/meta/astryx">meta/astryx</a> · TypeScript · ★ 37,797 · +230 今日<br/>一个完全可定制且支持智能体的开源设计系统</p>
+<p><strong>#13</strong> · <a href="https://github.com/RxinnotRstar/Rxinns-video-museum">RxinnotRstar/Rxinns-video-museum</a> · JavaScript · ★ 6,286 · +851 今日<br/>收录某些奇怪的视频。</p>
+<p><strong>#14</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 86,218 · +51 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>
+<p><strong>#15</strong> · <a href="https://github.com/agegr/pi-web">agegr/pi-web</a> · TypeScript · ★ 9,287 · +126 今日<br/>pi coding agent 的 Web UI</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-26 · 今日新上榜</title>
@@ -161,9 +161,9 @@
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-22</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. sickn33/agentic-awesome-skills — 3,967+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
+      <description>1. sickn33/agentic-awesome-skills — 3,978+ 个适用于 Claude Code、Codex、Cursor 和 Gemini CLI 的可复用 AI 智能…
 2. anomalyco/rune — Rune：原生 UI 框架</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,967+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择与计划预览功能。支持 CLI、MCP 和插件。</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>3,978+ 个适用于 Claude Code、Codex、Cursor 和 Gemini CLI 的可复用 AI 智能体技能。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#14</strong> · <a href="https://github.com/anomalyco/rune">anomalyco/rune</a> · Rust · ★ 13,754 · +221 今日<br/>Rune：原生 UI 框架</p>]]></content:encoded>
     </item>
     <item>
@@ -212,7 +212,7 @@
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-19</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
-2. sickn33/agentic-awesome-skills — 3,967+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini …
+2. sickn33/agentic-awesome-skills — 3,978+ 个适用于 Claude Code、Codex、Cursor 和 Gemini CLI 的可复用 AI 智能…
 3. HiveForensics-AI/knolo-core — AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，…
 4. antirez/ds4 — DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎
 5. 0x4m4/hexstrike-ai — HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、…
@@ -220,7 +220,7 @@
 7. immich-app/immich — 高性能、可自托管的照片与视频管理解决方案。
 8. HKUDS/Vibe-Trading — Vibe-Trading：您的个人交易代理</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 2,813 · +329 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
-<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>3,967+ 个可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、智能体自主选择与计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>3,978+ 个适用于 Claude Code、Codex、Cursor 和 Gemini CLI 的可复用 AI 智能体技能。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#4</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 418 · +12 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
 <p><strong>#9</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 24,830 · +95 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
 <p><strong>#10</strong> · <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> · Python · ★ 15,670 · +334 今日<br/>HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，实现自动化渗透测试、漏洞发现、赏金漏洞自动化及安全研究。它无缝连接了 LLM 与现实世界中的攻击性安全能力。</p>
