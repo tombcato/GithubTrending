@@ -366,10 +366,10 @@
     "lastDate": "2026-12-25"
   },
   "alibaba/open-code-review": {
-    "days": 5,
-    "streak": 5,
+    "days": 4,
+    "streak": 0,
     "bestRank": 3,
-    "lastDate": "2026-12-27"
+    "lastDate": "2026-12-26"
   },
   "twbs/bootstrap": {
     "days": 1,
@@ -378,10 +378,10 @@
     "lastDate": "2026-12-23"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "days": 5,
-    "streak": 5,
+    "days": 4,
+    "streak": 0,
     "bestRank": 1,
-    "lastDate": "2026-12-27"
+    "lastDate": "2026-12-26"
   },
   "earendil-works/pi": {
     "days": 3,
@@ -498,10 +498,10 @@
     "lastDate": "2026-12-24"
   },
   "kalil0321/reverse-api-engineer": {
-    "days": 4,
-    "streak": 4,
-    "bestRank": 5,
-    "lastDate": "2026-12-27"
+    "days": 3,
+    "streak": 0,
+    "bestRank": 6,
+    "lastDate": "2026-12-26"
   },
   "appwrite/appwrite": {
     "days": 1,
@@ -612,10 +612,10 @@
     "lastDate": "2026-12-26"
   },
   "thesysdev/openui": {
-    "days": 2,
-    "streak": 2,
-    "bestRank": 7,
-    "lastDate": "2026-12-27"
+    "days": 1,
+    "streak": 0,
+    "bestRank": 11,
+    "lastDate": "2026-12-26"
   },
   "0x0funky/agent-sprite-forge": {
     "days": 2,
@@ -623,52 +623,58 @@
     "bestRank": 2,
     "lastDate": "2026-12-27"
   },
-  "google/or-tools": {
+  "Panniantong/Agent-Reach": {
     "days": 1,
     "streak": 1,
-    "bestRank": 4,
-    "lastDate": "2026-12-27"
-  },
-  "anthropics/claude-code-action": {
-    "days": 1,
-    "streak": 1,
-    "bestRank": 6,
-    "lastDate": "2026-12-27"
-  },
-  "future-agi/future-agi": {
-    "days": 1,
-    "streak": 1,
-    "bestRank": 10,
+    "bestRank": 3,
     "lastDate": "2026-12-27"
   },
   "sergebulaev/linkedin-skills": {
     "days": 1,
     "streak": 1,
-    "bestRank": 11,
+    "bestRank": 4,
     "lastDate": "2026-12-27"
   },
-  "meta/astryx": {
+  "google/or-tools": {
     "days": 1,
     "streak": 1,
-    "bestRank": 12,
-    "lastDate": "2026-12-27"
-  },
-  "RxinnotRstar/Rxinns-video-museum": {
-    "days": 1,
-    "streak": 1,
-    "bestRank": 13,
+    "bestRank": 5,
     "lastDate": "2026-12-27"
   },
   "opendatalab/MinerU": {
     "days": 1,
     "streak": 1,
-    "bestRank": 14,
+    "bestRank": 6,
+    "lastDate": "2026-12-27"
+  },
+  "openai/whisper": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 8,
+    "lastDate": "2026-12-27"
+  },
+  "HeyPuter/everything": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 9,
     "lastDate": "2026-12-27"
   },
   "agegr/pi-web": {
     "days": 1,
     "streak": 1,
-    "bestRank": 15,
+    "bestRank": 10,
+    "lastDate": "2026-12-27"
+  },
+  "lusor-ai/lusor": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 11,
+    "lastDate": "2026-12-27"
+  },
+  "NVIDIA/warp": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 12,
     "lastDate": "2026-12-27"
   }
 }

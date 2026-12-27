@@ -14,23 +14,25 @@
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-27</guid>
       <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. Thysrael/Horizon — 📡 Your own AI-powered news radar. Generates daily briefings…
-2. google/or-tools — 谷歌的运筹学工具：
-3. anthropics/claude-code-action
-4. future-agi/future-agi — 用于评估、观测和改进 LLM 与 AI 智能体应用的开源端到端平台。追踪 · 评估 · 模拟 · 数据集 · 网关 · …
-5. sergebulaev/linkedin-skills — 适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英…
-6. meta/astryx — 一个完全可定制且支持智能体的开源设计系统
-7. RxinnotRstar/Rxinns-video-museum — 收录某些奇怪的视频。
-8. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…
-9. agegr/pi-web — pi coding agent 的 Web UI</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 19,881 · +1,276 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
-<p><strong>#4</strong> · <a href="https://github.com/google/or-tools">google/or-tools</a> · C++ · ★ 15,443 · +207 今日<br/>谷歌的运筹学工具：</p>
-<p><strong>#6</strong> · <a href="https://github.com/anthropics/claude-code-action">anthropics/claude-code-action</a> · TypeScript · ★ 11,069 · +253 今日</p>
-<p><strong>#10</strong> · <a href="https://github.com/future-agi/future-agi">future-agi/future-agi</a> · Python · ★ 6,590 · +906 今日<br/>用于评估、观测和改进 LLM 与 AI 智能体应用的开源端到端平台。追踪 · 评估 · 模拟 · 数据集 · 网关 · 护栏。可自托管。Apache 2.0。</p>
-<p><strong>#11</strong> · <a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a> · Python · ★ 7,388 · +71 今日<br/>适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英帖子、创作引人注目的评论、分析你的信息流并制定发布节奏。内容由 Creative Content Crafts 进行内容工程化处理。MIT 授权。</p>
-<p><strong>#12</strong> · <a href="https://github.com/meta/astryx">meta/astryx</a> · TypeScript · ★ 37,900 · +183 今日<br/>一个完全可定制且支持智能体的开源设计系统</p>
-<p><strong>#13</strong> · <a href="https://github.com/RxinnotRstar/Rxinns-video-museum">RxinnotRstar/Rxinns-video-museum</a> · JavaScript · ★ 6,421 · +930 今日<br/>收录某些奇怪的视频。</p>
-<p><strong>#14</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 86,503 · +71 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>
-<p><strong>#15</strong> · <a href="https://github.com/agegr/pi-web">agegr/pi-web</a> · TypeScript · ★ 9,362 · +157 今日<br/>pi coding agent 的 Web UI</p>]]></content:encoded>
+2. Panniantong/Agent-Reach — 赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、…
+3. sergebulaev/linkedin-skills — 适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英…
+4. google/or-tools — 谷歌的运筹学工具：
+5. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…
+6. openai/whisper — 通过大规模弱监督实现鲁棒的语音识别
+7. HeyPuter/everything — 我们正在从零开始重建并向开源世界贡献软件。
+8. agegr/pi-web — pi coding agent 的 Web UI
+9. lusor-ai/lusor — 将智能体引入移动端。在云端大规模部署真实的 iPhone 和 Android 设备。
+10. NVIDIA/warp — 一个用于 GPU 加速仿真、机器学习和机器人技术的 Python 框架。</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 20,361 · +1,578 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
+<p><strong>#3</strong> · <a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a> · Python · ★ 125,858 · +1,925 今日<br/>赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu，零 API 费用。</p>
+<p><strong>#4</strong> · <a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a> · Python · ★ 7,610 · +679 今日<br/>适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英帖子、创作引人注目的评论、分析你的信息流并制定发布节奏。内容由 Creative Content Crafts 进行内容工程化处理。MIT 授权。</p>
+<p><strong>#5</strong> · <a href="https://github.com/google/or-tools">google/or-tools</a> · C++ · ★ 15,692 · +645 今日<br/>谷歌的运筹学工具：</p>
+<p><strong>#6</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 86,772 · +962 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>
+<p><strong>#8</strong> · <a href="https://github.com/openai/whisper">openai/whisper</a> · Python · ★ 115,932 · +249 今日<br/>通过大规模弱监督实现鲁棒的语音识别</p>
+<p><strong>#9</strong> · <a href="https://github.com/HeyPuter/everything">HeyPuter/everything</a> · JavaScript · ★ 13,188 · +1,465 今日<br/>我们正在从零开始重建并向开源世界贡献软件。</p>
+<p><strong>#10</strong> · <a href="https://github.com/agegr/pi-web">agegr/pi-web</a> · TypeScript · ★ 9,436 · +196 今日<br/>pi coding agent 的 Web UI</p>
+<p><strong>#11</strong> · <a href="https://github.com/lusor-ai/lusor">lusor-ai/lusor</a> · TypeScript · ★ 1,338 · +46 今日<br/>将智能体引入移动端。在云端大规模部署真实的 iPhone 和 Android 设备。</p>
+<p><strong>#12</strong> · <a href="https://github.com/NVIDIA/warp">NVIDIA/warp</a> · Python · ★ 7,797 · +208 今日<br/>一个用于 GPU 加速仿真、机器学习和机器人技术的 Python 框架。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-26 · 今日新上榜</title>
@@ -142,7 +144,7 @@
 5. twbs/bootstrap — 最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。
 6. nextlevelbuilder/ui-ux-pro-max-skill — 一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。
 7. earendil-works/pi — AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI
-8. Jakubantalik/transitions.dev — UI 动效智能体，一个包含 66 多个精心设计的转场和技能库，可适配您的工作流程。
+8. Jakubantalik/transitions.dev — UI motion agent：一个包含 66 个精心设计的过渡效果和适配您工作流程的技能库。
 9. vitejs/vite — 新一代前端工具链。速度极快！
 10. hacksider/Deep-Live-Cam — 仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a> · Python · ★ 10,250 · +2,976 今日<br/>NVIDIA 开放计算机智能体 (NOCA)：一款用于在隔离目标机器上执行桌面、浏览器和终端工作流的计算机使用智能体及命令行工具。</p>
@@ -152,7 +154,7 @@
 <p><strong>#13</strong> · <a href="https://github.com/twbs/bootstrap">twbs/bootstrap</a> · JavaScript · ★ 175,549 · +310 今日<br/>最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式、移动优先的 Web 项目。</p>
 <p><strong>#14</strong> · <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> · Python · ★ 168,018 · +1,255 今日<br/>一项为跨平台专业 UI/UX 构建提供设计智能的 AI 技能。</p>
 <p><strong>#16</strong> · <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> · TypeScript · ★ 128,813 · +534 今日<br/>AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编码智能体 CLI</p>
-<p><strong>#17</strong> · <a href="https://github.com/Jakubantalik/transitions.dev">Jakubantalik/transitions.dev</a> · HTML · ★ 7,729 · +495 今日<br/>UI 动效智能体，一个包含 66 多个精心设计的转场和技能库，可适配您的工作流程。</p>
+<p><strong>#17</strong> · <a href="https://github.com/Jakubantalik/transitions.dev">Jakubantalik/transitions.dev</a> · HTML · ★ 7,729 · +495 今日<br/>UI motion agent：一个包含 66 个精心设计的过渡效果和适配您工作流程的技能库。</p>
 <p><strong>#18</strong> · <a href="https://github.com/vitejs/vite">vitejs/vite</a> · TypeScript · ★ 84,937 · +291 今日<br/>新一代前端工具链。速度极快！</p>
 <p><strong>#20</strong> · <a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a> · Python · ★ 101,215 · +858 今日<br/>仅需单张图像即可实现实时人脸替换与一键式视频深度伪造</p>]]></content:encoded>
     </item>
