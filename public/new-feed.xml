@@ -6,8 +6,16 @@
     <description>每日 GitHub Trending 今日新上榜项目（昨日日榜未出现、今日新进入）</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Sun, 27 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/new-feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-29 · 今日新上榜</title>
+      <link>https://tombcato.github.io/GithubTrending/?new=1</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-29</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. yushui2022/Moltskin-Browser — 基于打补丁的 Chromium 构建的开源反检测指纹浏览器 — 为 AI 智能体（Claude、GPT/Codex、An…</description>
+      <content:encoded><![CDATA[<p><strong>#8</strong> · <a href="https://github.com/yushui2022/Moltskin-Browser">yushui2022/Moltskin-Browser</a> · Python · ★ 1,645 · +532 今日<br/>基于打补丁的 Chromium 构建的开源反检测指纹浏览器 — 为 AI 智能体（Claude、GPT/Codex、Antigravity 和 MCP）提供隔离配置文件、代理和本地运行时。</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-28 · 今日新上榜</title>
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>

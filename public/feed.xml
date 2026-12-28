@@ -6,8 +6,34 @@
     <description>每日 GitHub Trending 榜单，附机器翻译的中文简介</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Sun, 27 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-29 · GitHub Trending 中文榜</title>
+      <link>https://tombcato.github.io/GithubTrending/</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-29</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。
+2. Thysrael/Horizon — 📡 Your personal AI news radar. Less noise, more signal. | 用…
+3. thisnick/agent-wechat — Open source WeChat client alternative for desktop, CLI, API …
+4. BitterSecurity/Decepticon — 红队自主黑客智能体
+5. NVIDIA/warp — 一个用于 GPU 加速仿真、机器学习和机器人技术的 Python 框架。
+6. lusor-ai/lusor — 将智能体引入移动端。在云端大规模部署真实的 iPhone 和 Android 设备。
+7. google/or-tools — 谷歌的运筹学工具：
+8. yushui2022/Moltskin-Browser — 基于打补丁的 Chromium 构建的开源反检测指纹浏览器 — 为 AI 智能体（Claude、GPT/Codex、An…
+9. Panniantong/Agent-Reach — 赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、…
+10. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 10,617 · +1,490 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+<p><strong>#2</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 22,567 · +1,851 今日<br/>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
+<p><strong>#3</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · Rust · ★ 3,414 · +873 今日<br/>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p>
+<p><strong>#4</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 27,994 · +1,547 今日<br/>红队自主黑客智能体</p>
+<p><strong>#5</strong> · <a href="https://github.com/NVIDIA/warp">NVIDIA/warp</a> · Python · ★ 8,645 · +680 今日<br/>一个用于 GPU 加速仿真、机器学习和机器人技术的 Python 框架。</p>
+<p><strong>#6</strong> · <a href="https://github.com/lusor-ai/lusor">lusor-ai/lusor</a> · TypeScript · ★ 2,533 · +922 今日<br/>将智能体引入移动端。在云端大规模部署真实的 iPhone 和 Android 设备。</p>
+<p><strong>#7</strong> · <a href="https://github.com/google/or-tools">google/or-tools</a> · C++ · ★ 16,483 · +604 今日<br/>谷歌的运筹学工具：</p>
+<p><strong>#8</strong> · <a href="https://github.com/yushui2022/Moltskin-Browser">yushui2022/Moltskin-Browser</a> · Python · ★ 1,645 · +532 今日<br/>基于打补丁的 Chromium 构建的开源反检测指纹浏览器 — 为 AI 智能体（Claude、GPT/Codex、Antigravity 和 MCP）提供隔离配置文件、代理和本地运行时。</p>
+<p><strong>#9</strong> · <a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a> · Python · ★ 128,539 · +2,228 今日<br/>赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu，零 API 费用。</p>
+<p><strong>#10</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 88,234 · +1,076 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-28 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
