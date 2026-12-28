@@ -13,15 +13,17 @@
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-28</guid>
       <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. yushui2022/Moltskin-Browser — 基于打补丁的 Chromium 构建的开源反检测指纹浏览器 — 为 AI 智能体（Claude、GPT/Codex、An…</description>
-      <content:encoded><![CDATA[<p><strong>#9</strong> · <a href="https://github.com/yushui2022/Moltskin-Browser">yushui2022/Moltskin-Browser</a> · Python · ★ 1,160 · +227 今日<br/>基于打补丁的 Chromium 构建的开源反检测指纹浏览器 — 为 AI 智能体（Claude、GPT/Codex、Antigravity 和 MCP）提供隔离配置文件、代理和本地运行时环境。</p>]]></content:encoded>
+      <description>1. thisnick/agent-wechat — Open source WeChat client alternative for desktop, CLI, API …
+2. BitterSecurity/Decepticon — 红队自主黑客智能体</description>
+      <content:encoded><![CDATA[<p><strong>#3</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · Rust · ★ 2,811 · +1,183 今日<br/>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p>
+<p><strong>#4</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 26,728 · +1,547 今日<br/>红队自主黑客智能体</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-27 · 今日新上榜</title>
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-27</guid>
       <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. Thysrael/Horizon — 📡 Your own AI-powered news radar. Generates daily briefings…
+      <description>1. Thysrael/Horizon — 📡 Your personal AI news radar. Less noise, more signal. | 用…
 2. Panniantong/Agent-Reach — 赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、…
 3. sergebulaev/linkedin-skills — 适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英…
 4. google/or-tools — 谷歌的运筹学工具：
@@ -31,7 +33,7 @@
 8. agegr/pi-web — pi coding agent 的 Web UI
 9. lusor-ai/lusor — 将智能体引入移动端。在云端大规模部署真实的 iPhone 和 Android 设备。
 10. NVIDIA/warp — 一个用于 GPU 加速仿真、机器学习和机器人技术的 Python 框架。</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 20,361 · +1,578 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 20,361 · +1,578 今日<br/>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
 <p><strong>#3</strong> · <a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a> · Python · ★ 125,858 · +1,925 今日<br/>赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu，零 API 费用。</p>
 <p><strong>#4</strong> · <a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a> · Python · ★ 7,610 · +679 今日<br/>适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英帖子、创作引人注目的评论、分析你的信息流并制定发布节奏。内容由 Creative Content Crafts 进行内容工程化处理。MIT 授权。</p>
 <p><strong>#5</strong> · <a href="https://github.com/google/or-tools">google/or-tools</a> · C++ · ★ 15,692 · +645 今日<br/>谷歌的运筹学工具：</p>
@@ -79,7 +81,7 @@
 10. pingdotgg/t3code — 从任意电脑或手机控制 Claude Code、Codex 等的最佳方式。
 11. anthropics/sandbox-runtime — 一款轻量级沙箱化工具，可在操作系统层面为任意进程强制执行文件系统和网络限制，且无需使用容器。
 12. pydantic/monty — 一个用 Rust 编写的、用于运行 AI 生成代码的安全 Python 沙箱。
-13. Thysrael/Horizon — 📡 Your own AI-powered news radar. Generates daily briefings…
+13. Thysrael/Horizon — 📡 Your personal AI news radar. Less noise, more signal. | 用…
 14. x119/OpenIHU — Take control of your Volvo.</description>
       <content:encoded><![CDATA[<p><strong>#2</strong> · <a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a> · JavaScript · ★ 9,742 · +560 今日<br/>用于构建和复现 Gemini 模型演示所需的技能、提示和脚本</p>
 <p><strong>#3</strong> · <a href="https://github.com/google/skills">google/skills</a> · Python · ★ 27,622 · +267 今日<br/>适用于 Google 产品与技术的智能体技能</p>
@@ -93,7 +95,7 @@
 <p><strong>#15</strong> · <a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> · TypeScript · ★ 111,496 · +1,051 今日<br/>从任意电脑或手机控制 Claude Code、Codex 等的最佳方式。</p>
 <p><strong>#16</strong> · <a href="https://github.com/anthropics/sandbox-runtime">anthropics/sandbox-runtime</a> · TypeScript · ★ 8,550 · +435 今日<br/>一款轻量级沙箱化工具，可在操作系统层面为任意进程强制执行文件系统和网络限制，且无需使用容器。</p>
 <p><strong>#17</strong> · <a href="https://github.com/pydantic/monty">pydantic/monty</a> · Rust · ★ 9,997 · +118 今日<br/>一个用 Rust 编写的、用于运行 AI 生成代码的安全 Python 沙箱。</p>
-<p><strong>#18</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 17,390 · +361 今日<br/>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
+<p><strong>#18</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 17,390 · +361 今日<br/>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
 <p><strong>#19</strong> · <a href="https://github.com/x119/OpenIHU">x119/OpenIHU</a> · Python · ★ 287 · +37 今日<br/>Take control of your Volvo.</p>]]></content:encoded>
     </item>
     <item>

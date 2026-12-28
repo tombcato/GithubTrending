@@ -138,10 +138,10 @@
     "lastDate": "2026-12-19"
   },
   "BitterSecurity/Decepticon": {
-    "days": 2,
-    "streak": 0,
-    "bestRank": 6,
-    "lastDate": "2026-12-17"
+    "days": 3,
+    "streak": 1,
+    "bestRank": 4,
+    "lastDate": "2026-12-28"
   },
   "Zaneris/passenger": {
     "days": 2,
@@ -522,10 +522,10 @@
     "lastDate": "2026-12-24"
   },
   "google-gemini/demolab": {
-    "days": 4,
-    "streak": 4,
+    "days": 3,
+    "streak": 0,
     "bestRank": 2,
-    "lastDate": "2026-12-28"
+    "lastDate": "2026-12-27"
   },
   "stablyai/orca": {
     "days": 1,
@@ -620,7 +620,7 @@
   "0x0funky/agent-sprite-forge": {
     "days": 3,
     "streak": 3,
-    "bestRank": 2,
+    "bestRank": 1,
     "lastDate": "2026-12-28"
   },
   "Panniantong/Agent-Reach": {
@@ -648,39 +648,39 @@
     "lastDate": "2026-12-28"
   },
   "openai/whisper": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 8,
-    "lastDate": "2026-12-28"
+    "lastDate": "2026-12-27"
   },
   "HeyPuter/everything": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 9,
-    "lastDate": "2026-12-28"
+    "lastDate": "2026-12-27"
   },
   "agegr/pi-web": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 10,
-    "lastDate": "2026-12-28"
+    "lastDate": "2026-12-27"
   },
   "lusor-ai/lusor": {
     "days": 2,
     "streak": 2,
-    "bestRank": 11,
+    "bestRank": 6,
     "lastDate": "2026-12-28"
   },
   "NVIDIA/warp": {
     "days": 2,
     "streak": 2,
-    "bestRank": 12,
+    "bestRank": 5,
     "lastDate": "2026-12-28"
   },
-  "yushui2022/Moltskin-Browser": {
+  "thisnick/agent-wechat": {
     "days": 1,
     "streak": 1,
-    "bestRank": 9,
+    "bestRank": 3,
     "lastDate": "2026-12-28"
   }
 }
