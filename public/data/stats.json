@@ -42,10 +42,10 @@
     "lastDate": "2026-12-15"
   },
   "NousResearch/hermes-agent": {
-    "days": 3,
-    "streak": 0,
+    "days": 4,
+    "streak": 1,
     "bestRank": 8,
-    "lastDate": "2026-12-15"
+    "lastDate": "2026-12-30"
   },
   "shiyu-coder/Kronos": {
     "days": 2,
@@ -132,16 +132,16 @@
     "lastDate": "2026-12-18"
   },
   "mattpocock/skills": {
-    "days": 4,
-    "streak": 0,
+    "days": 5,
+    "streak": 1,
     "bestRank": 1,
-    "lastDate": "2026-12-19"
+    "lastDate": "2026-12-30"
   },
   "BitterSecurity/Decepticon": {
-    "days": 4,
-    "streak": 2,
-    "bestRank": 4,
-    "lastDate": "2026-12-29"
+    "days": 5,
+    "streak": 3,
+    "bestRank": 2,
+    "lastDate": "2026-12-30"
   },
   "Zaneris/passenger": {
     "days": 2,
@@ -576,10 +576,10 @@
     "lastDate": "2026-12-26"
   },
   "Thysrael/Horizon": {
-    "days": 4,
-    "streak": 3,
+    "days": 5,
+    "streak": 4,
     "bestRank": 1,
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   "x119/OpenIHU": {
     "days": 1,
@@ -618,32 +618,32 @@
     "lastDate": "2026-12-26"
   },
   "0x0funky/agent-sprite-forge": {
-    "days": 4,
-    "streak": 4,
+    "days": 5,
+    "streak": 5,
     "bestRank": 1,
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   "Panniantong/Agent-Reach": {
-    "days": 3,
-    "streak": 3,
+    "days": 4,
+    "streak": 4,
     "bestRank": 3,
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   "sergebulaev/linkedin-skills": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 4,
     "lastDate": "2026-12-29"
   },
   "google/or-tools": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 5,
     "lastDate": "2026-12-29"
   },
   "opendatalab/MinerU": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 6,
     "lastDate": "2026-12-29"
   },
@@ -654,10 +654,10 @@
     "lastDate": "2026-12-27"
   },
   "HeyPuter/everything": {
-    "days": 1,
-    "streak": 0,
+    "days": 2,
+    "streak": 1,
     "bestRank": 9,
-    "lastDate": "2026-12-27"
+    "lastDate": "2026-12-30"
   },
   "agegr/pi-web": {
     "days": 1,
@@ -667,26 +667,44 @@
   },
   "lusor-ai/lusor": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 6,
     "lastDate": "2026-12-29"
   },
   "NVIDIA/warp": {
     "days": 3,
-    "streak": 3,
+    "streak": 0,
     "bestRank": 5,
     "lastDate": "2026-12-29"
   },
   "thisnick/agent-wechat": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 3,
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   "yushui2022/Moltskin-Browser": {
     "days": 1,
-    "streak": 1,
+    "streak": 0,
     "bestRank": 8,
     "lastDate": "2026-12-29"
+  },
+  "shinyobjectz/raea": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 5,
+    "lastDate": "2026-12-30"
+  },
+  "infiniflow/ragflow": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 6,
+    "lastDate": "2026-12-30"
+  },
+  "pbakaus/impeccable": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 9,
+    "lastDate": "2026-12-30"
   }
 }

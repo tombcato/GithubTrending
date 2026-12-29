@@ -6,8 +6,26 @@
     <description>每日 GitHub Trending 今日新上榜项目（昨日日榜未出现、今日新进入）</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Mon, 28 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/new-feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12-30 · 今日新上榜</title>
+      <link>https://tombcato.github.io/GithubTrending/?new=1</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-30</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+      <description>1. shinyobjectz/raea — Render Anything Engine：告诉你的 AI 要生成什么。以 React 和 TypeScript 生成…
+2. infiniflow/ragflow — RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。
+3. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
+4. pbakaus/impeccable — 专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。
+5. HeyPuter/everything — 我们正在从零开始重建并向开源世界贡献软件。
+6. NousResearch/hermes-agent — 随您一同成长的智能体</description>
+      <content:encoded><![CDATA[<p><strong>#5</strong> · <a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> · TypeScript · ★ 7,386 · +222 今日<br/>Render Anything Engine：告诉你的 AI 要生成什么。以 React 和 TypeScript 生成视频、动态图形、3D 内容与游戏，并在你自己的 GPU 上渲染。Rust + Bevy，支持 macOS、Linux 和 Windows。</p>
+<p><strong>#6</strong> · <a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow</a> · Go · ★ 96,512 · +273 今日<br/>RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。</p>
+<p><strong>#8</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 360,448 · +1,073 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#9</strong> · <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> · Rust · ★ 132,725 · +528 今日<br/>专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。</p>
+<p><strong>#10</strong> · <a href="https://github.com/HeyPuter/everything">HeyPuter/everything</a> · JavaScript · ★ 16,920 · +865 今日<br/>我们正在从零开始重建并向开源世界贡献软件。</p>
+<p><strong>#11</strong> · <a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a> · Python · ★ 277,307 · +365 今日<br/>随您一同成长的智能体</p>]]></content:encoded>
+    </item>
     <item>
       <title>2026-12-29 · 今日新上榜</title>
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
