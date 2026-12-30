@@ -140,7 +140,7 @@
   "BitterSecurity/Decepticon": {
     "days": 5,
     "streak": 3,
-    "bestRank": 2,
+    "bestRank": 4,
     "lastDate": "2026-12-30"
   },
   "Zaneris/passenger": {
@@ -186,10 +186,10 @@
     "lastDate": "2026-12-19"
   },
   "obra/superpowers": {
-    "days": 2,
-    "streak": 0,
+    "days": 3,
+    "streak": 1,
     "bestRank": 8,
-    "lastDate": "2026-12-18"
+    "lastDate": "2026-12-30"
   },
   "Leonxlnx/cinetic": {
     "days": 6,
@@ -576,10 +576,10 @@
     "lastDate": "2026-12-26"
   },
   "Thysrael/Horizon": {
-    "days": 5,
-    "streak": 4,
+    "days": 4,
+    "streak": 0,
     "bestRank": 1,
-    "lastDate": "2026-12-30"
+    "lastDate": "2026-12-29"
   },
   "x119/OpenIHU": {
     "days": 1,
@@ -624,10 +624,10 @@
     "lastDate": "2026-12-30"
   },
   "Panniantong/Agent-Reach": {
-    "days": 4,
-    "streak": 4,
+    "days": 3,
+    "streak": 0,
     "bestRank": 3,
-    "lastDate": "2026-12-30"
+    "lastDate": "2026-12-29"
   },
   "sergebulaev/linkedin-skills": {
     "days": 3,
@@ -642,10 +642,10 @@
     "lastDate": "2026-12-29"
   },
   "opendatalab/MinerU": {
-    "days": 3,
-    "streak": 0,
+    "days": 4,
+    "streak": 4,
     "bestRank": 6,
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
   "openai/whisper": {
     "days": 1,
@@ -654,10 +654,10 @@
     "lastDate": "2026-12-27"
   },
   "HeyPuter/everything": {
-    "days": 2,
-    "streak": 1,
+    "days": 1,
+    "streak": 0,
     "bestRank": 9,
-    "lastDate": "2026-12-30"
+    "lastDate": "2026-12-27"
   },
   "agegr/pi-web": {
     "days": 1,
@@ -684,12 +684,24 @@
     "lastDate": "2026-12-30"
   },
   "yushui2022/Moltskin-Browser": {
-    "days": 1,
-    "streak": 0,
+    "days": 2,
+    "streak": 2,
     "bestRank": 8,
-    "lastDate": "2026-12-29"
+    "lastDate": "2026-12-30"
   },
-  "shinyobjectz/raea": {
+  "cursor/plugins": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 1,
+    "lastDate": "2026-12-30"
+  },
+  "OpenBMB/VoxCPM": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 4,
+    "lastDate": "2026-12-30"
+  },
+  "pbakaus/impeccable": {
     "days": 1,
     "streak": 1,
     "bestRank": 5,
@@ -698,13 +710,31 @@
   "infiniflow/ragflow": {
     "days": 1,
     "streak": 1,
-    "bestRank": 6,
+    "bestRank": 7,
     "lastDate": "2026-12-30"
   },
-  "pbakaus/impeccable": {
+  "coreyhaines31/marketingskills": {
     "days": 1,
     "streak": 1,
     "bestRank": 9,
+    "lastDate": "2026-12-30"
+  },
+  "firecrawl/firecrawl": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 11,
+    "lastDate": "2026-12-30"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 13,
+    "lastDate": "2026-12-30"
+  },
+  "togg53192-cmd/jailbreaks": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 16,
     "lastDate": "2026-12-30"
   }
 }

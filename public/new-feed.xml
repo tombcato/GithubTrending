@@ -13,18 +13,28 @@
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-30</guid>
       <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. shinyobjectz/raea — Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 T…
-2. infiniflow/ragflow — RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。
-3. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
+      <description>1. cursor/plugins — Cursor 插件规范与官方插件
+2. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
+3. OpenBMB/VoxCPM — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati…
 4. pbakaus/impeccable — 专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。
-5. HeyPuter/everything — 我们正在从零开始重建并向开源世界贡献软件。
-6. NousResearch/hermes-agent — 随您一同成长的智能体</description>
-      <content:encoded><![CDATA[<p><strong>#5</strong> · <a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> · TypeScript · ★ 8,199 · +295 今日<br/>Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 Three.js 生成视频、动态图形、3D 内容以及游戏，并在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。</p>
-<p><strong>#6</strong> · <a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow</a> · Go · ★ 96,828 · +280 今日<br/>RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。</p>
-<p><strong>#8</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 361,213 · +1,134 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
-<p><strong>#9</strong> · <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> · Rust · ★ 133,240 · +561 今日<br/>专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。</p>
-<p><strong>#10</strong> · <a href="https://github.com/HeyPuter/everything">HeyPuter/everything</a> · JavaScript · ★ 17,972 · +692 今日<br/>我们正在从零开始重建并向开源世界贡献软件。</p>
-<p><strong>#11</strong> · <a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a> · Python · ★ 277,680 · +390 今日<br/>随您一同成长的智能体</p>]]></content:encoded>
+5. infiniflow/ragflow — RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。
+6. coreyhaines31/marketingskills — 适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。
+7. firecrawl/firecrawl — Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alex…
+8. obra/superpowers — 一个真正可用的智能体技能框架与软件开发方法论。
+9. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动…
+10. NousResearch/hermes-agent — 随您一同成长的智能体
+11. togg53192-cmd/jailbreaks — 我的所有越狱方法列表</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · TypeScript · ★ 31,831 · +2,631 今日<br/>Cursor 插件规范与官方插件</p>
+<p><strong>#3</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 361,845 · +1,703 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#4</strong> · <a href="https://github.com/OpenBMB/VoxCPM">OpenBMB/VoxCPM</a> · Python · ★ 46,406 · +864 今日<br/>VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p>
+<p><strong>#5</strong> · <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> · Rust · ★ 133,596 · +1,077 今日<br/>专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。</p>
+<p><strong>#7</strong> · <a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow</a> · Go · ★ 97,037 · +626 今日<br/>RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。</p>
+<p><strong>#9</strong> · <a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a> · JavaScript · ★ 69,654 · +375 今日<br/>适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。</p>
+<p><strong>#11</strong> · <a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> · TypeScript · ★ 225,909 · +504 今日<br/>Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alexandria 库。</p>
+<p><strong>#12</strong> · <a href="https://github.com/obra/superpowers">obra/superpowers</a> · Shell · ★ 345,872 · +584 今日<br/>一个真正可用的智能体技能框架与软件开发方法论。</p>
+<p><strong>#13</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 5,241 · +1,217 今日<br/>适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动 NVIDIA GPU 解锁工具（SS+rebar+TPC 等）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16 系列上验证。</p>
+<p><strong>#15</strong> · <a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a> · Python · ★ 277,928 · +779 今日<br/>随您一同成长的智能体</p>
+<p><strong>#16</strong> · <a href="https://github.com/togg53192-cmd/jailbreaks">togg53192-cmd/jailbreaks</a> · ★ 32,408 · +1,158 今日<br/>我的所有越狱方法列表</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-29 · 今日新上榜</title>
@@ -39,9 +49,9 @@
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-28</guid>
       <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. thisnick/agent-wechat — Open source WeChat client alternative for desktop, CLI, API …
+      <description>1. thisnick/agent-wechat — 已暂停。更新：thisnick.me/updates
 2. BitterSecurity/Decepticon — 红队自主黑客智能体</description>
-      <content:encoded><![CDATA[<p><strong>#3</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · Rust · ★ 2,811 · +1,183 今日<br/>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p>
+      <content:encoded><![CDATA[<p><strong>#3</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · HTML · ★ 2,811 · +1,183 今日<br/>已暂停。更新：thisnick.me/updates</p>
 <p><strong>#4</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 26,728 · +1,547 今日<br/>红队自主黑客智能体</p>]]></content:encoded>
     </item>
     <item>
