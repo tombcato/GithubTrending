@@ -17,22 +17,22 @@
 2. BitterSecurity/Decepticon — 红队自主黑客智能体
 3. Thysrael/Horizon — 📡 Your personal AI news radar. Less noise, more signal. | 用…
 4. thisnick/agent-wechat — Open source WeChat client alternative for desktop, CLI, API …
-5. shinyobjectz/raea — Render Anything Engine：告诉你的 AI 要生成什么。以 React 和 TypeScript 生成…
+5. shinyobjectz/raea — Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 T…
 6. infiniflow/ragflow — RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。
 7. Panniantong/Agent-Reach — 赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、…
 8. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
 9. pbakaus/impeccable — 专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。
 10. HeyPuter/everything — 我们正在从零开始重建并向开源世界贡献软件。</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 12,939 · +2,028 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
-<p><strong>#2</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 30,314 · +2,514 今日<br/>红队自主黑客智能体</p>
-<p><strong>#3</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 23,720 · +1,223 今日<br/>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
-<p><strong>#4</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · Rust · ★ 5,096 · +1,875 今日<br/>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p>
-<p><strong>#5</strong> · <a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> · TypeScript · ★ 7,723 · +222 今日<br/>Render Anything Engine：告诉你的 AI 要生成什么。以 React 和 TypeScript 生成视频、动态图形、3D 内容与游戏，并在你自己的 GPU 上渲染。Rust + Bevy，支持 macOS、Linux 和 Windows。</p>
-<p><strong>#6</strong> · <a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow</a> · Go · ★ 96,643 · +273 今日<br/>RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。</p>
-<p><strong>#7</strong> · <a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a> · Python · ★ 130,193 · +1,682 今日<br/>赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu，零 API 费用。</p>
-<p><strong>#8</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 360,730 · +1,073 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
-<p><strong>#9</strong> · <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> · Rust · ★ 132,971 · +528 今日<br/>专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。</p>
-<p><strong>#10</strong> · <a href="https://github.com/HeyPuter/everything">HeyPuter/everything</a> · JavaScript · ★ 17,391 · +865 今日<br/>我们正在从零开始重建并向开源世界贡献软件。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 13,580 · +2,086 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+<p><strong>#2</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 30,793 · +2,508 今日<br/>红队自主黑客智能体</p>
+<p><strong>#3</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 24,065 · +1,197 今日<br/>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
+<p><strong>#4</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · Rust · ★ 5,412 · +1,877 今日<br/>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p>
+<p><strong>#5</strong> · <a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> · TypeScript · ★ 8,199 · +295 今日<br/>Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 Three.js 生成视频、动态图形、3D 内容以及游戏，并在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。</p>
+<p><strong>#6</strong> · <a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow</a> · Go · ★ 96,828 · +280 今日<br/>RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。</p>
+<p><strong>#7</strong> · <a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a> · Python · ★ 130,625 · +1,676 今日<br/>赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu，零 API 费用。</p>
+<p><strong>#8</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 361,213 · +1,134 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#9</strong> · <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> · Rust · ★ 133,240 · +561 今日<br/>专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。</p>
+<p><strong>#10</strong> · <a href="https://github.com/HeyPuter/everything">HeyPuter/everything</a> · JavaScript · ★ 17,972 · +692 今日<br/>我们正在从零开始重建并向开源世界贡献软件。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-29 · GitHub Trending 中文榜</title>
