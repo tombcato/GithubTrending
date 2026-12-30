@@ -21,7 +21,7 @@
 6. coreyhaines31/marketingskills — 适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。
 7. firecrawl/firecrawl — Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alex…
 8. obra/superpowers — 一个真正可用的智能体技能框架与软件开发方法论。
-9. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动…
+9. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA …
 10. NousResearch/hermes-agent — 随您一同成长的智能体
 11. togg53192-cmd/jailbreaks — 我的所有越狱方法列表</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · TypeScript · ★ 31,831 · +2,631 今日<br/>Cursor 插件规范与官方插件</p>
@@ -32,7 +32,7 @@
 <p><strong>#9</strong> · <a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a> · JavaScript · ★ 69,654 · +375 今日<br/>适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。</p>
 <p><strong>#11</strong> · <a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> · TypeScript · ★ 225,909 · +504 今日<br/>Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alexandria 库。</p>
 <p><strong>#12</strong> · <a href="https://github.com/obra/superpowers">obra/superpowers</a> · Shell · ★ 345,872 · +584 今日<br/>一个真正可用的智能体技能框架与软件开发方法论。</p>
-<p><strong>#13</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 5,241 · +1,217 今日<br/>适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动 NVIDIA GPU 解锁工具（SS+rebar+TPC 等）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16 系列上验证。</p>
+<p><strong>#13</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 5,241 · +1,217 今日<br/>适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16 系列上验证。</p>
 <p><strong>#15</strong> · <a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a> · Python · ★ 277,928 · +779 今日<br/>随您一同成长的智能体</p>
 <p><strong>#16</strong> · <a href="https://github.com/togg53192-cmd/jailbreaks">togg53192-cmd/jailbreaks</a> · ★ 32,408 · +1,158 今日<br/>我的所有越狱方法列表</p>]]></content:encoded>
     </item>
