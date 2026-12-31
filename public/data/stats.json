@@ -30,10 +30,10 @@
     "lastDate": "2026-12-14"
   },
   "KeygraphHQ/shannon": {
-    "days": 4,
-    "streak": 1,
+    "days": 5,
+    "streak": 2,
     "bestRank": 3,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "AlexsJones/llmfit": {
     "days": 3,
@@ -132,10 +132,10 @@
     "lastDate": "2026-12-18"
   },
   "mattpocock/skills": {
-    "days": 6,
-    "streak": 2,
+    "days": 7,
+    "streak": 3,
     "bestRank": 1,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "BitterSecurity/Decepticon": {
     "days": 5,
@@ -618,10 +618,10 @@
     "lastDate": "2026-12-26"
   },
   "0x0funky/agent-sprite-forge": {
-    "days": 6,
-    "streak": 6,
+    "days": 7,
+    "streak": 7,
     "bestRank": 1,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "Panniantong/Agent-Reach": {
     "days": 3,
@@ -642,10 +642,10 @@
     "lastDate": "2026-12-29"
   },
   "opendatalab/MinerU": {
-    "days": 5,
-    "streak": 5,
+    "days": 6,
+    "streak": 6,
     "bestRank": 4,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "openai/whisper": {
     "days": 1,
@@ -720,16 +720,16 @@
     "lastDate": "2026-12-30"
   },
   "firecrawl/firecrawl": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 6,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "physicsdolphin/nv-uefi-unlocker": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 10,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "togg53192-cmd/jailbreaks": {
     "days": 1,
@@ -738,33 +738,33 @@
     "lastDate": "2026-12-30"
   },
   "soxoj/maigret": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 5,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "shinyobjectz/raea": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 7,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "hatchet-dev/hatchet": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 8,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "bytedance/deer-flow": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 9,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   },
   "OpenBMB/MiniCPM-o": {
-    "days": 1,
-    "streak": 1,
+    "days": 2,
+    "streak": 2,
     "bestRank": 11,
-    "lastDate": "2026-12-31"
+    "lastDate": "2027-01-01"
   }
 }
