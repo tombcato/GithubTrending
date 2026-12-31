@@ -23,16 +23,16 @@
 8. thisnick/agent-wechat — 已暂停。更新：thisnick.me/updates
 9. coreyhaines31/marketingskills — 适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。
 10. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · TypeScript · ★ 32,604 · +2,631 今日<br/>Cursor 插件规范与官方插件</p>
-<p><strong>#2</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 14,732 · +2,252 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
-<p><strong>#3</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 362,349 · +1,703 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
-<p><strong>#4</strong> · <a href="https://github.com/OpenBMB/VoxCPM">OpenBMB/VoxCPM</a> · Python · ★ 46,668 · +487 今日<br/>VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p>
-<p><strong>#5</strong> · <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> · Rust · ★ 133,972 · +1,077 今日<br/>专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。</p>
-<p><strong>#6</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 32,042 · +2,028 今日<br/>红队自主黑客智能体</p>
-<p><strong>#7</strong> · <a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow</a> · Go · ★ 97,194 · +626 今日<br/>RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。</p>
-<p><strong>#8</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · HTML · ★ 5,774 · +978 今日<br/>已暂停。更新：thisnick.me/updates</p>
-<p><strong>#9</strong> · <a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a> · JavaScript · ★ 69,903 · +409 今日<br/>适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。</p>
-<p><strong>#10</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 89,685 · +487 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · TypeScript · ★ 33,162 · +2,574 今日<br/>Cursor 插件规范与官方插件</p>
+<p><strong>#2</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 15,084 · +2,326 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+<p><strong>#3</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 362,701 · +1,689 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#4</strong> · <a href="https://github.com/OpenBMB/VoxCPM">OpenBMB/VoxCPM</a> · Python · ★ 46,899 · +495 今日<br/>VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p>
+<p><strong>#5</strong> · <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> · Rust · ★ 134,224 · +1,065 今日<br/>专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。</p>
+<p><strong>#6</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 32,411 · +2,052 今日<br/>红队自主黑客智能体</p>
+<p><strong>#7</strong> · <a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow</a> · Go · ★ 97,332 · +635 今日<br/>RAGFlow 是一款原生支持智能体的数据库：一个已发展为上下文基础设施的检索增强生成（RAG）引擎。</p>
+<p><strong>#8</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · HTML · ★ 5,807 · +1,024 今日<br/>已暂停。更新：thisnick.me/updates</p>
+<p><strong>#9</strong> · <a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a> · JavaScript · ★ 70,102 · +313 今日<br/>适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。</p>
+<p><strong>#10</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 89,977 · +403 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-30 · GitHub Trending 中文榜</title>
