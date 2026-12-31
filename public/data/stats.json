@@ -30,10 +30,10 @@
     "lastDate": "2026-12-14"
   },
   "KeygraphHQ/shannon": {
-    "days": 3,
-    "streak": 0,
-    "bestRank": 6,
-    "lastDate": "2026-12-15"
+    "days": 4,
+    "streak": 1,
+    "bestRank": 3,
+    "lastDate": "2026-12-31"
   },
   "AlexsJones/llmfit": {
     "days": 3,
@@ -42,10 +42,10 @@
     "lastDate": "2026-12-15"
   },
   "NousResearch/hermes-agent": {
-    "days": 5,
-    "streak": 2,
+    "days": 4,
+    "streak": 0,
     "bestRank": 8,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "shiyu-coder/Kronos": {
     "days": 2,
@@ -138,10 +138,10 @@
     "lastDate": "2026-12-31"
   },
   "BitterSecurity/Decepticon": {
-    "days": 6,
-    "streak": 4,
+    "days": 5,
+    "streak": 0,
     "bestRank": 4,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "Zaneris/passenger": {
     "days": 2,
@@ -186,10 +186,10 @@
     "lastDate": "2026-12-19"
   },
   "obra/superpowers": {
-    "days": 4,
-    "streak": 2,
+    "days": 3,
+    "streak": 0,
     "bestRank": 8,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "Leonxlnx/cinetic": {
     "days": 6,
@@ -644,7 +644,7 @@
   "opendatalab/MinerU": {
     "days": 5,
     "streak": 5,
-    "bestRank": 6,
+    "bestRank": 4,
     "lastDate": "2026-12-31"
   },
   "openai/whisper": {
@@ -678,63 +678,93 @@
     "lastDate": "2026-12-29"
   },
   "thisnick/agent-wechat": {
-    "days": 4,
-    "streak": 4,
+    "days": 3,
+    "streak": 0,
     "bestRank": 3,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "yushui2022/Moltskin-Browser": {
-    "days": 3,
-    "streak": 3,
+    "days": 2,
+    "streak": 0,
     "bestRank": 8,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "cursor/plugins": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 1,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "OpenBMB/VoxCPM": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 4,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "pbakaus/impeccable": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 5,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "infiniflow/ragflow": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 7,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "coreyhaines31/marketingskills": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 9,
-    "lastDate": "2026-12-31"
+    "lastDate": "2026-12-30"
   },
   "firecrawl/firecrawl": {
     "days": 2,
     "streak": 2,
-    "bestRank": 11,
+    "bestRank": 6,
     "lastDate": "2026-12-31"
   },
   "physicsdolphin/nv-uefi-unlocker": {
     "days": 2,
     "streak": 2,
-    "bestRank": 13,
+    "bestRank": 10,
     "lastDate": "2026-12-31"
   },
   "togg53192-cmd/jailbreaks": {
-    "days": 2,
-    "streak": 2,
+    "days": 1,
+    "streak": 0,
     "bestRank": 16,
+    "lastDate": "2026-12-30"
+  },
+  "soxoj/maigret": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 5,
+    "lastDate": "2026-12-31"
+  },
+  "shinyobjectz/raea": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 7,
+    "lastDate": "2026-12-31"
+  },
+  "hatchet-dev/hatchet": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 8,
+    "lastDate": "2026-12-31"
+  },
+  "bytedance/deer-flow": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 9,
+    "lastDate": "2026-12-31"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 11,
     "lastDate": "2026-12-31"
   }
 }
