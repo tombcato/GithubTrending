@@ -6,14 +6,40 @@
     <description>每日 GitHub Trending 榜单，附机器翻译的中文简介</description>
     <language>zh-CN</language>
     <ttl>180</ttl>
-    <lastBuildDate>Thu, 31 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://tombcato.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2027-01-02 · GitHub Trending 中文榜</title>
+      <link>https://tombcato.github.io/GithubTrending/</link>
+      <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2027-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>1. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA …
+2. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
+3. firecrawl/firecrawl — Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alex…
+4. t8y2/motty — SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go …
+5. AlexsJones/llmfit — 数百个模型与提供商。一条命令即可找出适合您硬件的模型。
+6. OpenBMB/MiniCPM-o — 边看边听边说，边思考边行动。
+7. KeygraphHQ/shannon — Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实…
+8. soxoj/maigret — 🕵️‍♂️ 根据用户名从 30K 个网站收集个人档案
+9. google/osv-scanner — 用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据。
+10. LadybirdBrowser/ladybird — 真正独立的网络浏览器。</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 9,046 · +1,568 今日<br/>适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16 系列上验证。</p>
+<p><strong>#2</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 364,408 · +1,052 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#3</strong> · <a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> · TypeScript · ★ 228,045 · +912 今日<br/>Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alexandria 库。</p>
+<p><strong>#4</strong> · <a href="https://github.com/t8y2/motty">t8y2/motty</a> · Go · ★ 6,769 · +160 今日<br/>SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go 桌面应用，无 WebView。亦可通过 Docker 在浏览器中运行。</p>
+<p><strong>#5</strong> · <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> · Rust · ★ 42,354 · +37 今日<br/>数百个模型与提供商。一条命令即可找出适合您硬件的模型。</p>
+<p><strong>#6</strong> · <a href="https://github.com/OpenBMB/MiniCPM-o">OpenBMB/MiniCPM-o</a> · Python · ★ 28,273 · +365 今日<br/>边看边听边说，边思考边行动。</p>
+<p><strong>#7</strong> · <a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a> · TypeScript · ★ 56,289 · +450 今日<br/>Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境前证明其存在。</p>
+<p><strong>#8</strong> · <a href="https://github.com/soxoj/maigret">soxoj/maigret</a> · Python · ★ 43,487 · +683 今日<br/>🕵️‍♂️ 根据用户名从 30K 个网站收集个人档案</p>
+<p><strong>#9</strong> · <a href="https://github.com/google/osv-scanner">google/osv-scanner</a> · Go · ★ 12,486 · +160 今日<br/>用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据。</p>
+<p><strong>#10</strong> · <a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> · Rust · ★ 73,495 · +168 今日<br/>真正独立的网络浏览器。</p>]]></content:encoded>
+    </item>
     <item>
       <title>2027-01-01 · GitHub Trending 中文榜</title>
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2027-01-01</guid>
       <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。
+      <description>1. 0x0funky/agent-sprite-forge — 可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适…
 2. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
 3. KeygraphHQ/shannon — Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实…
 4. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…
@@ -23,7 +49,7 @@
 8. hatchet-dev/hatchet — 🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。
 9. bytedance/deer-flow — 一个开源超长周期 SuperAgent 框架，能够进行研究、编码和创作。借助沙箱、记忆、工具、技能、子智能体和消息网关，…
 10. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA …</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 16,162 · +1,260 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 16,162 · +1,260 今日<br/>可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，支持导出至 Godot 和 Tiled。</p>
 <p><strong>#2</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 363,810 · +1,489 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
 <p><strong>#3</strong> · <a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a> · TypeScript · ★ 56,097 · +207 今日<br/>Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境前证明其存在。</p>
 <p><strong>#4</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 90,741 · +968 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>
@@ -39,7 +65,7 @@
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-31</guid>
       <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。
+      <description>1. 0x0funky/agent-sprite-forge — 可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适…
 2. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
 3. KeygraphHQ/shannon — Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实…
 4. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…
@@ -49,7 +75,7 @@
 8. hatchet-dev/hatchet — 🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。
 9. bytedance/deer-flow — 一个开源超长周期 SuperAgent 框架，能够进行研究、编码和创作。借助沙箱、记忆、工具、技能、子智能体和消息网关，…
 10. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA …</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 15,584 · +1,251 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 15,584 · +1,251 今日<br/>可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，支持导出至 Godot 和 Tiled。</p>
 <p><strong>#2</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 363,204 · +1,482 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
 <p><strong>#3</strong> · <a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a> · TypeScript · ★ 55,801 · +178 今日<br/>Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境前证明其存在。</p>
 <p><strong>#4</strong> · <a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a> · Python · ★ 90,287 · +971 今日<br/>将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体工作流。</p>
@@ -66,7 +92,7 @@
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-30</guid>
       <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. cursor/plugins — Cursor 插件规范与官方插件
-2. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。
+2. 0x0funky/agent-sprite-forge — 可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适…
 3. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
 4. OpenBMB/VoxCPM — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generati…
 5. pbakaus/impeccable — 专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。
@@ -76,7 +102,7 @@
 9. coreyhaines31/marketingskills — 适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。
 10. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · TypeScript · ★ 31,831 · +2,631 今日<br/>Cursor 插件规范与官方插件</p>
-<p><strong>#2</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 14,380 · +2,252 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+<p><strong>#2</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 14,380 · +2,252 今日<br/>可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，支持导出至 Godot 和 Tiled。</p>
 <p><strong>#3</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 361,845 · +1,703 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
 <p><strong>#4</strong> · <a href="https://github.com/OpenBMB/VoxCPM">OpenBMB/VoxCPM</a> · Python · ★ 46,406 · +864 今日<br/>VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p>
 <p><strong>#5</strong> · <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> · Rust · ★ 133,596 · +1,077 今日<br/>专为编码代理打造的设计词汇库。以优雅与果敢引导，以批判与审计审查，在代码交付前揪出 AI 粗制滥造之作。</p>
@@ -91,7 +117,7 @@
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-29</guid>
       <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。
+      <description>1. 0x0funky/agent-sprite-forge — 可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适…
 2. Thysrael/Horizon — 📡 Your personal AI news radar. Less noise, more signal. | 用…
 3. thisnick/agent-wechat — 已暂停。更新：thisnick.me/updates
 4. BitterSecurity/Decepticon — 红队自主黑客智能体
@@ -101,7 +127,7 @@
 8. yushui2022/Moltskin-Browser — 基于打补丁的 Chromium 构建的开源反检测指纹浏览器 — 为 AI 智能体（Claude、GPT/Codex、An…
 9. Panniantong/Agent-Reach — 赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、…
 10. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 11,473 · +1,492 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 11,473 · +1,492 今日<br/>可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，支持导出至 Godot 和 Tiled。</p>
 <p><strong>#2</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 23,007 · +1,853 今日<br/>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
 <p><strong>#3</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · HTML · ★ 4,273 · +841 今日<br/>已暂停。更新：thisnick.me/updates</p>
 <p><strong>#4</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 28,775 · +1,546 今日<br/>红队自主黑客智能体</p>
@@ -117,7 +143,7 @@
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-28</guid>
       <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。
+      <description>1. 0x0funky/agent-sprite-forge — 可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适…
 2. Thysrael/Horizon — 📡 Your personal AI news radar. Less noise, more signal. | 用…
 3. thisnick/agent-wechat — 已暂停。更新：thisnick.me/updates
 4. BitterSecurity/Decepticon — 红队自主黑客智能体
@@ -127,7 +153,7 @@
 8. Panniantong/Agent-Reach — 赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、…
 9. opendatalab/MinerU — 将 PDF 和 Office 文档等复杂文档转换为适用于 LLM 的 Markdown/JSON 格式，以支持您的智能体…
 10. sergebulaev/linkedin-skills — 适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英…</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 9,906 · +770 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 9,906 · +770 今日<br/>可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，支持导出至 Godot 和 Tiled。</p>
 <p><strong>#2</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 22,052 · +1,579 今日<br/>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
 <p><strong>#3</strong> · <a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a> · HTML · ★ 2,811 · +1,183 今日<br/>已暂停。更新：thisnick.me/updates</p>
 <p><strong>#4</strong> · <a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> · Python · ★ 26,728 · +1,547 今日<br/>红队自主黑客智能体</p>
@@ -144,7 +170,7 @@
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2026-12-27</guid>
       <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. Thysrael/Horizon — 📡 Your personal AI news radar. Less noise, more signal. | 用…
-2. 0x0funky/agent-sprite-forge — 将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。
+2. 0x0funky/agent-sprite-forge — 可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适…
 3. Panniantong/Agent-Reach — 赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、…
 4. sergebulaev/linkedin-skills — 适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英…
 5. google/or-tools — 谷歌的运筹学工具：
@@ -154,7 +180,7 @@
 9. HeyPuter/everything — 我们正在从零开始重建并向开源世界贡献软件。
 10. agegr/pi-web — pi coding agent 的 Web UI</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> · Python · ★ 20,361 · +1,578 今日<br/>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
-<p><strong>#2</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 8,529 · +770 今日<br/>将请求转化为 2D 游戏美术的智能体技能：角色、招式、地图，现在还能在浏览器中畅玩完整游戏。</p>
+<p><strong>#2</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 8,529 · +770 今日<br/>可生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接运行的完整游戏。适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，支持导出至 Godot 和 Tiled。</p>
 <p><strong>#3</strong> · <a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a> · Python · ★ 125,858 · +1,925 今日<br/>赋予您的 AI 智能体“双眼”，使其能够洞察整个互联网。通过一个 CLI 即可读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu，零 API 费用。</p>
 <p><strong>#4</strong> · <a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a> · Python · ★ 7,610 · +679 今日<br/>适用于领英的 Claude 技能。12 项 Claude Code 和 Codex 技能，可从终端直接撰写自然流畅的领英帖子、创作引人注目的评论、分析你的信息流并制定发布节奏。内容由 Creative Content Crafts 进行内容工程化处理。MIT 授权。</p>
 <p><strong>#5</strong> · <a href="https://github.com/google/or-tools">google/or-tools</a> · C++ · ★ 15,692 · +645 今日<br/>谷歌的运筹学工具：</p>

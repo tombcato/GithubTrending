@@ -30,16 +30,16 @@
     "lastDate": "2026-12-14"
   },
   "KeygraphHQ/shannon": {
-    "days": 5,
-    "streak": 2,
+    "days": 6,
+    "streak": 3,
     "bestRank": 3,
-    "lastDate": "2027-01-01"
+    "lastDate": "2027-01-02"
   },
   "AlexsJones/llmfit": {
-    "days": 3,
-    "streak": 0,
-    "bestRank": 7,
-    "lastDate": "2026-12-15"
+    "days": 4,
+    "streak": 1,
+    "bestRank": 5,
+    "lastDate": "2027-01-02"
   },
   "NousResearch/hermes-agent": {
     "days": 4,
@@ -132,10 +132,10 @@
     "lastDate": "2026-12-18"
   },
   "mattpocock/skills": {
-    "days": 7,
-    "streak": 3,
+    "days": 8,
+    "streak": 4,
     "bestRank": 1,
-    "lastDate": "2027-01-01"
+    "lastDate": "2027-01-02"
   },
   "BitterSecurity/Decepticon": {
     "days": 5,
@@ -619,7 +619,7 @@
   },
   "0x0funky/agent-sprite-forge": {
     "days": 7,
-    "streak": 7,
+    "streak": 0,
     "bestRank": 1,
     "lastDate": "2027-01-01"
   },
@@ -643,7 +643,7 @@
   },
   "opendatalab/MinerU": {
     "days": 6,
-    "streak": 6,
+    "streak": 0,
     "bestRank": 4,
     "lastDate": "2027-01-01"
   },
@@ -720,16 +720,16 @@
     "lastDate": "2026-12-30"
   },
   "firecrawl/firecrawl": {
-    "days": 3,
-    "streak": 3,
-    "bestRank": 6,
-    "lastDate": "2027-01-01"
+    "days": 4,
+    "streak": 4,
+    "bestRank": 3,
+    "lastDate": "2027-01-02"
   },
   "physicsdolphin/nv-uefi-unlocker": {
-    "days": 3,
-    "streak": 3,
-    "bestRank": 10,
-    "lastDate": "2027-01-01"
+    "days": 4,
+    "streak": 4,
+    "bestRank": 1,
+    "lastDate": "2027-01-02"
   },
   "togg53192-cmd/jailbreaks": {
     "days": 1,
@@ -738,33 +738,75 @@
     "lastDate": "2026-12-30"
   },
   "soxoj/maigret": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 5,
-    "lastDate": "2027-01-01"
+    "lastDate": "2027-01-02"
   },
   "shinyobjectz/raea": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 7,
     "lastDate": "2027-01-01"
   },
   "hatchet-dev/hatchet": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
     "bestRank": 8,
-    "lastDate": "2027-01-01"
+    "lastDate": "2027-01-02"
   },
   "bytedance/deer-flow": {
     "days": 2,
-    "streak": 2,
+    "streak": 0,
     "bestRank": 9,
     "lastDate": "2027-01-01"
   },
   "OpenBMB/MiniCPM-o": {
-    "days": 2,
-    "streak": 2,
+    "days": 3,
+    "streak": 3,
+    "bestRank": 6,
+    "lastDate": "2027-01-02"
+  },
+  "t8y2/motty": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 4,
+    "lastDate": "2027-01-02"
+  },
+  "google/osv-scanner": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 9,
+    "lastDate": "2027-01-02"
+  },
+  "LadybirdBrowser/ladybird": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 10,
+    "lastDate": "2027-01-02"
+  },
+  "unslothai/unsloth": {
+    "days": 1,
+    "streak": 1,
     "bestRank": 11,
-    "lastDate": "2027-01-01"
+    "lastDate": "2027-01-02"
+  },
+  "huggingface/speech-to-speech": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 12,
+    "lastDate": "2027-01-02"
+  },
+  "NVIDIA/SkillEvaluator": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 14,
+    "lastDate": "2027-01-02"
+  },
+  "DavidHDev/react-bits": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 15,
+    "lastDate": "2027-01-02"
   }
 }
