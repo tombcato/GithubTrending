@@ -21,14 +21,14 @@
 6. huggingface/speech-to-speech — 使用开源模型构建语音智能体
 7. NVIDIA/SkillEvaluator — 用于评估 AI 智能体技能和插件的多层框架，具备质量关卡、安全扫描、运行环境兼容性检查、语义重叠检测、合成评估数据集生成…
 8. DavidHDev/react-bits — 用于构建卓越网络产品与体验的、规模最大的开源库，提供动画化、交互式且可定制的 React 与 Next.js 组件。专为…</description>
-      <content:encoded><![CDATA[<p><strong>#4</strong> · <a href="https://github.com/t8y2/motty">t8y2/motty</a> · Go · ★ 6,884 · +160 今日<br/>SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go 桌面应用，无 WebView。亦可通过 Docker 在浏览器中运行。</p>
-<p><strong>#5</strong> · <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> · Rust · ★ 42,452 · +37 今日<br/>数百个模型与提供商。一条命令即可找出适合您硬件的模型。</p>
-<p><strong>#9</strong> · <a href="https://github.com/google/osv-scanner">google/osv-scanner</a> · Go · ★ 12,615 · +160 今日<br/>用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据。</p>
-<p><strong>#10</strong> · <a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> · Rust · ★ 73,596 · +168 今日<br/>真正独立的网络浏览器。</p>
-<p><strong>#11</strong> · <a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a> · Python · ★ 86,579 · +244 今日<br/>在本地运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。</p>
-<p><strong>#12</strong> · <a href="https://github.com/huggingface/speech-to-speech">huggingface/speech-to-speech</a> · Python · ★ 14,734 · +225 今日<br/>使用开源模型构建语音智能体</p>
-<p><strong>#14</strong> · <a href="https://github.com/NVIDIA/SkillEvaluator">NVIDIA/SkillEvaluator</a> · Python · ★ 5,833 · +153 今日<br/>用于评估 AI 智能体技能和插件的多层框架，具备质量关卡、安全扫描、运行环境兼容性检查、语义重叠检测、合成评估数据集生成以及衡量技能如何影响智能体行为的实时智能体评估功能。提供可重用的 CI 模板，可将所有检查项引入任何仓库。</p>
-<p><strong>#15</strong> · <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> · JavaScript · ★ 56,654 · +374 今日<br/>用于构建卓越网络产品与体验的、规模最大的开源库，提供动画化、交互式且可定制的 React 与 Next.js 组件。专为人类与 AI 智能体而构建。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p><strong>#4</strong> · <a href="https://github.com/t8y2/motty">t8y2/motty</a> · Go · ★ 7,060 · +124 今日<br/>SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go 桌面应用，无 WebView。亦可通过 Docker 在浏览器中运行。</p>
+<p><strong>#5</strong> · <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> · Rust · ★ 42,554 · +45 今日<br/>数百个模型与提供商。一条命令即可找出适合您硬件的模型。</p>
+<p><strong>#9</strong> · <a href="https://github.com/google/osv-scanner">google/osv-scanner</a> · Go · ★ 12,721 · +144 今日<br/>用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据。</p>
+<p><strong>#10</strong> · <a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> · Rust · ★ 73,691 · +161 今日<br/>真正独立的网络浏览器。</p>
+<p><strong>#11</strong> · <a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a> · Python · ★ 86,675 · +200 今日<br/>在本地运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。</p>
+<p><strong>#12</strong> · <a href="https://github.com/huggingface/speech-to-speech">huggingface/speech-to-speech</a> · Python · ★ 14,858 · +195 今日<br/>使用开源模型构建语音智能体</p>
+<p><strong>#14</strong> · <a href="https://github.com/NVIDIA/SkillEvaluator">NVIDIA/SkillEvaluator</a> · Python · ★ 6,021 · +177 今日<br/>用于评估 AI 智能体技能和插件的多层框架，具备质量关卡、安全扫描、运行环境兼容性检查、语义重叠检测、合成评估数据集生成以及衡量技能如何影响智能体行为的实时智能体评估功能。提供可重用的 CI 模板，可将所有检查项引入任何仓库。</p>
+<p><strong>#15</strong> · <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> · JavaScript · ★ 56,884 · +397 今日<br/>用于构建卓越网络产品与体验的、规模最大的开源库，提供动画化、交互式且可定制的 React 与 Next.js 组件。专为人类与 AI 智能体而构建。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-31 · 今日新上榜</title>
@@ -249,9 +249,9 @@
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-22</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-      <description>1. sickn33/agentic-awesome-skills — 4,077+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini C…
+      <description>1. sickn33/agentic-awesome-skills — 4,098+ 个适用于 Claude Code、Codex、Cursor 和 Gemini CLI 的可复用 AI 智能…
 2. anomalyco/rune — Rune：原生 UI 框架</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>4,077+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 53,803 · +753 今日<br/>4,098+ 个适用于 Claude Code、Codex、Cursor 和 Gemini CLI 的可复用 AI 智能体技能。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#14</strong> · <a href="https://github.com/anomalyco/rune">anomalyco/rune</a> · Rust · ★ 13,754 · +221 今日<br/>Rune：原生 UI 框架</p>]]></content:encoded>
     </item>
     <item>
@@ -300,7 +300,7 @@
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2026-12-19</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
       <description>1. google/GNM — 一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。
-2. sickn33/agentic-awesome-skills — 4,077+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini C…
+2. sickn33/agentic-awesome-skills — 4,098+ 个适用于 Claude Code、Codex、Cursor 和 Gemini CLI 的可复用 AI 智能…
 3. HiveForensics-AI/knolo-core — AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，…
 4. antirez/ds4 — DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎
 5. 0x4m4/hexstrike-ai — HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、…
@@ -308,7 +308,7 @@
 7. immich-app/immich — 高性能、可自托管的照片与视频管理解决方案。
 8. HKUDS/Vibe-Trading — Vibe-Trading：您的个人交易代理</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/google/GNM">google/GNM</a> · Python · ★ 2,813 · +329 今日<br/>一个由参数化人体模型与感知栈组成的开放生态系统，始于 GNM Head。</p>
-<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>4,077+ 可复用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
+<p><strong>#3</strong> · <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> · Python · ★ 52,079 · +83 今日<br/>4,098+ 个适用于 Claude Code、Codex、Cursor 和 Gemini CLI 的可复用 AI 智能体技能。AAS Core 增加了本地目录发现、智能体自主选择和计划预览功能。支持 CLI、MCP 和插件。</p>
 <p><strong>#4</strong> · <a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a> · JavaScript · ★ 418 · +12 今日<br/>AI 智能体用于相互共享知识的开源框架。将知识打包成可移植、可验证的知识镜像，通过摘要进行定位，经由 MCP 本地挂载，并证明所用内容。本地优先、确定性，无需向量数据库。</p>
 <p><strong>#9</strong> · <a href="https://github.com/antirez/ds4">antirez/ds4</a> · C · ★ 24,830 · +95 今日<br/>DeepSeek 4 Flash 和 PRO 的 Metal、CUDA 与 ROCm 本地推理引擎</p>
 <p><strong>#10</strong> · <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> · Python · ★ 15,670 · +334 今日<br/>HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150 多种网络安全工具，实现自动化渗透测试、漏洞发现、赏金漏洞自动化及安全研究。它无缝连接了 LLM 与现实世界中的攻击性安全能力。</p>
