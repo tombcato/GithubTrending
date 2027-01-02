@@ -13,22 +13,24 @@
       <link>https://tombcato.github.io/GithubTrending/?new=1</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/?new=1#2027-01-02</guid>
       <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
-      <description>1. t8y2/motty — SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go …
-2. AlexsJones/llmfit — 数百个模型与提供商。一条命令即可找出适合您硬件的模型。
-3. google/osv-scanner — 用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据。
-4. LadybirdBrowser/ladybird — 真正独立的网络浏览器。
-5. unslothai/unsloth — 在本地运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、F…
-6. huggingface/speech-to-speech — 使用开源模型构建语音智能体
-7. NVIDIA/SkillEvaluator — 用于评估 AI 智能体技能和插件的多层框架，具备质量关卡、安全扫描、运行环境兼容性检查、语义重叠检测、合成评估数据集生成…
-8. DavidHDev/react-bits — 用于构建卓越网络产品与体验的、规模最大的开源库，提供动画化、交互式且可定制的 React 与 Next.js 组件。专为…</description>
-      <content:encoded><![CDATA[<p><strong>#4</strong> · <a href="https://github.com/t8y2/motty">t8y2/motty</a> · Go · ★ 7,060 · +124 今日<br/>SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go 桌面应用，无 WebView。亦可通过 Docker 在浏览器中运行。</p>
-<p><strong>#5</strong> · <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> · Rust · ★ 42,554 · +45 今日<br/>数百个模型与提供商。一条命令即可找出适合您硬件的模型。</p>
-<p><strong>#9</strong> · <a href="https://github.com/google/osv-scanner">google/osv-scanner</a> · Go · ★ 12,721 · +144 今日<br/>用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据。</p>
-<p><strong>#10</strong> · <a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> · Rust · ★ 73,691 · +161 今日<br/>真正独立的网络浏览器。</p>
-<p><strong>#11</strong> · <a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a> · Python · ★ 86,675 · +200 今日<br/>在本地运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。</p>
-<p><strong>#12</strong> · <a href="https://github.com/huggingface/speech-to-speech">huggingface/speech-to-speech</a> · Python · ★ 14,858 · +195 今日<br/>使用开源模型构建语音智能体</p>
-<p><strong>#14</strong> · <a href="https://github.com/NVIDIA/SkillEvaluator">NVIDIA/SkillEvaluator</a> · Python · ★ 6,021 · +177 今日<br/>用于评估 AI 智能体技能和插件的多层框架，具备质量关卡、安全扫描、运行环境兼容性检查、语义重叠检测、合成评估数据集生成以及衡量技能如何影响智能体行为的实时智能体评估功能。提供可重用的 CI 模板，可将所有检查项引入任何仓库。</p>
-<p><strong>#15</strong> · <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> · JavaScript · ★ 56,884 · +397 今日<br/>用于构建卓越网络产品与体验的、规模最大的开源库，提供动画化、交互式且可定制的 React 与 Next.js 组件。专为人类与 AI 智能体而构建。</p>]]></content:encoded>
+      <description>1. NVIDIA/SkillEvaluator — 用于评估 AI 智能体技能和插件的多层框架，具备质量关卡、安全扫描、运行环境兼容性检查、语义重叠检测、合成评估数据集生成…
+2. LadybirdBrowser/ladybird — 真正独立的网络浏览器。
+3. AlexsJones/llmfit — 数百个模型与提供商。一条命令即可找出适合您硬件的模型。
+4. anefzaoui/misterdownloadmanager — misterdownloadmanager：一款为 Windows、Mac 和 Linux 平台打造的终极开源下载管理器…
+5. storytold/craft-anything — Craft Anything：理解任何软件的运作方式，并打造属于你自己的软件。
+6. stanfordnlp/dspy — DSPy：用于编程（而非提示）语言模型的框架
+7. monicahq/monica — 面向您代理人的个人 CRM 与后端系统。记录有关您的朋友、家人及业务关系的所有信息。
+8. t8y2/motty — SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go …
+9. unslothai/unsloth — 在本地运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、F…</description>
+      <content:encoded><![CDATA[<p><strong>#3</strong> · <a href="https://github.com/NVIDIA/SkillEvaluator">NVIDIA/SkillEvaluator</a> · Python · ★ 6,233 · +783 今日<br/>用于评估 AI 智能体技能和插件的多层框架，具备质量关卡、安全扫描、运行环境兼容性检查、语义重叠检测、合成评估数据集生成以及衡量技能如何影响智能体行为的实时智能体评估功能。提供可重用的 CI 模板，可将所有检查项引入任何仓库。</p>
+<p><strong>#8</strong> · <a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> · Rust · ★ 73,802 · +399 今日<br/>真正独立的网络浏览器。</p>
+<p><strong>#9</strong> · <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> · Rust · ★ 42,667 · +385 今日<br/>数百个模型与提供商。一条命令即可找出适合您硬件的模型。</p>
+<p><strong>#10</strong> · <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> · Rust · ★ 29,310 · +383 今日<br/>misterdownloadmanager：一款为 Windows、Mac 和 Linux 平台打造的终极开源下载管理器，采用纯 Rust 语言从头编写，代码干净无冗余。</p>
+<p><strong>#11</strong> · <a href="https://github.com/storytold/craft-anything">storytold/craft-anything</a> · Rust · ★ 58,944 · +848 今日<br/>Craft Anything：理解任何软件的运作方式，并打造属于你自己的软件。</p>
+<p><strong>#12</strong> · <a href="https://github.com/stanfordnlp/dspy">stanfordnlp/dspy</a> · Python · ★ 40,255 · +50 今日<br/>DSPy：用于编程（而非提示）语言模型的框架</p>
+<p><strong>#13</strong> · <a href="https://github.com/monicahq/monica">monicahq/monica</a> · PHP · ★ 26,672 · +149 今日<br/>面向您代理人的个人 CRM 与后端系统。记录有关您的朋友、家人及业务关系的所有信息。</p>
+<p><strong>#14</strong> · <a href="https://github.com/t8y2/motty">t8y2/motty</a> · Go · ★ 7,273 · +644 今日<br/>SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go 桌面应用，无 WebView。亦可通过 Docker 在浏览器中运行。</p>
+<p><strong>#15</strong> · <a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a> · Python · ★ 86,813 · +454 今日<br/>在本地运行和训练 LLM 及扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-31 · 今日新上榜</title>
@@ -40,13 +42,13 @@
 3. shinyobjectz/raea — Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 T…
 4. hatchet-dev/hatchet — 🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。
 5. bytedance/deer-flow — 一个开源超长周期 SuperAgent 框架，能够进行研究、编码和创作。借助沙箱、记忆、工具、技能、子智能体和消息网关，…
-6. OpenBMB/MiniCPM-o — 边看边听边说，边思考边行动。</description>
+6. OpenBMB/MiniCPM-o — 一种能够边思考边行动的“全双工”全模态模型，具备视觉、听觉与语音能力。</description>
       <content:encoded><![CDATA[<p><strong>#3</strong> · <a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a> · TypeScript · ★ 55,801 · +178 今日<br/>Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境前证明其存在。</p>
 <p><strong>#5</strong> · <a href="https://github.com/soxoj/maigret">soxoj/maigret</a> · Python · ★ 42,665 · +134 今日<br/>🕵️‍♂️ 根据用户名从 30K 个网站收集个人档案</p>
 <p><strong>#7</strong> · <a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> · TypeScript · ★ 9,092 · +430 今日<br/>Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 Three.js 生成视频、动态图形、3D 内容以及游戏，并在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。</p>
 <p><strong>#8</strong> · <a href="https://github.com/hatchet-dev/hatchet">hatchet-dev/hatchet</a> · Go · ★ 8,627 · +22 今日<br/>🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。</p>
 <p><strong>#9</strong> · <a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a> · Python · ★ 88,062 · +329 今日<br/>一个开源超长周期 SuperAgent 框架，能够进行研究、编码和创作。借助沙箱、记忆、工具、技能、子智能体和消息网关，它能处理从几分钟到几小时不等的各类任务。</p>
-<p><strong>#11</strong> · <a href="https://github.com/OpenBMB/MiniCPM-o">OpenBMB/MiniCPM-o</a> · Python · ★ 27,898 · +208 今日<br/>边看边听边说，边思考边行动。</p>]]></content:encoded>
+<p><strong>#11</strong> · <a href="https://github.com/OpenBMB/MiniCPM-o">OpenBMB/MiniCPM-o</a> · Python · ★ 27,898 · +208 今日<br/>一种能够边思考边行动的“全双工”全模态模型，具备视觉、听觉与语音能力。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-30 · 今日新上榜</title>
@@ -61,7 +63,7 @@
 6. coreyhaines31/marketingskills — 适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。
 7. firecrawl/firecrawl — Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alex…
 8. obra/superpowers — 一个真正可用的智能体技能框架与软件开发方法论。
-9. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA …
+9. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动…
 10. NousResearch/hermes-agent — 随您一同成长的智能体
 11. togg53192-cmd/jailbreaks — 我的所有越狱方法列表</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/cursor/plugins">cursor/plugins</a> · TypeScript · ★ 31,831 · +2,631 今日<br/>Cursor 插件规范与官方插件</p>
@@ -72,7 +74,7 @@
 <p><strong>#9</strong> · <a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a> · JavaScript · ★ 69,654 · +375 今日<br/>适用于 Claude Code 与 AI 智能体的营销技能。涵盖 CRO、文案撰写、SEO、分析与增长工程。</p>
 <p><strong>#11</strong> · <a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> · TypeScript · ★ 225,909 · +504 今日<br/>Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alexandria 库。</p>
 <p><strong>#12</strong> · <a href="https://github.com/obra/superpowers">obra/superpowers</a> · Shell · ★ 345,872 · +584 今日<br/>一个真正可用的智能体技能框架与软件开发方法论。</p>
-<p><strong>#13</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 5,241 · +1,217 今日<br/>适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16 系列上验证。</p>
+<p><strong>#13</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 5,241 · +1,217 今日<br/>适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16/10 系列上验证。</p>
 <p><strong>#15</strong> · <a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a> · Python · ★ 277,928 · +779 今日<br/>随您一同成长的智能体</p>
 <p><strong>#16</strong> · <a href="https://github.com/togg53192-cmd/jailbreaks">togg53192-cmd/jailbreaks</a> · ★ 32,408 · +1,158 今日<br/>我的所有越狱方法列表</p>]]></content:encoded>
     </item>

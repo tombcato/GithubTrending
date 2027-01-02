@@ -13,26 +13,26 @@
       <link>https://tombcato.github.io/GithubTrending/</link>
       <guid isPermaLink="false">https://tombcato.github.io/GithubTrending/#2027-01-02</guid>
       <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
-      <description>1. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA …
-2. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
-3. firecrawl/firecrawl — Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alex…
-4. t8y2/motty — SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go …
-5. AlexsJones/llmfit — 数百个模型与提供商。一条命令即可找出适合您硬件的模型。
-6. OpenBMB/MiniCPM-o — 边看边听边说，边思考边行动。
-7. KeygraphHQ/shannon — Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实…
-8. soxoj/maigret — 🕵️‍♂️ 根据用户名从 30K 个网站收集个人档案
-9. google/osv-scanner — 用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据。
-10. LadybirdBrowser/ladybird — 真正独立的网络浏览器。</description>
-      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 9,948 · +1,564 今日<br/>适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16 系列上验证。</p>
-<p><strong>#2</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 365,136 · +1,051 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
-<p><strong>#3</strong> · <a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> · TypeScript · ★ 228,570 · +909 今日<br/>Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alexandria 库。</p>
-<p><strong>#4</strong> · <a href="https://github.com/t8y2/motty">t8y2/motty</a> · Go · ★ 7,060 · +124 今日<br/>SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 尽在一个原生窗口中 — 在 Viva 上运行的 Go 桌面应用，无 WebView。亦可通过 Docker 在浏览器中运行。</p>
-<p><strong>#5</strong> · <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> · Rust · ★ 42,554 · +45 今日<br/>数百个模型与提供商。一条命令即可找出适合您硬件的模型。</p>
-<p><strong>#6</strong> · <a href="https://github.com/OpenBMB/MiniCPM-o">OpenBMB/MiniCPM-o</a> · Python · ★ 28,434 · +362 今日<br/>边看边听边说，边思考边行动。</p>
-<p><strong>#7</strong> · <a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a> · TypeScript · ★ 56,551 · +444 今日<br/>Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境前证明其存在。</p>
-<p><strong>#8</strong> · <a href="https://github.com/soxoj/maigret">soxoj/maigret</a> · Python · ★ 43,921 · +684 今日<br/>🕵️‍♂️ 根据用户名从 30K 个网站收集个人档案</p>
-<p><strong>#9</strong> · <a href="https://github.com/google/osv-scanner">google/osv-scanner</a> · Go · ★ 12,721 · +144 今日<br/>用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据。</p>
-<p><strong>#10</strong> · <a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> · Rust · ★ 73,691 · +161 今日<br/>真正独立的网络浏览器。</p>]]></content:encoded>
+      <description>1. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动…
+2. soxoj/maigret — 🕵️‍♂️ 根据用户名从 30K 个网站收集个人档案
+3. NVIDIA/SkillEvaluator — 用于评估 AI 智能体技能和插件的多层框架，具备质量关卡、安全扫描、运行环境兼容性检查、语义重叠检测、合成评估数据集生成…
+4. firecrawl/firecrawl — Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alex…
+5. hatchet-dev/hatchet — 🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。
+6. mattpocock/skills — 面向真实工程师的技能。直接来自我的 .agents 目录。
+7. shinyobjectz/raea — Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 T…
+8. LadybirdBrowser/ladybird — 真正独立的网络浏览器。
+9. AlexsJones/llmfit — 数百个模型与提供商。一条命令即可找出适合您硬件的模型。
+10. anefzaoui/misterdownloadmanager — misterdownloadmanager：一款为 Windows、Mac 和 Linux 平台打造的终极开源下载管理器…</description>
+      <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 10,542 · +1,978 今日<br/>适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16/10 系列上验证。</p>
+<p><strong>#2</strong> · <a href="https://github.com/soxoj/maigret">soxoj/maigret</a> · Python · ★ 44,148 · +832 今日<br/>🕵️‍♂️ 根据用户名从 30K 个网站收集个人档案</p>
+<p><strong>#3</strong> · <a href="https://github.com/NVIDIA/SkillEvaluator">NVIDIA/SkillEvaluator</a> · Python · ★ 6,233 · +783 今日<br/>用于评估 AI 智能体技能和插件的多层框架，具备质量关卡、安全扫描、运行环境兼容性检查、语义重叠检测、合成评估数据集生成以及衡量技能如何影响智能体行为的实时智能体评估功能。提供可重用的 CI 模板，可将所有检查项引入任何仓库。</p>
+<p><strong>#4</strong> · <a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> · TypeScript · ★ 228,925 · +1,120 今日<br/>Firecrawl 是让您的智能体更智能的知识基础设施。它将您的智能体连接到网络，以及连接到我们收录万物知识的 Alexandria 库。</p>
+<p><strong>#5</strong> · <a href="https://github.com/hatchet-dev/hatchet">hatchet-dev/hatchet</a> · Go · ★ 9,317 · +403 今日<br/>🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。</p>
+<p><strong>#6</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 365,644 · +1,518 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
+<p><strong>#7</strong> · <a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> · TypeScript · ★ 10,620 · +1,014 今日<br/>Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 Three.js 生成视频、动态图形、3D 内容以及游戏，并在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。</p>
+<p><strong>#8</strong> · <a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> · Rust · ★ 73,802 · +399 今日<br/>真正独立的网络浏览器。</p>
+<p><strong>#9</strong> · <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> · Rust · ★ 42,667 · +385 今日<br/>数百个模型与提供商。一条命令即可找出适合您硬件的模型。</p>
+<p><strong>#10</strong> · <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> · Rust · ★ 29,310 · +383 今日<br/>misterdownloadmanager：一款为 Windows、Mac 和 Linux 平台打造的终极开源下载管理器，采用纯 Rust 语言从头编写，代码干净无冗余。</p>]]></content:encoded>
     </item>
     <item>
       <title>2027-01-01 · GitHub Trending 中文榜</title>
@@ -48,7 +48,7 @@
 7. shinyobjectz/raea — Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 T…
 8. hatchet-dev/hatchet — 🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。
 9. bytedance/deer-flow — 一个开源超长周期 SuperAgent 框架，能够进行研究、编码和创作。借助沙箱、记忆、工具、技能、子智能体和消息网关，…
-10. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA …</description>
+10. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动…</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 16,162 · +1,260 今日<br/>用于生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接游玩的完整游戏。适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，支持导出至 Godot、Unity 和 Tiled。</p>
 <p><strong>#2</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 363,810 · +1,489 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
 <p><strong>#3</strong> · <a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a> · TypeScript · ★ 56,097 · +207 今日<br/>Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境前证明其存在。</p>
@@ -58,7 +58,7 @@
 <p><strong>#7</strong> · <a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> · TypeScript · ★ 9,809 · +318 今日<br/>Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 Three.js 生成视频、动态图形、3D 内容以及游戏，并在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。</p>
 <p><strong>#8</strong> · <a href="https://github.com/hatchet-dev/hatchet">hatchet-dev/hatchet</a> · Go · ★ 8,839 · +35 今日<br/>🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。</p>
 <p><strong>#9</strong> · <a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a> · Python · ★ 88,402 · +376 今日<br/>一个开源超长周期 SuperAgent 框架，能够进行研究、编码和创作。借助沙箱、记忆、工具、技能、子智能体和消息网关，它能处理从几分钟到几小时不等的各类任务。</p>
-<p><strong>#10</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 8,069 · +1,774 今日<br/>适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16 系列上验证。</p>]]></content:encoded>
+<p><strong>#10</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 8,069 · +1,774 今日<br/>适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16/10 系列上验证。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-31 · GitHub Trending 中文榜</title>
@@ -74,7 +74,7 @@
 7. shinyobjectz/raea — Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 T…
 8. hatchet-dev/hatchet — 🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。
 9. bytedance/deer-flow — 一个开源超长周期 SuperAgent 框架，能够进行研究、编码和创作。借助沙箱、记忆、工具、技能、子智能体和消息网关，…
-10. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA …</description>
+10. physicsdolphin/nv-uefi-unlocker — 适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动…</description>
       <content:encoded><![CDATA[<p><strong>#1</strong> · <a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a> · Python · ★ 15,584 · +1,251 今日<br/>用于生成 2D 游戏资产的智能体技能：像素艺术角色、精灵表、角色动画、瓦片地图、特效以及可在浏览器中直接游玩的完整游戏。适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，支持导出至 Godot、Unity 和 Tiled。</p>
 <p><strong>#2</strong> · <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> · Shell · ★ 363,204 · +1,482 今日<br/>面向真实工程师的技能。直接来自我的 .agents 目录。</p>
 <p><strong>#3</strong> · <a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a> · TypeScript · ★ 55,801 · +178 今日<br/>Shannon 是一款面向 Web 应用与 API 的 AI 渗透测试工具。它能分析您的源代码、识别攻击向量，并执行真实漏洞利用，在漏洞进入生产环境前证明其存在。</p>
@@ -84,7 +84,7 @@
 <p><strong>#7</strong> · <a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> · TypeScript · ★ 9,092 · +430 今日<br/>Render Anything Engine：告诉你的 AI 要生成什么。使用 TypeScript、Solid 和 Three.js 生成视频、动态图形、3D 内容以及游戏，并在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。</p>
 <p><strong>#8</strong> · <a href="https://github.com/hatchet-dev/hatchet">hatchet-dev/hatchet</a> · Go · ★ 8,627 · +22 今日<br/>🪓 用于后台任务、AI 智能体与持久化工作流的编排引擎。</p>
 <p><strong>#9</strong> · <a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a> · Python · ★ 88,062 · +329 今日<br/>一个开源超长周期 SuperAgent 框架，能够进行研究、编码和创作。借助沙箱、记忆、工具、技能、子智能体和消息网关，它能处理从几分钟到几小时不等的各类任务。</p>
-<p><strong>#10</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 7,124 · +1,777 今日<br/>适用于 Windows、Linux、Hackintosh 及所有 EFI 可启动系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16 系列上验证。</p>]]></content:encoded>
+<p><strong>#10</strong> · <a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> · Rust · ★ 7,124 · +1,777 今日<br/>适用于 Windows、Linux、Hackintosh 及所有支持 EFI 启动的系统（Rust）的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 清理器 -&gt; FWSEC/WPR2 -&gt; 已签名启动程序 -&gt; 通用任意 PLM 攻击 falcgen 有效载荷。已在多数 RTX 20/30/40 系列及 GTX 16/10 系列上验证。</p>]]></content:encoded>
     </item>
     <item>
       <title>2026-12-30 · GitHub Trending 中文榜</title>

@@ -30,15 +30,15 @@
     "lastDate": "2026-12-14"
   },
   "KeygraphHQ/shannon": {
-    "days": 6,
-    "streak": 3,
+    "days": 5,
+    "streak": 0,
     "bestRank": 3,
-    "lastDate": "2027-01-02"
+    "lastDate": "2027-01-01"
   },
   "AlexsJones/llmfit": {
     "days": 4,
     "streak": 1,
-    "bestRank": 5,
+    "bestRank": 7,
     "lastDate": "2027-01-02"
   },
   "NousResearch/hermes-agent": {
@@ -722,7 +722,7 @@
   "firecrawl/firecrawl": {
     "days": 4,
     "streak": 4,
-    "bestRank": 3,
+    "bestRank": 4,
     "lastDate": "2027-01-02"
   },
   "physicsdolphin/nv-uefi-unlocker": {
@@ -740,19 +740,19 @@
   "soxoj/maigret": {
     "days": 3,
     "streak": 3,
-    "bestRank": 5,
+    "bestRank": 2,
     "lastDate": "2027-01-02"
   },
   "shinyobjectz/raea": {
-    "days": 2,
-    "streak": 0,
+    "days": 3,
+    "streak": 3,
     "bestRank": 7,
-    "lastDate": "2027-01-01"
+    "lastDate": "2027-01-02"
   },
   "hatchet-dev/hatchet": {
     "days": 3,
     "streak": 3,
-    "bestRank": 8,
+    "bestRank": 5,
     "lastDate": "2027-01-02"
   },
   "bytedance/deer-flow": {
@@ -762,48 +762,54 @@
     "lastDate": "2027-01-01"
   },
   "OpenBMB/MiniCPM-o": {
-    "days": 3,
-    "streak": 3,
-    "bestRank": 6,
-    "lastDate": "2027-01-02"
+    "days": 2,
+    "streak": 0,
+    "bestRank": 11,
+    "lastDate": "2027-01-01"
   },
-  "t8y2/motty": {
+  "NVIDIA/SkillEvaluator": {
     "days": 1,
     "streak": 1,
-    "bestRank": 4,
-    "lastDate": "2027-01-02"
-  },
-  "google/osv-scanner": {
-    "days": 1,
-    "streak": 1,
-    "bestRank": 9,
+    "bestRank": 3,
     "lastDate": "2027-01-02"
   },
   "LadybirdBrowser/ladybird": {
     "days": 1,
     "streak": 1,
+    "bestRank": 8,
+    "lastDate": "2027-01-02"
+  },
+  "anefzaoui/misterdownloadmanager": {
+    "days": 1,
+    "streak": 1,
     "bestRank": 10,
     "lastDate": "2027-01-02"
   },
-  "unslothai/unsloth": {
+  "storytold/craft-anything": {
     "days": 1,
     "streak": 1,
     "bestRank": 11,
     "lastDate": "2027-01-02"
   },
-  "huggingface/speech-to-speech": {
+  "stanfordnlp/dspy": {
     "days": 1,
     "streak": 1,
     "bestRank": 12,
     "lastDate": "2027-01-02"
   },
-  "NVIDIA/SkillEvaluator": {
+  "monicahq/monica": {
+    "days": 1,
+    "streak": 1,
+    "bestRank": 13,
+    "lastDate": "2027-01-02"
+  },
+  "t8y2/motty": {
     "days": 1,
     "streak": 1,
     "bestRank": 14,
     "lastDate": "2027-01-02"
   },
-  "DavidHDev/react-bits": {
+  "unslothai/unsloth": {
     "days": 1,
     "streak": 1,
     "bestRank": 15,
